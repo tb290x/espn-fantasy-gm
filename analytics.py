@@ -122,9 +122,12 @@ def matchup_dates(schedule_settings, matchup_period, current_scoring_period, tod
     if not all_ids or current_scoring_period not in all_ids:
         return {"status":"missing_matchup_period_map", "dates":[], "matchup_period":matchup_period}
     remaining_ids = [v for v in all_ids if v >= current_scoring_period]
+    start_date = today - timedelta(days=all_ids.index(current_scoring_period))
+    full_dates = [(start_date + timedelta(days=i)).isoformat() for i in range(len(all_ids))]
     if remaining_ids != list(range(current_scoring_period, current_scoring_period + len(remaining_ids))):
         return {"status":"nonconsecutive_scoring_periods", "dates":[], "matchup_period":matchup_period}
     return {"status":"ok", "dates":[(today + timedelta(days=i)).isoformat() for i in range(len(remaining_ids))],
+            "full_matchup_dates":full_dates, "elapsed_days":all_ids.index(current_scoring_period),
             "matchup_period":matchup_period, "remaining_scoring_periods":remaining_ids,
             "date_alignment":"current ESPN daily scoring period aligned to America/Chicago date"}
 
@@ -259,10 +262,22 @@ def build_week_analysis(league, schedule_data, pro_map, nba_schedule):
         "my_current_lineup_scheduled":my["current_lineup_scheduled"],
         "opponent_current_lineup_scheduled":op["current_lineup_scheduled"],
     } for day, my, op in zip(dates,mine["days"],theirs["days"])]
+    # Prior days cannot be reconstructed from today's roster snapshot.
+    full_dates = schedule_data.get("full_matchup_dates") or dates
+    past_dates = [day for day in full_dates if day not in dates]
+    past_rows = [
+        {"date":day,
+         "my_rostered_now_with_game_that_day":sum(_scheduled(p, day, nba_schedule["dates"], pro_map)
+             for p in league.get("roster", [])),
+         "opponent_rostered_now_with_game_that_day":sum(_scheduled(p, day, nba_schedule["dates"], pro_map)
+             for p in matchup.get("opponent_roster", []))}
+        for day in past_dates if day in nba_schedule.get("dates", {})
+    ]
     scenarios = scenario_delta(league.get("roster",[]),
                                (league.get("free_agents") or {}).get("players",[]),
                                settings,dates,nba_schedule["dates"],pro_map)
-    return {"status":"ok", "days":by_day,
+    return {"status":"ok", "days":by_day, "full_matchup_dates":full_dates,
+            "past_days_current_roster_schedule_only":past_rows,
             "my_remaining_max_eligible":mine["total_max_eligible_appearances"],
             "opponent_remaining_max_eligible":theirs["total_max_eligible_appearances"],
             "remaining_max_eligible_advantage":mine["total_max_eligible_appearances"]-theirs["total_max_eligible_appearances"],
