@@ -1,5 +1,5 @@
 {
-  "synced_at_utc": "2026-11-12T20:13:04.624642+00:00",
+  "synced_at_utc": "2026-11-12T20:14:10.022439+00:00",
   "season": 2027,
   "leagues": [
     {
@@ -43,7 +43,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 64 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         },
@@ -84,7 +83,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 80 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         },
@@ -123,7 +121,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 62 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         },
@@ -160,7 +157,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 45 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         },
@@ -201,7 +197,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 52 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         },
@@ -240,7 +235,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 33 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         },
@@ -277,7 +271,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 77 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         },
@@ -356,7 +349,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 48 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         },
@@ -395,7 +387,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 64 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         },
@@ -434,7 +425,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 53 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         },
@@ -475,7 +465,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 67 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         },
@@ -516,7 +505,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 77 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         },
@@ -555,7 +543,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 82 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         }
@@ -5227,7 +5214,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 64 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         },
@@ -5302,7 +5288,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 72 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         },
@@ -5342,7 +5327,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 65 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         },
@@ -5383,7 +5367,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 52 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         },
@@ -5422,7 +5405,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 68 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         },
@@ -5499,7 +5481,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 76 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         },
@@ -5540,7 +5521,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 37 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         },
@@ -5581,7 +5561,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 39 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         },
@@ -5618,7 +5597,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 78 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         },
@@ -5658,7 +5636,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 73 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         },
@@ -5699,7 +5676,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 65 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         },
@@ -5736,7 +5712,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 72 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         }
@@ -10388,7 +10363,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 70 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         },
@@ -10427,7 +10401,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 70 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         },
@@ -10466,7 +10439,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 51 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         },
@@ -10504,7 +10476,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 65 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         },
@@ -10545,7 +10516,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 52 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         },
@@ -10584,7 +10554,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 33 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         },
@@ -10659,7 +10628,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 48 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         },
@@ -10698,7 +10666,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 69 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         },
@@ -10737,7 +10704,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 64 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         },
@@ -10776,7 +10742,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 57 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         },
@@ -10816,7 +10781,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 65 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         },
@@ -10853,7 +10817,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 47 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         },
@@ -10894,7 +10857,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 60 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         },
@@ -10931,7 +10893,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 72 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         }
@@ -15621,7 +15582,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 68 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         },
@@ -15698,7 +15658,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 72 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         },
@@ -15737,7 +15696,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 54 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         },
@@ -15776,7 +15734,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 51 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         },
@@ -15814,7 +15771,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 72 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         },
@@ -15854,7 +15810,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 77 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         },
@@ -15893,7 +15848,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 79 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         },
@@ -15930,7 +15884,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 45 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         },
@@ -15969,7 +15922,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 33 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         },
@@ -16006,7 +15958,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 38 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         },
@@ -16047,7 +15998,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 57 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         },
@@ -16084,7 +16034,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 74 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         },
@@ -16124,7 +16073,6 @@
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
-            "warning": "ESPN aggregate implied 73 games but scoring period is 24; aggregate is not verified current season data.",
             "status": "ok"
           }
         }
