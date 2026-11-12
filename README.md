@@ -56,3 +56,9 @@ Additional read-only module: [analytics.py](analytics.py). Automated regression 
 1. Open the **Fantasy GM - Offline Tests** workflow; check that unit tests pass.
 2. Manually trigger **ESPN Fantasy GM - Roster Sync** to run the network requests. A previous snapshot stays available if the core sync fails.
 3. Open the **Sync all four leagues** logs: confirm per-league `week=ok` and `performance_coverage`; inspect `data_quality` and `sources.pro_team_mapping.mapped_team_count` in `latest_snapshot.json`. Do not claim complete coverage merely because the overall workflow succeeded.
+
+### NBA minutes fallback
+
+[nba_context.py](nba_context.py) requests ESPN public NBA athlete game logs for missing average minutes and a recent five-game minute trend. Requests are de-duplicated by player ID, rate-limited to approximately one per second, and capped at 95 per sync (all rostered players first, then first 12 free agents in each league). Incomplete API coverage is flagged and not fabricated. This feed never replaces ESPN league-specific fantasy points.
+
+All calculations are read-only. Use the manual workflow run to confirm the new data_quality fields before acting on recommendations.
