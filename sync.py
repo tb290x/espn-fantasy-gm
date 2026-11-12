@@ -138,9 +138,6 @@ def free_agents(session, league):
             "percent_owned": player.get("ownership", {}).get("percentOwned") if isinstance(player.get("ownership"), dict) else None,
             "on_team_id": owned,
             "availability_status": (row.get("status") or row.get("playerPoolStatus")),
-            # ESPN's player statistics use multiple period/stat keys; preserve scoped raw
-            # values so future projections can be interpreted without invented totals.
-            "stats": (player.get("stats") or [])[:12],
         })
     return {"status": "ok", "count": len(players), "players": players, "limit": FREE_AGENT_LIMIT,
             "note": "Top available-player sample, not necessarily the full waiver pool. Verify individual availability before acting."}
