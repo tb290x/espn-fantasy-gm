@@ -11,6 +11,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 import requests
+from analytics import player_production, pro_team_abbr_map, matchup_dates, fetch_nba_schedule, build_week_analysis
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "output"
@@ -63,6 +64,8 @@ def roster_entries(team):
             "lineup_slot_id": entry.get("lineupSlotId"),
             "eligible_slot_ids": player.get("eligibleSlots", []),
             "applied_stat_total": pool.get("appliedStatTotal"),
+            "production": player_production(player, pool),
+
         })
     return players
 
@@ -138,6 +141,8 @@ def free_agents(session, league):
             "percent_owned": player.get("ownership", {}).get("percentOwned") if isinstance(player.get("ownership"), dict) else None,
             "on_team_id": owned,
             "availability_status": (row.get("status") or row.get("playerPoolStatus")),
+            "production": player_production(player, row.get("playerPoolEntry") or {}, league["season"]),
+
         })
     return {"status": "ok", "count": len(players), "players": players, "limit": FREE_AGENT_LIMIT,
             "note": "Top available-player sample, not necessarily the full waiver pool. Verify individual availability before acting."}
@@ -158,6 +163,10 @@ def summarize(data, league, session):
         "league_name": settings.get("name"),
         "scoring_settings": settings.get("scoringSettings", {}),
         "roster_settings": settings.get("rosterSettings", {}),
+        "schedule_settings": {
+            "matchupPeriods": (settings.get("scheduleSettings") or {}).get("matchupPeriods", {}),
+            "matchupPeriodLength": (settings.get("scheduleSettings") or {}).get("matchupPeriodLength"),
+        },
         "record": target.get("record", {}),
         "scoring_period": data.get("scoringPeriodId"),
         "matchup_period": (data.get("status") or {}).get("currentMatchupPeriod"),
@@ -185,11 +194,48 @@ def main():
                   f" | free_agents={fa.get('status', 'none')}({fa.get('count', 0)})"
                   f" | matchup={match.get('status', 'none')}")
             time.sleep(1)
+    # ESPN fantasy pro team IDs must be mapped from ESPN season metadata,
+    # never guessed from numeric identifiers.
+    season_url = "https://lm-api-reads.fantasy.espn.com/apis/v3/games/fba/seasons/2027"
+    pro_data, pro_status = fetch_json(session, season_url, params={"view":"proTeamSchedules_wl"})
+    pro_map = pro_team_abbr_map(pro_data) if pro_status == "ok" else {}
+    report["sources"] = {
+        "pro_team_mapping": {"status":pro_status, "mapped_team_count":len(pro_map)},
+        "nba_schedule":"ESPN public NBA scoreboard",
+        "player_production":"ESPN fantasy actual stats; null when unverified",
+    }
+    periods_by_league = {}
+    date_union = set()
+    for item in report["leagues"]:
+        if item.get("status") != "ok":
+            continue
+        period = matchup_dates(item.get("schedule_settings"),
+                               item.get("matchup_period"),
+                               item.get("scoring_period"))
+        periods_by_league[item["league_id"]] = period
+        date_union.update(period.get("dates") or [])
+    if date_union:
+        schedule = fetch_nba_schedule(session, sorted(date_union))
+    else:
+        schedule = {"status":"unavailable", "dates":{}, "errors":["no verified matchup dates"]}
+    report["nba_schedule"] = {"status":schedule["status"], "days":schedule.get("dates"), "errors":schedule.get("errors")}
+    for item in report["leagues"]:
+        if item.get("status") != "ok":
+            continue
+        item["week_analysis"] = build_week_analysis(
+            item, periods_by_league.get(item["league_id"], {"status":"missing", "dates":[]}),
+            pro_map, schedule
+        )
+        pcount = sum(bool(p.get("production",{}).get("fantasy_avg") is not None)
+                     for p in item.get("roster", []))
+        print(f"  {item.get('league_name')}: week={item['week_analysis'].get('status')}"
+              f" | performance_coverage={pcount}/{item.get('roster_count',0)}")
     OUT.mkdir(exist_ok=True)
     output = OUT / "fantasy_snapshot.json"
     output.write_text(json.dumps(report, indent=2, ensure_ascii=False), encoding="utf-8")
     print(f"Snapshot: {output}")
     # On partial ESPN/API failure preserve previous published successful snapshot.
+    # Extra analytics coverage is reported explicitly and cannot pass as verified.
     return 0 if all(
         item["status"] == "ok" and item.get("free_agents", {}).get("status") == "ok"
         and item.get("current_matchup", {}).get("status") == "ok"
