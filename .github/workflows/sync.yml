@@ -1,6 +1,13 @@
 name: ESPN Fantasy GM - Roster Sync
 
 on:
+  push:
+    paths:
+      - 'sync.py'
+      - 'analytics.py'
+      - 'nba_context.py'
+      - 'tests/**'
+      - '.github/workflows/sync.yml'
   workflow_dispatch:
   schedule:
     - cron: '7 8 * * *'
