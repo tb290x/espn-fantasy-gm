@@ -4,6 +4,7 @@ Uses ESPN public NBA athlete game logs, not generic fantasy scoring.
 Network calls are rate-limited, bounded and cached across all four leagues.
 """
 import time
+from nba_production import actual_production
 from datetime import datetime, timezone
 
 URL = "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/{id}/gamelog"
@@ -64,53 +65,77 @@ def parse_gamelog(payload):
             "source":"ESPN NBA game logs; regular-season minutes only"}
 
 
-def enrich_minutes(session, leagues, season, max_calls=95):
-    """Fetch missing NBA minutes for all rostered players + top 12 free agents/league.
+def enrich_minutes(session, leagues, season, max_calls=190):
+    """Score dated NBA games for each league's scoring format.
 
-    Cached by ESPN player ID; leaves fantasy FPPG and game scoring entirely
-    untouched. Delays requests and stops after a hard limit.
+    Process rostered players before free-agent candidates; reuse the same
+    NBA API payload for athletes appearing in multiple leagues. Incomplete
+    stats always become explicit status flags, never fictitious averages.
     """
-    player_refs = {}
+    player_refs={}
+    # First prioritize every rostered player, then top 35 free agents in each league.
     for league in leagues:
         if league.get("status") != "ok":
             continue
+        weights=(league.get("scoring_settings") or {}).get("scoringItems") or []
         for player in league.get("roster") or []:
             if player.get("player_id"):
-                player_refs.setdefault(player["player_id"],[]).append(player)
-        for player in ((league.get("free_agents") or {}).get("players") or [])[:12]:
-            if player.get("player_id"):
-                player_refs.setdefault(player["player_id"],[]).append(player)
-    attempts, covered, missing = 0, 0, 0
-    for player_id, refs in player_refs.items():
-        if all((p.get("production") or {}).get("avg_minutes") is not None for p in refs):
-            covered += 1
+                player_refs.setdefault(player["player_id"],[]).append((player,weights))
+    for league in leagues:
+        if league.get("status") != "ok":
             continue
-        if attempts >= max_calls:
+        weights=(league.get("scoring_settings") or {}).get("scoringItems") or []
+        for player in ((league.get("free_agents") or {}).get("players") or [])[:35]:
+            if player.get("player_id"):
+                player_refs.setdefault(player["player_id"],[]).append((player,weights))
+    attempted=0
+    successful=0
+    failures={}
+    for player_id, refs in player_refs.items():
+        if attempted >= max_calls:
             break
-        attempts += 1
+        attempted+=1
         try:
-            r = session.get(URL.format(id=player_id), params={"season":season}, timeout=18)
-            if r.status_code != 200:
-                parsed={"status":f"http_{r.status_code}"}
+            response=session.get(URL.format(id=player_id),params={"season":season},timeout=18)
+            if response.status_code != 200:
+                payload=None
+                reason=f"http_{response.status_code}"
             else:
-                parsed=parse_gamelog(r.json())
+                payload=response.json()
+                reason=None
         except Exception as exc:
-            parsed={"status":"request_failed_" + type(exc).__name__}
-        for player in refs:
-            prod = player.setdefault("production",{})
-            player["nba_minutes_context"] = parsed
-            if prod.get("avg_minutes") is None and parsed.get("status") == "ok":
-                prod["avg_minutes"] = parsed["avg_minutes"]
-                prod["avg_minutes_source"] = "ESPN NBA game logs"
-        if parsed.get("status") == "ok":
-            covered += 1
+            payload=None
+            reason="request_failed_"+type(exc).__name__
+        worked=False
+        for player,weights in refs:
+            prod=player.setdefault("production",{})
+            if payload is None:
+                outcome={"status":reason}
+            else:
+                outcome=actual_production(payload,weights,season)
+            if outcome.get("status") == "ok":
+                # Preserve non-metric descriptive fields but overwrite all
+                # questionable aggregates with verified current game values.
+                prod.update(outcome)
+                prod["games_played_inferred_from_average"]=None
+                worked=True
+            else:
+                prod.update({
+                    "fantasy_total":None, "fantasy_avg":None,
+                    "last_five_fantasy_avg":None, "prior_five_fantasy_avg":None,
+                    "recent_trend_delta":None, "last_five_game_points":[],
+                    "coverage":"unverified_current_season",
+                })
+                prod["data_issue"]=outcome
+        if worked:
+            successful+=1
         else:
-            missing += 1
-        time.sleep(0.9)
-    return {"source":"ESPN NBA athlete game logs",
-            "unique_players_seen":len(player_refs),
-            "api_calls":attempts,
-            "covered_or_previously_known":covered,
-            "unavailable_or_failed":missing,
-            "max_calls":max_calls,
-            "note":"Fallback covers own roster and top 12 free-agent candidates per league; fantasy scoring always stays league-specific."}
+            failures[reason or "unparsable_player_gamelog"]=failures.get(reason or "unparsable_player_gamelog",0)+1
+        time.sleep(0.2)
+    return {
+        "source":"ESPN NBA athlete dated regular-season game logs, ESPN league scoring weights",
+        "unique_players_seen":len(player_refs),"api_calls":attempted,
+        "unique_players_with_verified_production":successful,
+        "failure_types":failures, "max_calls":max_calls,
+        "note":"All owned rosters, then top 35 per-league free agents; missing games stay unverified.",
+    }
