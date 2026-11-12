@@ -13,6 +13,10 @@ BENCH_ID = 12
 IR_IDS = {13, 14, 15}
 BLOCKED_INJURIES = {"OUT", "INJURY_RESERVE", "SUSPENDED", "DOUBTFUL"}
 SLOT_NAMES = {"0":"PG","1":"SG","2":"SF","3":"PF","4":"C","5":"G","6":"F","11":"UTIL"}
+NBA_ABBR_ALIASES = {"PHO":"PHX","GS":"GSW","NO":"NOP","NY":"NYK","SA":"SAS","UTAH":"UTA","UTH":"UTA","BKN":"BKN","BRK":"BKN"}
+def _normalize_abbr(value):
+    code = str(value or "").upper()
+    return NBA_ABBR_ALIASES.get(code, code)
 
 
 def _number(x):
@@ -104,7 +108,7 @@ def pro_team_abbr_map(pro_data):
             continue
         name = team.get("abbrev") or team.get("abbreviation")
         if name and isinstance(team.get("id"), int):
-            mapping[team["id"]] = str(name).upper()
+            mapping[team["id"]] = _normalize_abbr(name)
     # NO hand-built cross-provider ID mapping. Missing team means unknown.
     return mapping
 
@@ -149,7 +153,7 @@ def fetch_nba_schedule(session, dates):
                 for c in competitors:
                     abbr = (c.get("team") or {}).get("abbreviation")
                     if abbr:
-                        teams.add(str(abbr).upper())
+                        teams.add(_normalize_abbr(abbr))
             result[day] = sorted(teams)
         except Exception as exc:
             errors.append(day + ": " + type(exc).__name__)
