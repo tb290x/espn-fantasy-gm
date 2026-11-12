@@ -228,6 +228,22 @@ def main():
     # on each league's ESPN scoring rules.
     with requests.Session() as nba_session:
         report["nba_minutes_feed"] = enrich_minutes(nba_session, report["leagues"], 2027)
+    # Do not expose undated prior-year ESPN aggregates as valid production.
+    # Only scored and dated current-season game logs may populate performance
+    # metrics, including the free agents beyond the top-35 API sample.
+    for league in report["leagues"]:
+        if league.get("status") != "ok":
+            continue
+        all_players = (league.get("roster") or []) + ((league.get("free_agents") or {}).get("players") or [])
+        for player in all_players:
+            metrics = player.get("production") or {}
+            if metrics.get("coverage") != "dated_current_season_game_logs":
+                for key in ("fantasy_total", "fantasy_avg", "avg_minutes",
+                            "last_five_fantasy_avg", "prior_five_fantasy_avg",
+                            "recent_trend_delta"):
+                    metrics[key] = None
+                metrics["last_five_game_points"] = []
+                metrics["coverage"] = "missing_verified_current_season_game_log"
     # ESPN fantasy pro team IDs must be mapped from ESPN season metadata,
     # never guessed from numeric identifiers.
     season_url = "https://lm-api-reads.fantasy.espn.com/apis/v3/games/fba/seasons/2027"
@@ -279,6 +295,7 @@ def main():
                 item["week_analysis"].get("status") == "ok"
                 and all(p.get("fantasy_avg") is not None for p in performance)
                 and all(p.get("avg_minutes") is not None for p in performance)
+                and all(p.get("last_five_fantasy_avg") is not None for p in performance)
             ),
             "notes":"When recommendation_ready is false, present partial comparisons only; never claim full four-factor validation."
         }
