@@ -44,7 +44,7 @@ class TestFantasyAnalytics(unittest.TestCase):
         self.assertIsNone(s["avg_minutes"])
 
     def test_matchup_week_both_past_and_future(self):
-        s = matchup_dates({"matchupPeriods":{"4":[20,21,22,23,24,25,26]}},4,23,date(2026,11,12))
+        s = matchup_dates({"matchupPeriods":{"4":[4]},"matchupPeriodLength":1},4,23,date(2026,11,12))
         self.assertEqual(s["status"],"ok")
         self.assertEqual(s["dates"],["2026-11-12","2026-11-13","2026-11-14","2026-11-15"])
         self.assertEqual(s["full_matchup_dates"][0],"2026-11-09")
