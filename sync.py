@@ -252,6 +252,7 @@ def main():
     pro_map = pro_team_abbr_map(pro_data) if pro_status == "ok" else {}
     report["sources"] = {
         "pro_team_mapping": {"status":pro_status, "mapped_team_count":len(pro_map)},
+        "pro_team_abbreviations": {str(k):v for k,v in pro_map.items()},
         "nba_schedule":"ESPN public NBA scoreboard",
         "player_production":"ESPN fantasy actual stats; null when unverified",
     }
