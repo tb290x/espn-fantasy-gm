@@ -7,6 +7,8 @@ on:
       - 'sync.py'
       - 'nba_context.py'
       - 'nba_production.py'
+      - 'telegram_report.py'
+      - 'telegram_send.py'
       - 'tests/**'
       - '.github/workflows/tests.yml'
   workflow_dispatch:
@@ -26,6 +28,6 @@ jobs:
       - name: Install Python dependencies
         run: python -m pip install -r requirements.txt
       - name: Compile both Python modules
-        run: python -m py_compile analytics.py nba_context.py nba_production.py sync.py
+        run: python -m py_compile analytics.py nba_context.py nba_production.py sync.py telegram_report.py telegram_send.py
       - name: Run offline tests (no ESPN account credentials needed)
         run: python -m unittest discover -s tests -v
