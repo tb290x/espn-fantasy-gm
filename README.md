@@ -1,3 +1,5 @@
+**Fantasy GM decision rules:** Read [FANTASY_GM_POLICY.md](FANTASY_GM_POLICY.md) before giving any add/drop recommendation. Full-week scheduled and eligible scoring appearances come first, followed by current fantasy average, current total, average minutes, and recent hot streak. No forced transactions.
+
 # ESPN Fantasy GM
 
 Read-only roster synchronization for four ESPN Fantasy Basketball leagues (2026–27 season). Uses ESPN's unofficial read API and publishes the latest snapshot as `latest_snapshot.json` in this private repository and also stores short-lived GitHub Actions artifacts. No player transactions are performed.
