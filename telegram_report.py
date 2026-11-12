@@ -9,7 +9,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from analytics import daily_capacity
+from analytics import daily_capacity, _slots
 
 TZ = ZoneInfo("America/Chicago")
 ROOT = Path(__file__).resolve().parent
@@ -94,6 +94,9 @@ def best_candidate(league, nba_days, mapping, today):
         return None
     roster=league.get("roster") or []
     settings=league.get("roster_settings") or {}
+    usable_slots=set(_slots(settings))
+    if not usable_slots:
+        return None
     baseline=daily_capacity(roster,settings,dates,nba_days,mapping)
     advantage=week.get("remaining_max_eligible_advantage",0)
     _,margin=score(league)
@@ -102,7 +105,8 @@ def best_candidate(league, nba_days, mapping, today):
     for add in (league.get("free_agents") or {}).get("players",[]):
         ap=performance(add)
         if (not ap or add.get("availability_status")!="FREEAGENT"
-            or add.get("injury_status") in BAD_INJURIES or not add.get("eligible_slot_ids")):
+            or add.get("injury_status") in BAD_INJURIES
+            or not (usable_slots & set(add.get("eligible_slot_ids") or []))):
             continue
         for drop in roster:
             dp=performance(drop)
