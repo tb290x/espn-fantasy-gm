@@ -15,12 +15,13 @@ on:
           - pregame
   schedule:
     # Schedule is in America/Chicago and adjusts automatically for CST/CDT.
+    # Avoid minute 00: GitHub warns scheduled jobs can be delayed or dropped at the top of an hour.
     # Separate data refresh runs at 6:35 AM, 11:35 AM, 4:35 PM.
-    - cron: '0 7 * * *'
+    - cron: '7 7 * * *'
       timezone: 'America/Chicago'
-    - cron: '0 12 * * *'
+    - cron: '7 12 * * *'
       timezone: 'America/Chicago'
-    - cron: '0 17 * * *'
+    - cron: '7 17 * * *'
       timezone: 'America/Chicago'
 
 permissions:
@@ -58,9 +59,9 @@ jobs:
             mode="$MANUAL_MODE"
           else
             case "$SCHEDULE" in
-              "0 7 * * *") mode=morning ;;
-              "0 12 * * *") mode=midday ;;
-              "0 17 * * *") mode=pregame ;;
+              "7 7 * * *") mode=morning ;;
+              "7 12 * * *") mode=midday ;;
+              "7 17 * * *") mode=pregame ;;
               *) echo "Unrecognized scheduled cron expression"; exit 1 ;;
             esac
           fi
