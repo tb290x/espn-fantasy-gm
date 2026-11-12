@@ -178,6 +178,30 @@ def summarize(data, league, session):
     }
 
 
+def reject_impossible_season_stats(item):
+    """A player cannot have more played games than elapsed daily scoring periods.
+
+    ESPN may include prior-season aggregate rows or projection-like rows in
+    'actual' arrays. Quarantine inconsistent totals instead of calling them
+    current season statistics.
+    """
+    period = item.get("scoring_period")
+    if not isinstance(period, int) or period <= 0:
+        return
+    players = (item.get("roster") or []) + ((item.get("free_agents") or {}).get("players") or [])
+    for player in players:
+        production = player.get("production") or {}
+        games = production.get("games_played_inferred_from_average")
+        if games is not None and games > period:
+            production.update({
+                "fantasy_total":None,
+                "fantasy_avg":None,
+                "avg_minutes":None,
+                "coverage":"rejected_inconsistent_season_game_count",
+                "warning":f"ESPN aggregate implied {games} games but scoring period is {period}; aggregate is not verified current season data."
+            })
+
+
 def main():
     leagues = json.loads((ROOT / "leagues.json").read_text(encoding="utf-8"))
     report = {"synced_at_utc": datetime.now(timezone.utc).isoformat(), "season": 2027, "leagues": []}
@@ -189,6 +213,8 @@ def main():
             if status == "ok" and (not isinstance(data, dict) or not isinstance(data.get("teams"), list)):
                 status = "unexpected_response_no_teams"
             item = {**league, **(summarize(data, league, session) if status == "ok" else {"status": status})}
+            if item.get("status") == "ok":
+                reject_impossible_season_stats(item)
             report["leagues"].append(item)
             fa = item.get("free_agents", {})
             match = item.get("current_matchup", {})
