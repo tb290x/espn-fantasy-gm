@@ -6,6 +6,7 @@ on:
       - 'sync.py'
       - 'analytics.py'
       - 'nba_context.py'
+      - 'nba_production.py'
       - 'tests/**'
       - '.github/workflows/sync.yml'
   workflow_dispatch:
