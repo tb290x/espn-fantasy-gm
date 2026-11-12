@@ -33,13 +33,13 @@ def player_production(player, pool=None, season=None):
     pool = pool or {}
     stats = player.get("stats") or pool.get("stats") or []
     actual = [s for s in stats if isinstance(s, dict)
-              and s.get("statTypeId") == 0
+              and s.get("statSourceId", s.get("statTypeId")) == 0
               and (season is None or s.get("seasonId") in (None, season))]
-    season_row = next((s for s in actual if s.get("scoringPeriodId") == 0), None)
+    season_row = next((s for s in actual if s.get("scoringPeriodId") == 0 and s.get("statSplitTypeId") in (None, 0)), None)
     daily = {}
     for s in actual:
         period = s.get("scoringPeriodId")
-        if isinstance(period, int) and period > 0:
+        if isinstance(period, int) and period > 0 and s.get("statSplitTypeId") in (None, 1):
             daily[period] = s
     played = []
     for period, s in sorted(daily.items()):
@@ -55,6 +55,16 @@ def player_production(player, pool=None, season=None):
     if season_total is None and played and all(v[1] is not None for v in played):
         season_total = sum(v[1] for v in played)
     gp = len(played) or None
+    espn_season_avg = _number((season_row or {}).get("appliedAverage"))
+    # ESPN typically provides an authoritative season appliedAverage, which
+    # avoids requiring a complete daily-game history in mRoster.
+    inferred_gp = None
+    if season_total is not None and espn_season_avg and espn_season_avg > 0:
+        candidate = season_total / espn_season_avg
+        if 1 <= candidate <= 100 and abs(candidate-round(candidate)) < 0.08:
+            inferred_gp = int(round(candidate))
+    season_gp = inferred_gp or gp
+
     # When daily games are absent we cannot safely assume the denominator.
     season_minutes = None
     if season_row:
@@ -62,7 +72,7 @@ def player_production(player, pool=None, season=None):
         if isinstance(raw, dict):
             season_minutes = _number(raw.get("40", raw.get(40)))
     valid_mins = [v[2] for v in played if v[2] is not None]
-    mpg = (season_minutes / gp if season_minutes is not None and gp
+    mpg = (season_minutes / season_gp if season_minutes is not None and season_gp
            else sum(valid_mins)/len(valid_mins) if gp and len(valid_mins) == gp else None)
     scored = [v[1] for v in played if v[1] is not None]
     recent = scored[-5:]
@@ -72,14 +82,15 @@ def player_production(player, pool=None, season=None):
     return {
         "fantasy_total": _round(season_total),
         "games_played_verified": gp,
-        "fantasy_avg": _round(season_total/gp) if season_total is not None and gp else None,
+        "games_played_inferred_from_average": inferred_gp,
+        "fantasy_avg": _round(espn_season_avg if espn_season_avg is not None else (season_total/gp if season_total is not None and gp else None)),
         "avg_minutes": _round(mpg),
         "last_five_fantasy_avg": _round(recent_avg),
         "prior_five_fantasy_avg": _round(prev_avg),
         "recent_trend_delta": _round(recent_avg-prev_avg) if recent_avg is not None and prev_avg is not None else None,
         "last_five_game_points": [_round(v) for v in recent],
         "source": "ESPN fantasy league-weighted actual stats",
-        "coverage": "verified_daily_games" if gp else "missing_daily_game_logs",
+        "coverage": "ESPN_season_average" if espn_season_avg is not None else ("verified_daily_games" if gp else "missing_average_and_daily_games"),
     }
 
 
@@ -161,17 +172,6 @@ def _scheduled(player, day, nba_schedule, pro_map):
 
 def _max_matching(players, slots):
     """Maximum cardinality assignment to exact ESPN-eligible lineup slots."""
-    used = set()
-    def assign(idx, seen):
-        for slotidx, slot in enumerate(slots):
-            if slotidx in seen or slot not in players[idx].get("eligible_slot_ids", []):
-                continue
-            seen.add(slotidx)
-            other = next((p for p, v in enumerate(assigned) if v == slotidx), None)
-            if other is None or assign(other, seen):
-                assigned[idx] = slotidx
-                return True
-        return False
     assigned = {}
     # Standard augmenting-path matching (use stable indices).
     def augment(i, visited):
