@@ -1,0 +1,60 @@
+name: ESPN Fantasy GM - Roster Sync
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '7 8 * * *'
+      timezone: 'America/Chicago'
+    - cron: '7 12 * * *'
+      timezone: 'America/Chicago'
+    - cron: '7 17 * * *'
+      timezone: 'America/Chicago'
+    - cron: '7 22 * * *'
+      timezone: 'America/Chicago'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: espn-fantasy-sync
+  cancel-in-progress: false
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Install Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Validate credential configuration
+        env:
+          ESPN_S2: ${{ secrets.ESPN_S2 }}
+          ESPN_SWID: ${{ secrets.ESPN_SWID }}
+        run: |
+          python - <<'PY'
+          import os, sys
+          if not os.getenv('ESPN_S2') or not os.getenv('ESPN_SWID'):
+              print('Missing ESPN_S2 or ESPN_SWID repository Actions secret')
+              sys.exit(1)
+          print('ESPN authentication variables configured (values hidden)')
+          PY
+      - name: Sync all four leagues
+        env:
+          ESPN_S2: ${{ secrets.ESPN_S2 }}
+          ESPN_SWID: ${{ secrets.ESPN_SWID }}
+        run: python sync.py
+      - name: Upload snapshot artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: espn-fantasy-snapshot-${{ github.run_id }}
+          path: output/fantasy_snapshot.json
+          if-no-files-found: warn
+          retention-days: 7
