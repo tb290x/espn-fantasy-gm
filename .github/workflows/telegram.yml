@@ -4,15 +4,15 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'Send test or one Fantasy GM briefing'
+        description: 'Choose a report to send; pregame is the default (test only checks connectivity)'
         required: true
-        default: 'test'
+        default: 'pregame'
         type: choice
         options:
-          - test
+          - pregame
           - morning
           - midday
-          - pregame
+          - test
   schedule:
     # Schedule is in America/Chicago and adjusts automatically for CST/CDT.
     # Avoid minute 00: GitHub warns scheduled jobs can be delayed or dropped at the top of an hour.
