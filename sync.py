@@ -1,4 +1,8 @@
-"""Read-only ESPN Fantasy Basketball roster sync; requires no account-changing permissions."""
+"""Read-only ESPN Fantasy Basketball sync for roster, matchup and waiver analysis.
+
+Uses unofficial ESPN API endpoints; verify returned scoring/projection fields.
+Never reads or prints credential values. Never makes transactions.
+"""
 import json
 import os
 import sys
@@ -12,27 +16,28 @@ ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "output"
 BASE = "https://lm-api-reads.fantasy.espn.com/apis/v3/games/fba/seasons/{season}/segments/0/leagues/{league_id}"
 VIEWS = ("mTeam", "mRoster", "mSettings", "mMatchupScore")
+FREE_AGENT_LIMIT = 100
 
 
-def fetch(session, league):
-    url = BASE.format(**league)
-    cookies = {}
-    if os.getenv("ESPN_S2") and os.getenv("ESPN_SWID"):
-        cookies = {"espn_s2": os.environ["ESPN_S2"], "SWID": os.environ["ESPN_SWID"]}
+def cookies():
+    s2, swid = os.getenv("ESPN_S2"), os.getenv("ESPN_SWID")
+    return {"espn_s2": s2, "SWID": swid} if s2 and swid else {}
+
+
+def fetch_json(session, url, *, params=None, headers=None):
     for attempt in range(3):
         try:
-            response = session.get(url, params=[("view", view) for view in VIEWS],
-                                   cookies=cookies, timeout=25)
+            response = session.get(url, params=params, headers=headers, cookies=cookies(), timeout=35)
             if response.status_code in (401, 403):
                 return None, "private_or_forbidden"
             if response.status_code == 404:
                 return None, "not_found_or_season_unavailable"
             response.raise_for_status()
             data = response.json()
-            if any(item.get("type") == "AUTH_LEAGUE_NOT_VISIBLE" for item in data.get("details", [])):
+            if isinstance(data, dict) and any(
+                d.get("type") == "AUTH_LEAGUE_NOT_VISIBLE" for d in data.get("details", [])
+            ):
                 return None, "private_or_forbidden"
-            if not isinstance(data.get("teams"), list):
-                return None, "unexpected_response_no_teams"
             return data, "ok"
         except (requests.RequestException, ValueError) as exc:
             if attempt == 2:
@@ -41,33 +46,126 @@ def fetch(session, league):
     return None, "unknown"
 
 
-def summarize(data, league):
-    target = next((team for team in data["teams"] if team.get("id") == league["team_id"]), None)
-    if target is None:
-        return {"status": "team_id_not_found", "available_team_ids": [t.get("id") for t in data["teams"]]}
+def team_name(team):
+    return " ".join(filter(None, [team.get("location"), team.get("nickname")])).strip() or team.get("name") or f"Team {team.get('id')}"
+
+
+def roster_entries(team):
     players = []
-    for entry in target.get("roster", {}).get("entries", []):
-        player = entry.get("playerPoolEntry", {}).get("player", {})
+    for entry in (team.get("roster") or {}).get("entries", []):
+        pool = entry.get("playerPoolEntry") or {}
+        player = pool.get("player") or {}
         players.append({
-            "player_id": player.get("id"),
+            "player_id": player.get("id") or entry.get("playerId"),
             "name": player.get("fullName"),
             "pro_team_id": player.get("proTeamId"),
             "injury_status": player.get("injuryStatus"),
             "lineup_slot_id": entry.get("lineupSlotId"),
             "eligible_slot_ids": player.get("eligibleSlots", []),
+            "applied_stat_total": pool.get("appliedStatTotal"),
         })
-    settings = data.get("settings", {})
+    return players
+
+
+def matchup_for(data, league, target):
+    period = (data.get("status") or {}).get("currentMatchupPeriod")
+    schedule = data.get("schedule") or []
+    match = next(
+        (m for m in schedule
+         if m.get("matchupPeriodId") == period
+         and league["team_id"] in ((m.get("home") or {}).get("teamId"), (m.get("away") or {}).get("teamId"))),
+        None
+    )
+    if match is None:
+        return {"status": "no_current_matchup", "matchup_period": period}
+    is_home = (match.get("home") or {}).get("teamId") == league["team_id"]
+    us = match.get("home") if is_home else match.get("away")
+    them = match.get("away") if is_home else match.get("home")
+    opp_id = (them or {}).get("teamId")
+    opp = next((t for t in data.get("teams", []) if t.get("id") == opp_id), None)
+    def score(side):
+        side = side or {}
+        return {
+            "team_id": side.get("teamId"),
+            "total_points": side.get("totalPoints"),
+            "projected_total_live": side.get("totalProjectedPointsLive"),
+        }
+    return {
+        "status": "ok", "matchup_period": period,
+        "scoring_period": data.get("scoringPeriodId"),
+        "winner": match.get("winner"),
+        "my_side": "home" if is_home else "away",
+        "my_score": score(us),
+        "opponent_score": score(them),
+        "opponent_name": team_name(opp) if opp else f"Team {opp_id}",
+        "opponent_roster": roster_entries(opp) if opp else [],
+        "opponent_roster_status": "ok" if opp and (opp.get("roster") or {}).get("entries") is not None else "unavailable",
+    }
+
+
+def free_agents(session, league):
+    url = BASE.format(**league)
+    # Separate league-specific query: do not accidentally treat rostered players as free agents.
+    query_filter = {
+        "players": {
+            "filterStatus": {"value": ["FREEAGENT", "WAIVERS"]},
+            "limit": FREE_AGENT_LIMIT,
+            "sortPercOwned": {"sortPriority": 1, "sortAsc": False},
+        }
+    }
+    result, status = fetch_json(
+        session, url,
+        params=[("view", "kona_player_info")],
+        headers={"X-Fantasy-Filter": json.dumps(query_filter, separators=(",", ":"))},
+    )
+    if status != "ok":
+        return {"status": status, "players": []}
+    if not isinstance(result, dict) or not isinstance(result.get("players"), list):
+        return {"status": "unexpected_response_no_player_pool", "players": []}
+    players = []
+    for row in result["players"]:
+        player = row.get("player") or (row.get("playerPoolEntry") or {}).get("player") or {}
+        # ESPN payloads may include owned players despite a server-side filter; exclude them.
+        owned = row.get("onTeamId")
+        if owned not in (None, 0, -1):
+            continue
+        players.append({
+            "player_id": player.get("id") or row.get("id"),
+            "name": player.get("fullName"),
+            "pro_team_id": player.get("proTeamId"),
+            "injury_status": player.get("injuryStatus"),
+            "eligible_slot_ids": player.get("eligibleSlots", []),
+            "percent_owned": player.get("ownership", {}).get("percentOwned") if isinstance(player.get("ownership"), dict) else None,
+            "on_team_id": owned,
+            "availability_status": (row.get("status") or row.get("playerPoolStatus")),
+            # ESPN's player statistics use multiple period/stat keys; preserve scoped raw
+            # values so future projections can be interpreted without invented totals.
+            "stats": (player.get("stats") or [])[:12],
+        })
+    return {"status": "ok", "count": len(players), "players": players, "limit": FREE_AGENT_LIMIT,
+            "note": "Top available-player sample, not necessarily the full waiver pool. Verify individual availability before acting."}
+
+
+def summarize(data, league, session):
+    target = next((team for team in data["teams"] if team.get("id") == league["team_id"]), None)
+    if target is None:
+        return {"status": "team_id_not_found", "available_team_ids": [t.get("id") for t in data["teams"]]}
+    settings = data.get("settings") or {}
+    matchup = matchup_for(data, league, target)
+    agents = free_agents(session, league)
     return {
         "status": "ok",
-        "team_name": " ".join(filter(None, [target.get("location"), target.get("nickname")])).strip() or target.get("name"),
-        "roster": players,
-        "roster_count": len(players),
+        "team_name": team_name(target),
+        "roster": roster_entries(target),
+        "roster_count": len(roster_entries(target)),
         "league_name": settings.get("name"),
         "scoring_settings": settings.get("scoringSettings", {}),
         "roster_settings": settings.get("rosterSettings", {}),
         "record": target.get("record", {}),
         "scoring_period": data.get("scoringPeriodId"),
-        "matchup_period": data.get("status", {}).get("currentMatchupPeriod"),
+        "matchup_period": (data.get("status") or {}).get("currentMatchupPeriod"),
+        "current_matchup": matchup,
+        "free_agents": agents,
     }
 
 
@@ -75,19 +173,31 @@ def main():
     leagues = json.loads((ROOT / "leagues.json").read_text(encoding="utf-8"))
     report = {"synced_at_utc": datetime.now(timezone.utc).isoformat(), "season": 2027, "leagues": []}
     with requests.Session() as session:
-        session.headers.update({"Accept": "application/json", "User-Agent": "FantasyRosterMonitor/1.0"})
+        session.headers.update({"Accept": "application/json", "User-Agent": "FantasyRosterMonitor/1.1"})
         for league in leagues:
-            data, status = fetch(session, league)
-            item = {**league, **(summarize(data, league) if data is not None else {"status": status})}
+            url = BASE.format(**league)
+            data, status = fetch_json(session, url, params=[("view", view) for view in VIEWS])
+            if status == "ok" and (not isinstance(data, dict) or not isinstance(data.get("teams"), list)):
+                status = "unexpected_response_no_teams"
+            item = {**league, **(summarize(data, league, session) if status == "ok" else {"status": status})}
             report["leagues"].append(item)
-            print(f"{league['label']} ({league['league_id']}): {item['status']}" +
-                  (f" | {item.get('team_name', '')} | {item.get('roster_count', 0)} players" if item['status'] == "ok" else ""))
-            time.sleep(1.5)
+            fa = item.get("free_agents", {})
+            match = item.get("current_matchup", {})
+            print(f"{item.get('league_name', league['label'])}: {item['status']}"
+                  f" | roster={item.get('roster_count', 0)}"
+                  f" | free_agents={fa.get('status', 'none')}({fa.get('count', 0)})"
+                  f" | matchup={match.get('status', 'none')}")
+            time.sleep(1)
     OUT.mkdir(exist_ok=True)
     output = OUT / "fantasy_snapshot.json"
     output.write_text(json.dumps(report, indent=2, ensure_ascii=False), encoding="utf-8")
     print(f"Snapshot: {output}")
-    return 0 if all(item["status"] == "ok" for item in report["leagues"]) else 1
+    # On partial ESPN/API failure preserve previous published successful snapshot.
+    return 0 if all(
+        item["status"] == "ok" and item.get("free_agents", {}).get("status") == "ok"
+        and item.get("current_matchup", {}).get("status") == "ok"
+        for item in report["leagues"]
+    ) else 1
 
 
 if __name__ == "__main__":
