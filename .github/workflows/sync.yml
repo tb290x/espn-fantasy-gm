@@ -1,14 +1,6 @@
 name: ESPN Fantasy GM - Roster Sync
 
 on:
-  push:
-    paths:
-      - 'sync.py'
-      - 'analytics.py'
-      - 'nba_context.py'
-      - 'nba_production.py'
-      - 'tests/**'
-      - '.github/workflows/sync.yml'
   workflow_dispatch:
   schedule:
     # Refresh before 7 AM recap, noon strategy and 5 PM pregame reports.
