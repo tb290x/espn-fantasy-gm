@@ -1,5 +1,5 @@
 {
-  "synced_at_utc": "2026-11-12T19:57:04.471608+00:00",
+  "synced_at_utc": "2026-11-12T19:58:57.633181+00:00",
   "season": 2027,
   "leagues": [
     {
@@ -26,17 +26,35 @@
           ],
           "applied_stat_total": 0.0,
           "production": {
-            "fantasy_total": 3226.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 64,
-            "fantasy_avg": 50.41,
-            "avg_minutes": 33.94,
+            "fantasy_avg": null,
+            "avg_minutes": 33.3,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 64 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 10,
+            "avg_minutes": 33.3,
+            "last_five_avg_minutes": 32.0,
+            "previous_five_avg_minutes": 34.6,
+            "minutes_change_last_five": -2.6,
+            "last_five_minutes": [
+              28.0,
+              27.0,
+              40.0,
+              38.0,
+              27.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         },
         {
@@ -59,17 +77,35 @@
           ],
           "applied_stat_total": 0.0,
           "production": {
-            "fantasy_total": 3524.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 80,
-            "fantasy_avg": 44.05,
-            "avg_minutes": 33.51,
+            "fantasy_avg": null,
+            "avg_minutes": 33.38,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 80 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 8,
+            "avg_minutes": 33.38,
+            "last_five_avg_minutes": 35.2,
+            "previous_five_avg_minutes": 30.33,
+            "minutes_change_last_five": 4.87,
+            "last_five_minutes": [
+              31.0,
+              39.0,
+              36.0,
+              38.0,
+              32.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         },
         {
@@ -90,17 +126,35 @@
           ],
           "applied_stat_total": 45.0,
           "production": {
-            "fantasy_total": 2420.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 62,
-            "fantasy_avg": 39.03,
-            "avg_minutes": 33.19,
+            "fantasy_avg": null,
+            "avg_minutes": 32.27,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 62 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 11,
+            "avg_minutes": 32.27,
+            "last_five_avg_minutes": 33.0,
+            "previous_five_avg_minutes": 31.0,
+            "minutes_change_last_five": 2.0,
+            "last_five_minutes": [
+              36.0,
+              30.0,
+              32.0,
+              35.0,
+              32.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         },
         {
@@ -119,17 +173,35 @@
           ],
           "applied_stat_total": 0.0,
           "production": {
-            "fantasy_total": 1549.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 45,
-            "fantasy_avg": 34.42,
-            "avg_minutes": 29.82,
+            "fantasy_avg": null,
+            "avg_minutes": 32.7,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 45 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 10,
+            "avg_minutes": 32.7,
+            "last_five_avg_minutes": 33.0,
+            "previous_five_avg_minutes": 32.4,
+            "minutes_change_last_five": 0.6,
+            "last_five_minutes": [
+              33.0,
+              36.0,
+              39.0,
+              32.0,
+              25.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         },
         {
@@ -152,17 +224,35 @@
           ],
           "applied_stat_total": 40.0,
           "production": {
-            "fantasy_total": 2044.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 52,
-            "fantasy_avg": 39.31,
-            "avg_minutes": 32.5,
+            "fantasy_avg": null,
+            "avg_minutes": 32.55,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 52 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 11,
+            "avg_minutes": 32.55,
+            "last_five_avg_minutes": 33.6,
+            "previous_five_avg_minutes": 31.2,
+            "minutes_change_last_five": 2.4,
+            "last_five_minutes": [
+              37.0,
+              38.0,
+              36.0,
+              29.0,
+              28.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         },
         {
@@ -183,17 +273,35 @@
           ],
           "applied_stat_total": 42.0,
           "production": {
-            "fantasy_total": 1173.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 33,
-            "fantasy_avg": 35.55,
-            "avg_minutes": 31.18,
+            "fantasy_avg": null,
+            "avg_minutes": 31.09,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 33 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 11,
+            "avg_minutes": 31.09,
+            "last_five_avg_minutes": 32.2,
+            "previous_five_avg_minutes": 29.8,
+            "minutes_change_last_five": 2.4,
+            "last_five_minutes": [
+              31.0,
+              33.0,
+              35.0,
+              27.0,
+              35.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         },
         {
@@ -212,17 +320,35 @@
           ],
           "applied_stat_total": 34.0,
           "production": {
-            "fantasy_total": 2703.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 77,
-            "fantasy_avg": 35.1,
-            "avg_minutes": 27.18,
+            "fantasy_avg": null,
+            "avg_minutes": 25.36,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 77 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 11,
+            "avg_minutes": 25.36,
+            "last_five_avg_minutes": 27.0,
+            "previous_five_avg_minutes": 24.6,
+            "minutes_change_last_five": 2.4,
+            "last_five_minutes": [
+              29.0,
+              28.0,
+              22.0,
+              26.0,
+              30.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         },
         {
@@ -293,17 +419,35 @@
           ],
           "applied_stat_total": 31.0,
           "production": {
-            "fantasy_total": 1499.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 48,
-            "fantasy_avg": 31.23,
-            "avg_minutes": 28.94,
+            "fantasy_avg": null,
+            "avg_minutes": 33.75,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 48 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 12,
+            "avg_minutes": 33.75,
+            "last_five_avg_minutes": 35.6,
+            "previous_five_avg_minutes": 34.4,
+            "minutes_change_last_five": 1.2,
+            "last_five_minutes": [
+              35.0,
+              39.0,
+              30.0,
+              35.0,
+              39.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         },
         {
@@ -324,17 +468,35 @@
           ],
           "applied_stat_total": 42.0,
           "production": {
-            "fantasy_total": 1910.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 64,
-            "fantasy_avg": 29.84,
-            "avg_minutes": 29.89,
+            "fantasy_avg": null,
+            "avg_minutes": 31.62,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 64 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 8,
+            "avg_minutes": 31.62,
+            "last_five_avg_minutes": 34.8,
+            "previous_five_avg_minutes": 26.33,
+            "minutes_change_last_five": 8.47,
+            "last_five_minutes": [
+              33.0,
+              31.0,
+              38.0,
+              33.0,
+              39.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         },
         {
@@ -355,17 +517,35 @@
           ],
           "applied_stat_total": 37.0,
           "production": {
-            "fantasy_total": 1753.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 53,
-            "fantasy_avg": 33.08,
-            "avg_minutes": 29.4,
+            "fantasy_avg": null,
+            "avg_minutes": 26.18,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 53 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 11,
+            "avg_minutes": 26.18,
+            "last_five_avg_minutes": 26.8,
+            "previous_five_avg_minutes": 26.6,
+            "minutes_change_last_five": 0.2,
+            "last_five_minutes": [
+              28.0,
+              31.0,
+              20.0,
+              25.0,
+              30.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         },
         {
@@ -388,17 +568,35 @@
           ],
           "applied_stat_total": 0.0,
           "production": {
-            "fantasy_total": 1790.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 67,
-            "fantasy_avg": 26.72,
-            "avg_minutes": 30.52,
+            "fantasy_avg": null,
+            "avg_minutes": 30.2,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 67 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 10,
+            "avg_minutes": 30.2,
+            "last_five_avg_minutes": 28.6,
+            "previous_five_avg_minutes": 31.8,
+            "minutes_change_last_five": -3.2,
+            "last_five_minutes": [
+              34.0,
+              25.0,
+              36.0,
+              27.0,
+              21.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         },
         {
@@ -421,17 +619,35 @@
           ],
           "applied_stat_total": 0.0,
           "production": {
-            "fantasy_total": 2381.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 77,
-            "fantasy_avg": 30.92,
-            "avg_minutes": 30.99,
+            "fantasy_avg": null,
+            "avg_minutes": 30.3,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 77 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 10,
+            "avg_minutes": 30.3,
+            "last_five_avg_minutes": 27.4,
+            "previous_five_avg_minutes": 33.2,
+            "minutes_change_last_five": -5.8,
+            "last_five_minutes": [
+              31.0,
+              31.0,
+              31.0,
+              26.0,
+              18.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         },
         {
@@ -452,17 +668,35 @@
           ],
           "applied_stat_total": 22.0,
           "production": {
-            "fantasy_total": 2096.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 82,
-            "fantasy_avg": 25.56,
-            "avg_minutes": 25.73,
+            "fantasy_avg": null,
+            "avg_minutes": 28.83,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 82 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 12,
+            "avg_minutes": 28.83,
+            "last_five_avg_minutes": 31.2,
+            "previous_five_avg_minutes": 29.0,
+            "minutes_change_last_five": 2.2,
+            "last_five_minutes": [
+              34.0,
+              36.0,
+              29.0,
+              29.0,
+              28.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         }
       ],
@@ -4456,8 +4690,8 @@
         "mapped_pro_teams": 31
       },
       "data_quality": {
-        "roster_fantasy_avg_coverage": 14,
-        "roster_current_total_coverage": 14,
+        "roster_fantasy_avg_coverage": 1,
+        "roster_current_total_coverage": 1,
         "roster_avg_minutes_coverage": 14,
         "roster_last_five_coverage": 0,
         "roster_count": 14,
@@ -4492,17 +4726,35 @@
           ],
           "applied_stat_total": 0.0,
           "production": {
-            "fantasy_total": 3226.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 64,
-            "fantasy_avg": 50.41,
-            "avg_minutes": 33.94,
+            "fantasy_avg": null,
+            "avg_minutes": 33.3,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 64 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 10,
+            "avg_minutes": 33.3,
+            "last_five_avg_minutes": 32.0,
+            "previous_five_avg_minutes": 34.6,
+            "minutes_change_last_five": -2.6,
+            "last_five_minutes": [
+              28.0,
+              27.0,
+              40.0,
+              38.0,
+              27.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         },
         {
@@ -4572,17 +4824,32 @@
           ],
           "applied_stat_total": 0.0,
           "production": {
-            "fantasy_total": 2726.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 72,
-            "fantasy_avg": 37.86,
-            "avg_minutes": 34.71,
+            "fantasy_avg": null,
+            "avg_minutes": 33.5,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 72 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 2,
+            "avg_minutes": 33.5,
+            "last_five_avg_minutes": null,
+            "previous_five_avg_minutes": null,
+            "minutes_change_last_five": null,
+            "last_five_minutes": [
+              41.0,
+              26.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         },
         {
@@ -4604,17 +4871,35 @@
           ],
           "applied_stat_total": 23.0,
           "production": {
-            "fantasy_total": 2658.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 65,
-            "fantasy_avg": 40.89,
-            "avg_minutes": 31.98,
+            "fantasy_avg": null,
+            "avg_minutes": 32.08,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 65 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 12,
+            "avg_minutes": 32.08,
+            "last_five_avg_minutes": 31.0,
+            "previous_five_avg_minutes": 32.2,
+            "minutes_change_last_five": -1.2,
+            "last_five_minutes": [
+              33.0,
+              32.0,
+              33.0,
+              24.0,
+              33.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         },
         {
@@ -4637,17 +4922,35 @@
           ],
           "applied_stat_total": 40.0,
           "production": {
-            "fantasy_total": 2044.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 52,
-            "fantasy_avg": 39.31,
-            "avg_minutes": 32.5,
+            "fantasy_avg": null,
+            "avg_minutes": 32.55,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 52 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 11,
+            "avg_minutes": 32.55,
+            "last_five_avg_minutes": 33.6,
+            "previous_five_avg_minutes": 31.2,
+            "minutes_change_last_five": 2.4,
+            "last_five_minutes": [
+              37.0,
+              38.0,
+              36.0,
+              29.0,
+              28.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         },
         {
@@ -4668,17 +4971,35 @@
           ],
           "applied_stat_total": 20.0,
           "production": {
-            "fantasy_total": 2381.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 68,
-            "fantasy_avg": 35.01,
-            "avg_minutes": 29.96,
+            "fantasy_avg": null,
+            "avg_minutes": 29.0,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 68 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 12,
+            "avg_minutes": 29.0,
+            "last_five_avg_minutes": 29.2,
+            "previous_five_avg_minutes": 28.2,
+            "minutes_change_last_five": 1.0,
+            "last_five_minutes": [
+              35.0,
+              28.0,
+              24.0,
+              30.0,
+              29.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         },
         {
@@ -4730,17 +5051,35 @@
           ],
           "applied_stat_total": 0.0,
           "production": {
-            "fantasy_total": 2421.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 76,
-            "fantasy_avg": 31.86,
-            "avg_minutes": 29.75,
+            "fantasy_avg": null,
+            "avg_minutes": 25.58,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 76 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 12,
+            "avg_minutes": 25.58,
+            "last_five_avg_minutes": 25.0,
+            "previous_five_avg_minutes": 27.0,
+            "minutes_change_last_five": -2.0,
+            "last_five_minutes": [
+              32.0,
+              25.0,
+              23.0,
+              21.0,
+              24.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         },
         {
@@ -4763,17 +5102,35 @@
           ],
           "applied_stat_total": 0.0,
           "production": {
-            "fantasy_total": 1305.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 37,
-            "fantasy_avg": 35.27,
-            "avg_minutes": 30.59,
+            "fantasy_avg": null,
+            "avg_minutes": 30.1,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 37 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 10,
+            "avg_minutes": 30.1,
+            "last_five_avg_minutes": 29.6,
+            "previous_five_avg_minutes": 30.6,
+            "minutes_change_last_five": -1.0,
+            "last_five_minutes": [
+              33.0,
+              35.0,
+              22.0,
+              28.0,
+              30.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         },
         {
@@ -4796,17 +5153,35 @@
           ],
           "applied_stat_total": 0.0,
           "production": {
-            "fantasy_total": 1097.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 39,
-            "fantasy_avg": 28.13,
-            "avg_minutes": 31.44,
+            "fantasy_avg": null,
+            "avg_minutes": 32.73,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 39 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 11,
+            "avg_minutes": 32.73,
+            "last_five_avg_minutes": 31.2,
+            "previous_five_avg_minutes": 34.0,
+            "minutes_change_last_five": -2.8,
+            "last_five_minutes": [
+              28.0,
+              35.0,
+              35.0,
+              25.0,
+              33.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         },
         {
@@ -4825,17 +5200,35 @@
           ],
           "applied_stat_total": 19.0,
           "production": {
-            "fantasy_total": 2078.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 78,
-            "fantasy_avg": 26.64,
-            "avg_minutes": 29.36,
+            "fantasy_avg": null,
+            "avg_minutes": 32.91,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 78 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 11,
+            "avg_minutes": 32.91,
+            "last_five_avg_minutes": 33.8,
+            "previous_five_avg_minutes": 32.4,
+            "minutes_change_last_five": 1.4,
+            "last_five_minutes": [
+              34.0,
+              34.0,
+              40.0,
+              33.0,
+              28.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         },
         {
@@ -4857,17 +5250,35 @@
           ],
           "applied_stat_total": 0.0,
           "production": {
-            "fantasy_total": 1894.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 73,
-            "fantasy_avg": 25.95,
-            "avg_minutes": 26.03,
+            "fantasy_avg": null,
+            "avg_minutes": 28.78,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 73 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 9,
+            "avg_minutes": 28.78,
+            "last_five_avg_minutes": 29.4,
+            "previous_five_avg_minutes": 28.0,
+            "minutes_change_last_five": 1.4,
+            "last_five_minutes": [
+              35.0,
+              31.0,
+              28.0,
+              24.0,
+              29.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         },
         {
@@ -4890,17 +5301,35 @@
           ],
           "applied_stat_total": 0.0,
           "production": {
-            "fantasy_total": 1221.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 65,
-            "fantasy_avg": 18.78,
-            "avg_minutes": 21.8,
+            "fantasy_avg": null,
+            "avg_minutes": 26.0,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 65 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 12,
+            "avg_minutes": 26.0,
+            "last_five_avg_minutes": 26.2,
+            "previous_five_avg_minutes": 25.4,
+            "minutes_change_last_five": 0.8,
+            "last_five_minutes": [
+              24.0,
+              29.0,
+              29.0,
+              26.0,
+              23.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         },
         {
@@ -4919,17 +5348,35 @@
           ],
           "applied_stat_total": 0.0,
           "production": {
-            "fantasy_total": 1421.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 72,
-            "fantasy_avg": 19.74,
-            "avg_minutes": 20.18,
+            "fantasy_avg": null,
+            "avg_minutes": 25.9,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 72 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 10,
+            "avg_minutes": 25.9,
+            "last_five_avg_minutes": 27.2,
+            "previous_five_avg_minutes": 24.6,
+            "minutes_change_last_five": 2.6,
+            "last_five_minutes": [
+              24.0,
+              23.0,
+              21.0,
+              32.0,
+              36.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         }
       ],
@@ -5813,6 +6260,22 @@
               "last_five_game_points": [],
               "source": "ESPN fantasy league-weighted actual stats",
               "coverage": "ESPN_season_average"
+            },
+            "nba_minutes_context": {
+              "status": "ok",
+              "games_with_minutes": 12,
+              "avg_minutes": 25.0,
+              "last_five_avg_minutes": 25.6,
+              "previous_five_avg_minutes": 26.4,
+              "minutes_change_last_five": -0.8,
+              "last_five_minutes": [
+                26.0,
+                26.0,
+                18.0,
+                24.0,
+                34.0
+              ],
+              "source": "ESPN NBA game logs; regular-season minutes only"
             }
           },
           {
@@ -5907,6 +6370,22 @@
               "last_five_game_points": [],
               "source": "ESPN fantasy league-weighted actual stats",
               "coverage": "ESPN_season_average"
+            },
+            "nba_minutes_context": {
+              "status": "ok",
+              "games_with_minutes": 11,
+              "avg_minutes": 26.18,
+              "last_five_avg_minutes": 26.8,
+              "previous_five_avg_minutes": 26.6,
+              "minutes_change_last_five": 0.2,
+              "last_five_minutes": [
+                28.0,
+                31.0,
+                20.0,
+                25.0,
+                30.0
+              ],
+              "source": "ESPN NBA game logs; regular-season minutes only"
             }
           },
           {
@@ -6040,6 +6519,22 @@
               "last_five_game_points": [],
               "source": "ESPN fantasy league-weighted actual stats",
               "coverage": "ESPN_season_average"
+            },
+            "nba_minutes_context": {
+              "status": "ok",
+              "games_with_minutes": 10,
+              "avg_minutes": 26.0,
+              "last_five_avg_minutes": 26.0,
+              "previous_five_avg_minutes": 26.0,
+              "minutes_change_last_five": 0.0,
+              "last_five_minutes": [
+                31.0,
+                28.0,
+                30.0,
+                20.0,
+                21.0
+              ],
+              "source": "ESPN NBA game logs; regular-season minutes only"
             }
           },
           {
@@ -8893,8 +9388,8 @@
         "mapped_pro_teams": 31
       },
       "data_quality": {
-        "roster_fantasy_avg_coverage": 14,
-        "roster_current_total_coverage": 14,
+        "roster_fantasy_avg_coverage": 2,
+        "roster_current_total_coverage": 2,
         "roster_avg_minutes_coverage": 14,
         "roster_last_five_coverage": 0,
         "roster_count": 14,
@@ -8933,17 +9428,35 @@
           ],
           "applied_stat_total": 0.0,
           "production": {
-            "fantasy_total": 2838.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 70,
-            "fantasy_avg": 40.54,
-            "avg_minutes": 33.56,
+            "fantasy_avg": null,
+            "avg_minutes": 34.2,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 70 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 10,
+            "avg_minutes": 34.2,
+            "last_five_avg_minutes": 36.0,
+            "previous_five_avg_minutes": 32.4,
+            "minutes_change_last_five": 3.6,
+            "last_five_minutes": [
+              40.0,
+              40.0,
+              33.0,
+              28.0,
+              39.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         },
         {
@@ -8964,17 +9477,35 @@
           ],
           "applied_stat_total": 51.0,
           "production": {
-            "fantasy_total": 3627.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 70,
-            "fantasy_avg": 51.81,
-            "avg_minutes": 33.44,
+            "fantasy_avg": null,
+            "avg_minutes": 32.83,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 70 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 12,
+            "avg_minutes": 32.83,
+            "last_five_avg_minutes": 32.4,
+            "previous_five_avg_minutes": 32.4,
+            "minutes_change_last_five": 0.0,
+            "last_five_minutes": [
+              33.0,
+              33.0,
+              37.0,
+              23.0,
+              36.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         },
         {
@@ -8995,17 +9526,35 @@
           ],
           "applied_stat_total": 43.0,
           "production": {
-            "fantasy_total": 2223.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 51,
-            "fantasy_avg": 43.59,
-            "avg_minutes": 34.57,
+            "fantasy_avg": null,
+            "avg_minutes": 35.25,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 51 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 12,
+            "avg_minutes": 35.25,
+            "last_five_avg_minutes": 34.2,
+            "previous_five_avg_minutes": 36.4,
+            "minutes_change_last_five": -2.2,
+            "last_five_minutes": [
+              34.0,
+              37.0,
+              38.0,
+              37.0,
+              25.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         },
         {
@@ -9028,17 +9577,32 @@
           ],
           "applied_stat_total": 0.0,
           "production": {
-            "fantasy_total": 3385.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 65,
-            "fantasy_avg": 52.08,
-            "avg_minutes": 32.11,
+            "fantasy_avg": null,
+            "avg_minutes": 26.0,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 65 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 2,
+            "avg_minutes": 26.0,
+            "last_five_avg_minutes": null,
+            "previous_five_avg_minutes": null,
+            "minutes_change_last_five": null,
+            "last_five_minutes": [
+              24.0,
+              28.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         },
         {
@@ -9061,17 +9625,35 @@
           ],
           "applied_stat_total": 47.0,
           "production": {
-            "fantasy_total": 2341.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 52,
-            "fantasy_avg": 45.02,
-            "avg_minutes": 32.5,
+            "fantasy_avg": null,
+            "avg_minutes": 32.55,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 52 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 11,
+            "avg_minutes": 32.55,
+            "last_five_avg_minutes": 33.6,
+            "previous_five_avg_minutes": 31.2,
+            "minutes_change_last_five": 2.4,
+            "last_five_minutes": [
+              37.0,
+              38.0,
+              36.0,
+              29.0,
+              28.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         },
         {
@@ -9092,17 +9674,35 @@
           ],
           "applied_stat_total": 46.0,
           "production": {
-            "fantasy_total": 1318.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 33,
-            "fantasy_avg": 39.94,
-            "avg_minutes": 31.18,
+            "fantasy_avg": null,
+            "avg_minutes": 31.09,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 33 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 11,
+            "avg_minutes": 31.09,
+            "last_five_avg_minutes": 32.2,
+            "previous_five_avg_minutes": 29.8,
+            "minutes_change_last_five": 2.4,
+            "last_five_minutes": [
+              31.0,
+              33.0,
+              35.0,
+              27.0,
+              35.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         },
         {
@@ -9152,17 +9752,35 @@
           ],
           "applied_stat_total": 41.0,
           "production": {
-            "fantasy_total": 1491.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 48,
-            "fantasy_avg": 31.06,
-            "avg_minutes": 30.21,
+            "fantasy_avg": null,
+            "avg_minutes": 23.14,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 48 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 7,
+            "avg_minutes": 23.14,
+            "last_five_avg_minutes": 20.8,
+            "previous_five_avg_minutes": null,
+            "minutes_change_last_five": null,
+            "last_five_minutes": [
+              7.0,
+              19.0,
+              19.0,
+              28.0,
+              31.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         },
         {
@@ -9183,17 +9801,35 @@
           ],
           "applied_stat_total": 0.0,
           "production": {
-            "fantasy_total": 2187.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 69,
-            "fantasy_avg": 31.7,
-            "avg_minutes": 27.29,
+            "fantasy_avg": null,
+            "avg_minutes": 31.36,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 69 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 11,
+            "avg_minutes": 31.36,
+            "last_five_avg_minutes": 35.6,
+            "previous_five_avg_minutes": 27.6,
+            "minutes_change_last_five": 8.0,
+            "last_five_minutes": [
+              38.0,
+              37.0,
+              34.0,
+              39.0,
+              30.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         },
         {
@@ -9214,17 +9850,35 @@
           ],
           "applied_stat_total": 47.0,
           "production": {
-            "fantasy_total": 2019.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 64,
-            "fantasy_avg": 31.55,
-            "avg_minutes": 29.89,
+            "fantasy_avg": null,
+            "avg_minutes": 31.62,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 64 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 8,
+            "avg_minutes": 31.62,
+            "last_five_avg_minutes": 34.8,
+            "previous_five_avg_minutes": 26.33,
+            "minutes_change_last_five": 8.47,
+            "last_five_minutes": [
+              33.0,
+              31.0,
+              38.0,
+              33.0,
+              39.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         },
         {
@@ -9245,17 +9899,35 @@
           ],
           "applied_stat_total": 0.0,
           "production": {
-            "fantasy_total": 1643.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 57,
-            "fantasy_avg": 28.82,
-            "avg_minutes": 25.81,
+            "fantasy_avg": null,
+            "avg_minutes": 27.27,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 57 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 11,
+            "avg_minutes": 27.27,
+            "last_five_avg_minutes": 29.4,
+            "previous_five_avg_minutes": 26.0,
+            "minutes_change_last_five": 3.4,
+            "last_five_minutes": [
+              35.0,
+              32.0,
+              30.0,
+              22.0,
+              28.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         },
         {
@@ -9277,17 +9949,35 @@
           ],
           "applied_stat_total": 0.0,
           "production": {
-            "fantasy_total": 1334.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 65,
-            "fantasy_avg": 20.52,
-            "avg_minutes": 13.83,
+            "fantasy_avg": null,
+            "avg_minutes": 26.0,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 65 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 10,
+            "avg_minutes": 26.0,
+            "last_five_avg_minutes": 26.0,
+            "previous_five_avg_minutes": 26.0,
+            "minutes_change_last_five": 0.0,
+            "last_five_minutes": [
+              31.0,
+              28.0,
+              30.0,
+              20.0,
+              21.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         },
         {
@@ -9306,17 +9996,35 @@
           ],
           "applied_stat_total": 43.0,
           "production": {
-            "fantasy_total": 1362.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 47,
-            "fantasy_avg": 28.98,
-            "avg_minutes": 24.3,
+            "fantasy_avg": null,
+            "avg_minutes": 25.0,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 47 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 12,
+            "avg_minutes": 25.0,
+            "last_five_avg_minutes": 25.6,
+            "previous_five_avg_minutes": 26.4,
+            "minutes_change_last_five": -0.8,
+            "last_five_minutes": [
+              26.0,
+              26.0,
+              18.0,
+              24.0,
+              34.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         },
         {
@@ -9339,17 +10047,35 @@
           ],
           "applied_stat_total": 4.0,
           "production": {
-            "fantasy_total": 1514.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 60,
-            "fantasy_avg": 25.23,
-            "avg_minutes": 25.9,
+            "fantasy_avg": null,
+            "avg_minutes": 23.75,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 60 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 12,
+            "avg_minutes": 23.75,
+            "last_five_avg_minutes": 23.0,
+            "previous_five_avg_minutes": 28.0,
+            "minutes_change_last_five": -5.0,
+            "last_five_minutes": [
+              27.0,
+              24.0,
+              23.0,
+              19.0,
+              22.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         },
         {
@@ -9368,17 +10094,35 @@
           ],
           "applied_stat_total": 0.0,
           "production": {
-            "fantasy_total": 1503.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 72,
-            "fantasy_avg": 20.88,
-            "avg_minutes": 20.18,
+            "fantasy_avg": null,
+            "avg_minutes": 25.9,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 72 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 10,
+            "avg_minutes": 25.9,
+            "last_five_avg_minutes": 27.2,
+            "previous_five_avg_minutes": 24.6,
+            "minutes_change_last_five": 2.6,
+            "last_five_minutes": [
+              24.0,
+              23.0,
+              21.0,
+              32.0,
+              36.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         }
       ],
@@ -10491,6 +11235,22 @@
               "last_five_game_points": [],
               "source": "ESPN fantasy league-weighted actual stats",
               "coverage": "ESPN_season_average"
+            },
+            "nba_minutes_context": {
+              "status": "ok",
+              "games_with_minutes": 9,
+              "avg_minutes": 28.78,
+              "last_five_avg_minutes": 29.4,
+              "previous_five_avg_minutes": 28.0,
+              "minutes_change_last_five": 1.4,
+              "last_five_minutes": [
+                35.0,
+                31.0,
+                28.0,
+                24.0,
+                29.0
+              ],
+              "source": "ESPN NBA game logs; regular-season minutes only"
             }
           },
           {
@@ -13396,8 +14156,8 @@
         "mapped_pro_teams": 31
       },
       "data_quality": {
-        "roster_fantasy_avg_coverage": 15,
-        "roster_current_total_coverage": 15,
+        "roster_fantasy_avg_coverage": 1,
+        "roster_current_total_coverage": 1,
         "roster_avg_minutes_coverage": 15,
         "roster_last_five_coverage": 0,
         "roster_count": 15,
@@ -13432,17 +14192,35 @@
           ],
           "applied_stat_total": 36.0,
           "production": {
-            "fantasy_total": 3773.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 68,
-            "fantasy_avg": 55.49,
-            "avg_minutes": 33.26,
+            "fantasy_avg": null,
+            "avg_minutes": 32.83,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 68 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 12,
+            "avg_minutes": 32.83,
+            "last_five_avg_minutes": 31.8,
+            "previous_five_avg_minutes": 32.8,
+            "minutes_change_last_five": -1.0,
+            "last_five_minutes": [
+              35.0,
+              30.0,
+              29.0,
+              29.0,
+              36.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         },
         {
@@ -13494,17 +14272,35 @@
           ],
           "applied_stat_total": 0.0,
           "production": {
-            "fantasy_total": 2858.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 72,
-            "fantasy_avg": 39.69,
-            "avg_minutes": 27.99,
+            "fantasy_avg": null,
+            "avg_minutes": 27.82,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 72 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 11,
+            "avg_minutes": 27.82,
+            "last_five_avg_minutes": 29.8,
+            "previous_five_avg_minutes": 25.6,
+            "minutes_change_last_five": 4.2,
+            "last_five_minutes": [
+              20.0,
+              33.0,
+              31.0,
+              35.0,
+              30.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         },
         {
@@ -13525,17 +14321,35 @@
           ],
           "applied_stat_total": 11.0,
           "production": {
-            "fantasy_total": 2265.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 54,
-            "fantasy_avg": 41.94,
-            "avg_minutes": 32.09,
+            "fantasy_avg": null,
+            "avg_minutes": 27.7,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 54 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 10,
+            "avg_minutes": 27.7,
+            "last_five_avg_minutes": 28.6,
+            "previous_five_avg_minutes": 26.8,
+            "minutes_change_last_five": 1.8,
+            "last_five_minutes": [
+              25.0,
+              32.0,
+              27.0,
+              34.0,
+              25.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         },
         {
@@ -13556,17 +14370,35 @@
           ],
           "applied_stat_total": 44.0,
           "production": {
-            "fantasy_total": 2043.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 51,
-            "fantasy_avg": 40.06,
-            "avg_minutes": 34.57,
+            "fantasy_avg": null,
+            "avg_minutes": 35.25,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 51 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 12,
+            "avg_minutes": 35.25,
+            "last_five_avg_minutes": 34.2,
+            "previous_five_avg_minutes": 36.4,
+            "minutes_change_last_five": -2.2,
+            "last_five_minutes": [
+              34.0,
+              37.0,
+              38.0,
+              37.0,
+              25.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         },
         {
@@ -13589,17 +14421,32 @@
           ],
           "applied_stat_total": 0.0,
           "production": {
-            "fantasy_total": 2726.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 72,
-            "fantasy_avg": 37.86,
-            "avg_minutes": 34.71,
+            "fantasy_avg": null,
+            "avg_minutes": 33.5,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 72 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 2,
+            "avg_minutes": 33.5,
+            "last_five_avg_minutes": null,
+            "previous_five_avg_minutes": null,
+            "minutes_change_last_five": null,
+            "last_five_minutes": [
+              41.0,
+              26.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         },
         {
@@ -13621,17 +14468,35 @@
           ],
           "applied_stat_total": 0.0,
           "production": {
-            "fantasy_total": 2279.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 77,
-            "fantasy_avg": 29.6,
-            "avg_minutes": 26.09,
+            "fantasy_avg": null,
+            "avg_minutes": 29.55,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 77 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 11,
+            "avg_minutes": 29.55,
+            "last_five_avg_minutes": 31.4,
+            "previous_five_avg_minutes": 27.0,
+            "minutes_change_last_five": 4.4,
+            "last_five_minutes": [
+              36.0,
+              27.0,
+              36.0,
+              26.0,
+              32.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         },
         {
@@ -13652,17 +14517,35 @@
           ],
           "applied_stat_total": 22.0,
           "production": {
-            "fantasy_total": 2941.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 79,
-            "fantasy_avg": 37.23,
-            "avg_minutes": 33.06,
+            "fantasy_avg": null,
+            "avg_minutes": 33.0,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 79 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 11,
+            "avg_minutes": 33.0,
+            "last_five_avg_minutes": 32.0,
+            "previous_five_avg_minutes": 33.0,
+            "minutes_change_last_five": -1.0,
+            "last_five_minutes": [
+              36.0,
+              31.0,
+              34.0,
+              30.0,
+              29.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         },
         {
@@ -13681,17 +14564,35 @@
           ],
           "applied_stat_total": 0.0,
           "production": {
-            "fantasy_total": 1549.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 45,
-            "fantasy_avg": 34.42,
-            "avg_minutes": 29.82,
+            "fantasy_avg": null,
+            "avg_minutes": 32.7,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 45 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 10,
+            "avg_minutes": 32.7,
+            "last_five_avg_minutes": 33.0,
+            "previous_five_avg_minutes": 32.4,
+            "minutes_change_last_five": 0.6,
+            "last_five_minutes": [
+              33.0,
+              36.0,
+              39.0,
+              32.0,
+              25.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         },
         {
@@ -13712,17 +14613,35 @@
           ],
           "applied_stat_total": 42.0,
           "production": {
-            "fantasy_total": 1173.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 33,
-            "fantasy_avg": 35.55,
-            "avg_minutes": 31.18,
+            "fantasy_avg": null,
+            "avg_minutes": 31.09,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 33 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 11,
+            "avg_minutes": 31.09,
+            "last_five_avg_minutes": 32.2,
+            "previous_five_avg_minutes": 29.8,
+            "minutes_change_last_five": 2.4,
+            "last_five_minutes": [
+              31.0,
+              33.0,
+              35.0,
+              27.0,
+              35.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         },
         {
@@ -13741,17 +14660,35 @@
           ],
           "applied_stat_total": 0.0,
           "production": {
-            "fantasy_total": 1653.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 38,
-            "fantasy_avg": 43.5,
-            "avg_minutes": 31.5,
+            "fantasy_avg": null,
+            "avg_minutes": 31.8,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 38 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 10,
+            "avg_minutes": 31.8,
+            "last_five_avg_minutes": 28.6,
+            "previous_five_avg_minutes": 35.0,
+            "minutes_change_last_five": -6.4,
+            "last_five_minutes": [
+              25.0,
+              33.0,
+              25.0,
+              29.0,
+              31.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         },
         {
@@ -13774,17 +14711,35 @@
           ],
           "applied_stat_total": 36.0,
           "production": {
-            "fantasy_total": 1825.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 57,
-            "fantasy_avg": 32.02,
-            "avg_minutes": 30.25,
+            "fantasy_avg": null,
+            "avg_minutes": 33.09,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 57 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 11,
+            "avg_minutes": 33.09,
+            "last_five_avg_minutes": 34.8,
+            "previous_five_avg_minutes": 32.8,
+            "minutes_change_last_five": 2.0,
+            "last_five_minutes": [
+              37.0,
+              33.0,
+              37.0,
+              36.0,
+              31.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         },
         {
@@ -13803,17 +14758,35 @@
           ],
           "applied_stat_total": 0.0,
           "production": {
-            "fantasy_total": 2598.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 74,
-            "fantasy_avg": 35.11,
-            "avg_minutes": 31.08,
+            "fantasy_avg": null,
+            "avg_minutes": 29.58,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 74 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 12,
+            "avg_minutes": 29.58,
+            "last_five_avg_minutes": 31.4,
+            "previous_five_avg_minutes": 29.4,
+            "minutes_change_last_five": 2.0,
+            "last_five_minutes": [
+              33.0,
+              31.0,
+              33.0,
+              30.0,
+              30.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         },
         {
@@ -13835,17 +14808,35 @@
           ],
           "applied_stat_total": 0.0,
           "production": {
-            "fantasy_total": 1894.0,
+            "fantasy_total": null,
             "games_played_verified": null,
             "games_played_inferred_from_average": 73,
-            "fantasy_avg": 25.95,
-            "avg_minutes": 26.03,
+            "fantasy_avg": null,
+            "avg_minutes": 28.78,
             "last_five_fantasy_avg": null,
             "prior_five_fantasy_avg": null,
             "recent_trend_delta": null,
             "last_five_game_points": [],
             "source": "ESPN fantasy league-weighted actual stats",
-            "coverage": "ESPN_season_average"
+            "coverage": "rejected_inconsistent_season_game_count",
+            "warning": "ESPN aggregate implied 73 games but scoring period is 24; aggregate is not verified current season data.",
+            "avg_minutes_source": "ESPN NBA game logs"
+          },
+          "nba_minutes_context": {
+            "status": "ok",
+            "games_with_minutes": 9,
+            "avg_minutes": 28.78,
+            "last_five_avg_minutes": 29.4,
+            "previous_five_avg_minutes": 28.0,
+            "minutes_change_last_five": 1.4,
+            "last_five_minutes": [
+              35.0,
+              31.0,
+              28.0,
+              24.0,
+              29.0
+            ],
+            "source": "ESPN NBA game logs; regular-season minutes only"
           }
         }
       ],
@@ -14709,6 +15700,19 @@
               "last_five_game_points": [],
               "source": "ESPN fantasy league-weighted actual stats",
               "coverage": "ESPN_season_average"
+            },
+            "nba_minutes_context": {
+              "status": "ok",
+              "games_with_minutes": 2,
+              "avg_minutes": 26.0,
+              "last_five_avg_minutes": null,
+              "previous_five_avg_minutes": null,
+              "minutes_change_last_five": null,
+              "last_five_minutes": [
+                24.0,
+                28.0
+              ],
+              "source": "ESPN NBA game logs; regular-season minutes only"
             }
           },
           {
@@ -17884,8 +18888,8 @@
         "mapped_pro_teams": 31
       },
       "data_quality": {
-        "roster_fantasy_avg_coverage": 14,
-        "roster_current_total_coverage": 14,
+        "roster_fantasy_avg_coverage": 1,
+        "roster_current_total_coverage": 1,
         "roster_avg_minutes_coverage": 14,
         "roster_last_five_coverage": 0,
         "roster_count": 14,
@@ -17900,7 +18904,7 @@
   "nba_minutes_feed": {
     "source": "ESPN NBA athlete game logs",
     "unique_players_seen": 81,
-    "api_calls": 4,
+    "api_calls": 45,
     "covered_or_previously_known": 80,
     "unavailable_or_failed": 1,
     "max_calls": 95,
