@@ -5,6 +5,7 @@ on:
     paths:
       - 'analytics.py'
       - 'sync.py'
+      - 'nba_context.py'
       - 'tests/**'
       - '.github/workflows/tests.yml'
   workflow_dispatch:
@@ -22,6 +23,6 @@ jobs:
         with:
           python-version: '3.12'
       - name: Compile both Python modules
-        run: python -m py_compile analytics.py sync.py
+        run: python -m py_compile analytics.py nba_context.py sync.py
       - name: Run offline tests (no ESPN account credentials needed)
         run: python -m unittest discover -s tests -v
