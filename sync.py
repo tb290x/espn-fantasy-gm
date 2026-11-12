@@ -163,6 +163,8 @@ def summarize(data, league, session):
         "league_name": settings.get("name"),
         "scoring_settings": settings.get("scoringSettings", {}),
         "roster_settings": settings.get("rosterSettings", {}),
+        "acquisition_settings": settings.get("acquisitionSettings", {}),
+        "my_transaction_counter": target.get("transactionCounter", {}),
         "schedule_settings": {
             "matchupPeriods": (settings.get("scheduleSettings") or {}).get("matchupPeriods", {}),
             "matchupPeriodLength": (settings.get("scheduleSettings") or {}).get("matchupPeriodLength"),
@@ -214,7 +216,7 @@ def main():
                                item.get("matchup_period"),
                                item.get("scoring_period"))
         periods_by_league[item["league_id"]] = period
-        date_union.update(period.get("dates") or [])
+        date_union.update(period.get("full_matchup_dates") or period.get("dates") or [])
     if date_union:
         with requests.Session() as schedule_session:
             schedule = fetch_nba_schedule(schedule_session, sorted(date_union))
