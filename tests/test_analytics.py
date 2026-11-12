@@ -2,6 +2,7 @@
 import unittest
 from datetime import date
 from analytics import player_production, matchup_dates, pro_team_abbr_map, daily_capacity, scenario_delta
+from sync import reject_impossible_season_stats
 
 class TestFantasyAnalytics(unittest.TestCase):
     def test_espn_stat_source_and_authoritative_average(self):
@@ -25,6 +26,17 @@ class TestFantasyAnalytics(unittest.TestCase):
         self.assertEqual(s["avg_minutes"], 31)
         self.assertEqual(s["last_five_fantasy_avg"], round((31+28+36)/3,2))
         self.assertEqual(s["games_played_verified"], 3)
+
+    def test_reject_impossible_midseason_totals(self):
+        item={"scoring_period":24,"roster":[{"production":{
+            "fantasy_total":3226,"fantasy_avg":50.41,
+            "games_played_inferred_from_average":64,"avg_minutes":33.9
+        }}],"free_agents":{"players":[]}}
+        reject_impossible_season_stats(item)
+        prod=item["roster"][0]["production"]
+        self.assertIsNone(prod["fantasy_total"])
+        self.assertIsNone(prod["fantasy_avg"])
+        self.assertEqual(prod["coverage"],"rejected_inconsistent_season_game_count")
 
     def test_no_fabricated_average(self):
         s = player_production({"stats":[]})
