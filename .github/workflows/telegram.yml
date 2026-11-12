@@ -1,11 +1,6 @@
 name: Fantasy GM - Telegram Delivery
 
 on:
-  # First commit tests the bot connection once. Later pushes to source code
-  # do not cause extra Telegram reports.
-  push:
-    paths:
-      - '.github/workflows/telegram.yml'
   workflow_dispatch:
     inputs:
       mode:
