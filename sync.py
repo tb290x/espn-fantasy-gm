@@ -232,6 +232,24 @@ def main():
         )
         pcount = sum(bool(p.get("production",{}).get("fantasy_avg") is not None)
                      for p in item.get("roster", []))
+        performance = [p.get("production") or {} for p in item.get("roster",[])]
+        fa_performance = [p.get("production") or {} for p in (item.get("free_agents") or {}).get("players",[])]
+        item["data_quality"] = {
+            "roster_fantasy_avg_coverage":sum(p.get("fantasy_avg") is not None for p in performance),
+            "roster_current_total_coverage":sum(p.get("fantasy_total") is not None for p in performance),
+            "roster_avg_minutes_coverage":sum(p.get("avg_minutes") is not None for p in performance),
+            "roster_last_five_coverage":sum(p.get("last_five_fantasy_avg") is not None for p in performance),
+            "roster_count":len(performance),
+            "free_agents_fantasy_avg_coverage":sum(p.get("fantasy_avg") is not None for p in fa_performance),
+            "free_agents_count":len(fa_performance),
+            "week_status":item["week_analysis"].get("status"),
+            "recommendation_ready":(
+                item["week_analysis"].get("status") == "ok"
+                and all(p.get("fantasy_avg") is not None for p in performance)
+                and all(p.get("avg_minutes") is not None for p in performance)
+            ),
+            "notes":"When recommendation_ready is false, present partial comparisons only; never claim full four-factor validation."
+        }
         print(f"  {item.get('league_name')}: week={item['week_analysis'].get('status')}"
               f" | performance_coverage={pcount}/{item.get('roster_count',0)}")
     OUT.mkdir(exist_ok=True)
