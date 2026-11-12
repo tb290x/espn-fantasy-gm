@@ -12,6 +12,7 @@ from pathlib import Path
 
 import requests
 from analytics import player_production, pro_team_abbr_map, matchup_dates, fetch_nba_schedule, build_week_analysis
+from nba_context import enrich_minutes
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "output"
@@ -196,6 +197,11 @@ def main():
                   f" | free_agents={fa.get('status', 'none')}({fa.get('count', 0)})"
                   f" | matchup={match.get('status', 'none')}")
             time.sleep(1)
+    # Fill missing minutes with conservative ESPN NBA game-log lookups, once
+    # per unique player across leagues. All future comparisons remain based
+    # on each league's ESPN scoring rules.
+    with requests.Session() as nba_session:
+        report["nba_minutes_feed"] = enrich_minutes(nba_session, report["leagues"], 2027)
     # ESPN fantasy pro team IDs must be mapped from ESPN season metadata,
     # never guessed from numeric identifiers.
     season_url = "https://lm-api-reads.fantasy.espn.com/apis/v3/games/fba/seasons/2027"
