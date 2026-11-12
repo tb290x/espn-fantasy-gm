@@ -1,0 +1,1782 @@
+{
+  "synced_at_utc": "2026-11-12T18:56:43.797104+00:00",
+  "season": 2027,
+  "leagues": [
+    {
+      "label": "League 1",
+      "league_id": 1099686663,
+      "team_id": 1,
+      "season": 2027,
+      "status": "ok",
+      "team_name": "Belt To Ass",
+      "roster": [
+        {
+          "player_id": 4432166,
+          "name": "Cade Cunningham",
+          "pro_team_id": 8,
+          "injury_status": "ACTIVE",
+          "lineup_slot_id": 0,
+          "eligible_slot_ids": [
+            0,
+            5,
+            8,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 4433134,
+          "name": "Scottie Barnes",
+          "pro_team_id": 28,
+          "injury_status": "OUT",
+          "lineup_slot_id": 13,
+          "eligible_slot_ids": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 3149673,
+          "name": "Pascal Siakam",
+          "pro_team_id": 11,
+          "injury_status": "ACTIVE",
+          "lineup_slot_id": 6,
+          "eligible_slot_ids": [
+            3,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 4396907,
+          "name": "Darius Garland",
+          "pro_team_id": 12,
+          "injury_status": "ACTIVE",
+          "lineup_slot_id": 12,
+          "eligible_slot_ids": [
+            0,
+            5,
+            8,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 4278104,
+          "name": "Michael Porter Jr.",
+          "pro_team_id": 17,
+          "injury_status": "ACTIVE",
+          "lineup_slot_id": 11,
+          "eligible_slot_ids": [
+            2,
+            3,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 4395725,
+          "name": "Tyler Herro",
+          "pro_team_id": 15,
+          "injury_status": "ACTIVE",
+          "lineup_slot_id": 11,
+          "eligible_slot_ids": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 5105565,
+          "name": "Donovan Clingan",
+          "pro_team_id": 22,
+          "injury_status": "ACTIVE",
+          "lineup_slot_id": 4,
+          "eligible_slot_ids": [
+            4,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 2991230,
+          "name": "Fred VanVleet",
+          "pro_team_id": 10,
+          "injury_status": "ACTIVE",
+          "lineup_slot_id": 11,
+          "eligible_slot_ids": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 5174563,
+          "name": "Kyshawn George",
+          "pro_team_id": 27,
+          "injury_status": "ACTIVE",
+          "lineup_slot_id": 2,
+          "eligible_slot_ids": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 4712849,
+          "name": "Anthony Black",
+          "pro_team_id": 19,
+          "injury_status": "ACTIVE",
+          "lineup_slot_id": 5,
+          "eligible_slot_ids": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 3995,
+          "name": "Jrue Holiday",
+          "pro_team_id": 22,
+          "injury_status": "ACTIVE",
+          "lineup_slot_id": 12,
+          "eligible_slot_ids": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 4395630,
+          "name": "Devin Vassell",
+          "pro_team_id": 24,
+          "injury_status": "DAY_TO_DAY",
+          "lineup_slot_id": 12,
+          "eligible_slot_ids": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 4066383,
+          "name": "Miles Bridges",
+          "pro_team_id": 21,
+          "injury_status": "ACTIVE",
+          "lineup_slot_id": 3,
+          "eligible_slot_ids": [
+            2,
+            3,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 5144091,
+          "name": "Jeremiah Fears",
+          "pro_team_id": 3,
+          "injury_status": "ACTIVE",
+          "lineup_slot_id": 12,
+          "eligible_slot_ids": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ]
+        }
+      ],
+      "roster_count": 14,
+      "league_name": "ZA 2027 League",
+      "scoring_settings": {
+        "allowOutOfPositionScoring": false,
+        "homeTeamBonus": 0,
+        "matchupTieRule": "NONE",
+        "matchupTieRuleBy": 0,
+        "playerRankType": "STANDARD",
+        "playoffHomeTeamBonus": 0,
+        "playoffMatchupTieRule": "NONE",
+        "playoffMatchupTieRuleBy": 0,
+        "scoringItems": [
+          {
+            "isReverseItem": false,
+            "leagueRanking": 0.0,
+            "leagueTotal": 0.0,
+            "points": -2.0,
+            "pointsOverrides": {},
+            "statId": 11
+          },
+          {
+            "isReverseItem": false,
+            "leagueRanking": 0.0,
+            "leagueTotal": 0.0,
+            "points": -1.0,
+            "pointsOverrides": {},
+            "statId": 14
+          },
+          {
+            "isReverseItem": false,
+            "leagueRanking": 0.0,
+            "leagueTotal": 0.0,
+            "points": -1.0,
+            "pointsOverrides": {},
+            "statId": 16
+          },
+          {
+            "isReverseItem": false,
+            "leagueRanking": 0.0,
+            "leagueTotal": 0.0,
+            "points": 1.0,
+            "pointsOverrides": {},
+            "statId": 0
+          },
+          {
+            "isReverseItem": false,
+            "leagueRanking": 0.0,
+            "leagueTotal": 0.0,
+            "points": 1.0,
+            "pointsOverrides": {},
+            "statId": 6
+          },
+          {
+            "isReverseItem": false,
+            "leagueRanking": 0.0,
+            "leagueTotal": 0.0,
+            "points": 1.0,
+            "pointsOverrides": {},
+            "statId": 15
+          },
+          {
+            "isReverseItem": false,
+            "leagueRanking": 0.0,
+            "leagueTotal": 0.0,
+            "points": 1.0,
+            "pointsOverrides": {},
+            "statId": 17
+          },
+          {
+            "isReverseItem": false,
+            "leagueRanking": 0.0,
+            "leagueTotal": 0.0,
+            "points": 2.0,
+            "pointsOverrides": {},
+            "statId": 3
+          },
+          {
+            "isReverseItem": false,
+            "leagueRanking": 0.0,
+            "leagueTotal": 0.0,
+            "points": 2.0,
+            "pointsOverrides": {},
+            "statId": 13
+          },
+          {
+            "isReverseItem": false,
+            "leagueRanking": 0.0,
+            "leagueTotal": 0.0,
+            "points": 4.0,
+            "pointsOverrides": {},
+            "statId": 1
+          },
+          {
+            "isReverseItem": false,
+            "leagueRanking": 0.0,
+            "leagueTotal": 0.0,
+            "points": 4.0,
+            "pointsOverrides": {},
+            "statId": 2
+          }
+        ],
+        "scoringType": "H2H_POINTS"
+      },
+      "roster_settings": {
+        "autoPilotTypeSupported": "NONE",
+        "isBenchUnlimited": true,
+        "isUsingUndroppableList": true,
+        "lineupLocktimeType": "INDIVIDUAL_GAME",
+        "lineupSlotCounts": {
+          "0": 1,
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1,
+          "6": 1,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 3,
+          "12": 3,
+          "13": 1,
+          "14": 0
+        },
+        "lineupSlotStatLimits": {},
+        "moveLimit": -1,
+        "positionLimits": {
+          "0": 0,
+          "1": -1,
+          "2": -1,
+          "3": -1,
+          "4": -1,
+          "5": 4
+        },
+        "rosterLocktimeType": "FIRSTGAME_SCORINGPERIOD",
+        "universeIds": [
+          0
+        ]
+      },
+      "record": {
+        "away": {
+          "gamesBack": 0.0,
+          "losses": 1,
+          "percentage": 0.5,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 1,
+          "streakType": "WIN",
+          "ties": 0,
+          "wins": 1
+        },
+        "division": {
+          "gamesBack": 1.0,
+          "losses": 1,
+          "percentage": 0.6666666666666666,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 1,
+          "streakType": "WIN",
+          "ties": 0,
+          "wins": 2
+        },
+        "home": {
+          "gamesBack": 0.0,
+          "losses": 0,
+          "percentage": 1.0,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 1,
+          "streakType": "WIN",
+          "ties": 0,
+          "wins": 1
+        },
+        "overall": {
+          "gamesBack": 1.0,
+          "losses": 1,
+          "percentage": 0.6666666666666666,
+          "pointsAgainst": 4254.0,
+          "pointsFor": 4645.0,
+          "streakLength": 1,
+          "streakType": "WIN",
+          "ties": 0,
+          "wins": 2
+        }
+      },
+      "scoring_period": 24,
+      "matchup_period": 4
+    },
+    {
+      "label": "League 2",
+      "league_id": 1758959806,
+      "team_id": 3,
+      "season": 2027,
+      "status": "ok",
+      "team_name": "tabias's Talented Team",
+      "roster": [
+        {
+          "player_id": 4432166,
+          "name": "Cade Cunningham",
+          "pro_team_id": 8,
+          "injury_status": "ACTIVE",
+          "lineup_slot_id": 0,
+          "eligible_slot_ids": [
+            0,
+            5,
+            8,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 4396993,
+          "name": "Tyrese Haliburton",
+          "pro_team_id": 11,
+          "injury_status": "OUT",
+          "lineup_slot_id": 1,
+          "eligible_slot_ids": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 4432573,
+          "name": "Paolo Banchero",
+          "pro_team_id": 19,
+          "injury_status": "OUT",
+          "lineup_slot_id": 13,
+          "eligible_slot_ids": [
+            2,
+            3,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 4432158,
+          "name": "Evan Mobley",
+          "pro_team_id": 5,
+          "injury_status": "ACTIVE",
+          "lineup_slot_id": 4,
+          "eligible_slot_ids": [
+            3,
+            4,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 4278104,
+          "name": "Michael Porter Jr.",
+          "pro_team_id": 17,
+          "injury_status": "ACTIVE",
+          "lineup_slot_id": 6,
+          "eligible_slot_ids": [
+            2,
+            3,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 4845367,
+          "name": "Stephon Castle",
+          "pro_team_id": 24,
+          "injury_status": "ACTIVE",
+          "lineup_slot_id": 12,
+          "eligible_slot_ids": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 4065733,
+          "name": "Ty Jerome",
+          "pro_team_id": 29,
+          "injury_status": "ACTIVE",
+          "lineup_slot_id": 5,
+          "eligible_slot_ids": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 2490149,
+          "name": "CJ McCollum",
+          "pro_team_id": 1,
+          "injury_status": "ACTIVE",
+          "lineup_slot_id": 12,
+          "eligible_slot_ids": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 4251,
+          "name": "Paul George",
+          "pro_team_id": 2,
+          "injury_status": "DAY_TO_DAY",
+          "lineup_slot_id": 2,
+          "eligible_slot_ids": [
+            2,
+            3,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 3064440,
+          "name": "Zach LaVine",
+          "pro_team_id": 23,
+          "injury_status": "ACTIVE",
+          "lineup_slot_id": 11,
+          "eligible_slot_ids": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 4277847,
+          "name": "Wendell Carter Jr.",
+          "pro_team_id": 19,
+          "injury_status": "ACTIVE",
+          "lineup_slot_id": 11,
+          "eligible_slot_ids": [
+            4,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 4433249,
+          "name": "Moussa Diabate",
+          "pro_team_id": 30,
+          "injury_status": "ACTIVE",
+          "lineup_slot_id": 3,
+          "eligible_slot_ids": [
+            3,
+            4,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 4397183,
+          "name": "Aaron Wiggins",
+          "pro_team_id": 1,
+          "injury_status": "ACTIVE",
+          "lineup_slot_id": 12,
+          "eligible_slot_ids": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 5107199,
+          "name": "Daniss Jenkins",
+          "pro_team_id": 8,
+          "injury_status": "ACTIVE",
+          "lineup_slot_id": 11,
+          "eligible_slot_ids": [
+            0,
+            5,
+            8,
+            11,
+            12,
+            13
+          ]
+        }
+      ],
+      "roster_count": 14,
+      "league_name": "New Orleans Pro H2H Points League",
+      "scoring_settings": {
+        "allowOutOfPositionScoring": false,
+        "homeTeamBonus": 0,
+        "matchupTieRule": "NONE",
+        "matchupTieRuleBy": 0,
+        "playerRankType": "STANDARD",
+        "playoffHomeTeamBonus": 0,
+        "playoffMatchupTieRule": "NONE",
+        "playoffMatchupTieRuleBy": 0,
+        "scoringItems": [
+          {
+            "isReverseItem": false,
+            "leagueRanking": 0.0,
+            "leagueTotal": 0.0,
+            "points": -2.0,
+            "pointsOverrides": {},
+            "statId": 11
+          },
+          {
+            "isReverseItem": false,
+            "leagueRanking": 0.0,
+            "leagueTotal": 0.0,
+            "points": -1.0,
+            "pointsOverrides": {},
+            "statId": 14
+          },
+          {
+            "isReverseItem": false,
+            "leagueRanking": 0.0,
+            "leagueTotal": 0.0,
+            "points": -1.0,
+            "pointsOverrides": {},
+            "statId": 16
+          },
+          {
+            "isReverseItem": false,
+            "leagueRanking": 0.0,
+            "leagueTotal": 0.0,
+            "points": 1.0,
+            "pointsOverrides": {},
+            "statId": 0
+          },
+          {
+            "isReverseItem": false,
+            "leagueRanking": 0.0,
+            "leagueTotal": 0.0,
+            "points": 1.0,
+            "pointsOverrides": {},
+            "statId": 6
+          },
+          {
+            "isReverseItem": false,
+            "leagueRanking": 0.0,
+            "leagueTotal": 0.0,
+            "points": 1.0,
+            "pointsOverrides": {},
+            "statId": 15
+          },
+          {
+            "isReverseItem": false,
+            "leagueRanking": 0.0,
+            "leagueTotal": 0.0,
+            "points": 1.0,
+            "pointsOverrides": {},
+            "statId": 17
+          },
+          {
+            "isReverseItem": false,
+            "leagueRanking": 0.0,
+            "leagueTotal": 0.0,
+            "points": 2.0,
+            "pointsOverrides": {},
+            "statId": 3
+          },
+          {
+            "isReverseItem": false,
+            "leagueRanking": 0.0,
+            "leagueTotal": 0.0,
+            "points": 2.0,
+            "pointsOverrides": {},
+            "statId": 13
+          },
+          {
+            "isReverseItem": false,
+            "leagueRanking": 0.0,
+            "leagueTotal": 0.0,
+            "points": 4.0,
+            "pointsOverrides": {},
+            "statId": 1
+          },
+          {
+            "isReverseItem": false,
+            "leagueRanking": 0.0,
+            "leagueTotal": 0.0,
+            "points": 4.0,
+            "pointsOverrides": {},
+            "statId": 2
+          }
+        ],
+        "scoringType": "H2H_POINTS"
+      },
+      "roster_settings": {
+        "autoPilotTypeSupported": "NONE",
+        "isBenchUnlimited": true,
+        "isUsingUndroppableList": true,
+        "lineupLocktimeType": "INDIVIDUAL_GAME",
+        "lineupSlotCounts": {
+          "0": 1,
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1,
+          "6": 1,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 3,
+          "12": 3,
+          "13": 1,
+          "14": 0
+        },
+        "lineupSlotStatLimits": {},
+        "moveLimit": -1,
+        "positionLimits": {
+          "0": 0,
+          "1": -1,
+          "2": -1,
+          "3": -1,
+          "4": -1,
+          "5": 4
+        },
+        "rosterLocktimeType": "FIRSTGAME_SCORINGPERIOD",
+        "universeIds": [
+          0
+        ]
+      },
+      "record": {
+        "away": {
+          "gamesBack": 0.0,
+          "losses": 1,
+          "percentage": 0.5,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 1,
+          "streakType": "LOSS",
+          "ties": 0,
+          "wins": 1
+        },
+        "division": {
+          "gamesBack": 1.0,
+          "losses": 1,
+          "percentage": 0.6666666666666666,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 1,
+          "streakType": "WIN",
+          "ties": 0,
+          "wins": 2
+        },
+        "home": {
+          "gamesBack": 0.0,
+          "losses": 0,
+          "percentage": 1.0,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 1,
+          "streakType": "WIN",
+          "ties": 0,
+          "wins": 1
+        },
+        "overall": {
+          "gamesBack": 1.0,
+          "losses": 1,
+          "percentage": 0.6666666666666666,
+          "pointsAgainst": 3644.0,
+          "pointsFor": 4094.0,
+          "streakLength": 1,
+          "streakType": "WIN",
+          "ties": 0,
+          "wins": 2
+        }
+      },
+      "scoring_period": 24,
+      "matchup_period": 4
+    },
+    {
+      "label": "League 3",
+      "league_id": 2116525890,
+      "team_id": 10,
+      "season": 2027,
+      "status": "ok",
+      "team_name": "TB's Terrifying Team",
+      "roster": [
+        {
+          "player_id": 5041939,
+          "name": "Cooper Flagg",
+          "pro_team_id": 6,
+          "injury_status": "ACTIVE",
+          "lineup_slot_id": 2,
+          "eligible_slot_ids": [
+            2,
+            3,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 3908809,
+          "name": "Donovan Mitchell",
+          "pro_team_id": 5,
+          "injury_status": "ACTIVE",
+          "lineup_slot_id": 5,
+          "eligible_slot_ids": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 4066457,
+          "name": "Austin Reaves",
+          "pro_team_id": 13,
+          "injury_status": "DAY_TO_DAY",
+          "lineup_slot_id": 11,
+          "eligible_slot_ids": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 6450,
+          "name": "Kawhi Leonard",
+          "pro_team_id": 28,
+          "injury_status": "OUT",
+          "lineup_slot_id": 13,
+          "eligible_slot_ids": [
+            2,
+            3,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 4278104,
+          "name": "Michael Porter Jr.",
+          "pro_team_id": 17,
+          "injury_status": "ACTIVE",
+          "lineup_slot_id": 6,
+          "eligible_slot_ids": [
+            2,
+            3,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 4395725,
+          "name": "Tyler Herro",
+          "pro_team_id": 15,
+          "injury_status": "ACTIVE",
+          "lineup_slot_id": 11,
+          "eligible_slot_ids": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 4065733,
+          "name": "Ty Jerome",
+          "pro_team_id": 29,
+          "injury_status": "ACTIVE",
+          "lineup_slot_id": 1,
+          "eligible_slot_ids": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 4017837,
+          "name": "Ivica Zubac",
+          "pro_team_id": 11,
+          "injury_status": "ACTIVE",
+          "lineup_slot_id": 12,
+          "eligible_slot_ids": [
+            4,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 4397002,
+          "name": "Ayo Dosunmu",
+          "pro_team_id": 16,
+          "injury_status": "ACTIVE",
+          "lineup_slot_id": 0,
+          "eligible_slot_ids": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 4712849,
+          "name": "Anthony Black",
+          "pro_team_id": 19,
+          "injury_status": "ACTIVE",
+          "lineup_slot_id": 11,
+          "eligible_slot_ids": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 4900671,
+          "name": "Ajay Mitchell",
+          "pro_team_id": 25,
+          "injury_status": "DAY_TO_DAY",
+          "lineup_slot_id": 13,
+          "eligible_slot_ids": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 4278562,
+          "name": "Paul Reed",
+          "pro_team_id": 8,
+          "injury_status": "ACTIVE",
+          "lineup_slot_id": 3,
+          "eligible_slot_ids": [
+            3,
+            4,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 4433137,
+          "name": "Ziaire Williams",
+          "pro_team_id": 13,
+          "injury_status": "ACTIVE",
+          "lineup_slot_id": 12,
+          "eligible_slot_ids": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 4222252,
+          "name": "Isaiah Hartenstein",
+          "pro_team_id": 25,
+          "injury_status": "ACTIVE",
+          "lineup_slot_id": 4,
+          "eligible_slot_ids": [
+            4,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 4433192,
+          "name": "Tari Eason",
+          "pro_team_id": 10,
+          "injury_status": "ACTIVE",
+          "lineup_slot_id": 12,
+          "eligible_slot_ids": [
+            2,
+            3,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        }
+      ],
+      "roster_count": 15,
+      "league_name": "Black Ops Hoops",
+      "scoring_settings": {
+        "allowOutOfPositionScoring": false,
+        "homeTeamBonus": 0,
+        "matchupTieRule": "NONE",
+        "matchupTieRuleBy": 0,
+        "playerRankType": "STANDARD",
+        "playoffHomeTeamBonus": 0,
+        "playoffMatchupTieRule": "NONE",
+        "playoffMatchupTieRuleBy": 0,
+        "scoringEnhancementType": "NONE",
+        "scoringItems": [
+          {
+            "isReverseItem": false,
+            "leagueRanking": 0.0,
+            "leagueTotal": 0.0,
+            "points": 1.0,
+            "pointsOverrides": {},
+            "statId": 6
+          },
+          {
+            "isReverseItem": false,
+            "leagueRanking": 0.0,
+            "leagueTotal": 0.0,
+            "points": 3.0,
+            "statId": 17
+          },
+          {
+            "isReverseItem": false,
+            "leagueRanking": 0.0,
+            "leagueTotal": 0.0,
+            "points": 3.0,
+            "statId": 2
+          },
+          {
+            "isReverseItem": false,
+            "leagueRanking": 0.0,
+            "leagueTotal": 0.0,
+            "points": -2.0,
+            "pointsOverrides": {},
+            "statId": 11
+          },
+          {
+            "isReverseItem": false,
+            "leagueRanking": 0.0,
+            "leagueTotal": 0.0,
+            "points": 2.0,
+            "pointsOverrides": {},
+            "statId": 13
+          },
+          {
+            "isReverseItem": false,
+            "leagueRanking": 0.0,
+            "leagueTotal": 0.0,
+            "points": -1.0,
+            "pointsOverrides": {},
+            "statId": 14
+          },
+          {
+            "isReverseItem": false,
+            "leagueRanking": 0.0,
+            "leagueTotal": 0.0,
+            "points": 1.0,
+            "pointsOverrides": {},
+            "statId": 15
+          },
+          {
+            "isReverseItem": false,
+            "leagueRanking": 0.0,
+            "leagueTotal": 0.0,
+            "points": -1.0,
+            "pointsOverrides": {},
+            "statId": 16
+          },
+          {
+            "isReverseItem": false,
+            "leagueRanking": 0.0,
+            "leagueTotal": 0.0,
+            "points": 1.0,
+            "pointsOverrides": {},
+            "statId": 0
+          },
+          {
+            "isReverseItem": false,
+            "leagueRanking": 0.0,
+            "leagueTotal": 0.0,
+            "points": 4.0,
+            "pointsOverrides": {},
+            "statId": 1
+          },
+          {
+            "isReverseItem": false,
+            "leagueRanking": 0.0,
+            "leagueTotal": 0.0,
+            "points": 2.0,
+            "pointsOverrides": {},
+            "statId": 3
+          }
+        ],
+        "scoringType": "H2H_POINTS"
+      },
+      "roster_settings": {
+        "autoPilotTypeSupported": "NONE",
+        "isBenchUnlimited": true,
+        "isUsingUndroppableList": true,
+        "lineupLocktimeType": "INDIVIDUAL_GAME",
+        "lineupSlotCounts": {
+          "0": 1,
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1,
+          "6": 1,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 3,
+          "12": 3,
+          "13": 2,
+          "14": 0
+        },
+        "lineupSlotStatLimits": {},
+        "moveLimit": -1,
+        "positionLimits": {
+          "0": 0,
+          "1": -1,
+          "2": -1,
+          "3": -1,
+          "4": -1,
+          "5": 4
+        },
+        "rosterLocktimeType": "FIRSTGAME_SCORINGPERIOD",
+        "universeIds": [
+          0
+        ]
+      },
+      "record": {
+        "away": {
+          "gamesBack": 0.0,
+          "losses": 1,
+          "percentage": 0.5,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 1,
+          "streakType": "WIN",
+          "ties": 0,
+          "wins": 1
+        },
+        "division": {
+          "gamesBack": 1.0,
+          "losses": 1,
+          "percentage": 0.6666666666666666,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 1,
+          "streakType": "WIN",
+          "ties": 0,
+          "wins": 2
+        },
+        "home": {
+          "gamesBack": 0.0,
+          "losses": 0,
+          "percentage": 1.0,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 1,
+          "streakType": "WIN",
+          "ties": 0,
+          "wins": 1
+        },
+        "overall": {
+          "gamesBack": 1.0,
+          "losses": 1,
+          "percentage": 0.6666666666666666,
+          "pointsAgainst": 4888.0,
+          "pointsFor": 4828.0,
+          "streakLength": 1,
+          "streakType": "WIN",
+          "ties": 0,
+          "wins": 2
+        }
+      },
+      "scoring_period": 24,
+      "matchup_period": 4
+    },
+    {
+      "label": "League 4",
+      "league_id": 1574103914,
+      "team_id": 5,
+      "season": 2027,
+      "status": "ok",
+      "team_name": "tabias's Talented Team",
+      "roster": [
+        {
+          "player_id": 4278073,
+          "name": "Shai Gilgeous-Alexander",
+          "pro_team_id": 25,
+          "injury_status": "ACTIVE",
+          "lineup_slot_id": 5,
+          "eligible_slot_ids": [
+            0,
+            5,
+            8,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 4065648,
+          "name": "Jayson Tatum",
+          "pro_team_id": 2,
+          "injury_status": "ACTIVE",
+          "lineup_slot_id": 2,
+          "eligible_slot_ids": [
+            2,
+            3,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 4432816,
+          "name": "LaMelo Ball",
+          "pro_team_id": 16,
+          "injury_status": "ACTIVE",
+          "lineup_slot_id": 0,
+          "eligible_slot_ids": [
+            0,
+            5,
+            8,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 4871145,
+          "name": "Josh Giddey",
+          "pro_team_id": 4,
+          "injury_status": "ACTIVE",
+          "lineup_slot_id": 12,
+          "eligible_slot_ids": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 4066457,
+          "name": "Austin Reaves",
+          "pro_team_id": 13,
+          "injury_status": "DAY_TO_DAY",
+          "lineup_slot_id": 11,
+          "eligible_slot_ids": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 4432573,
+          "name": "Paolo Banchero",
+          "pro_team_id": 19,
+          "injury_status": "OUT",
+          "lineup_slot_id": 13,
+          "eligible_slot_ids": [
+            2,
+            3,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 4396971,
+          "name": "Naz Reid",
+          "pro_team_id": 30,
+          "injury_status": "ACTIVE",
+          "lineup_slot_id": 3,
+          "eligible_slot_ids": [
+            3,
+            4,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 3064514,
+          "name": "Julius Randle",
+          "pro_team_id": 17,
+          "injury_status": "ACTIVE",
+          "lineup_slot_id": 6,
+          "eligible_slot_ids": [
+            3,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 4396907,
+          "name": "Darius Garland",
+          "pro_team_id": 12,
+          "injury_status": "ACTIVE",
+          "lineup_slot_id": 12,
+          "eligible_slot_ids": [
+            0,
+            5,
+            8,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 4395725,
+          "name": "Tyler Herro",
+          "pro_team_id": 15,
+          "injury_status": "ACTIVE",
+          "lineup_slot_id": 11,
+          "eligible_slot_ids": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 3059318,
+          "name": "Joel Embiid",
+          "pro_team_id": 20,
+          "injury_status": "DAY_TO_DAY",
+          "lineup_slot_id": 4,
+          "eligible_slot_ids": [
+            4,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 4432848,
+          "name": "Jaime Jaquez Jr.",
+          "pro_team_id": 15,
+          "injury_status": "ACTIVE",
+          "lineup_slot_id": 12,
+          "eligible_slot_ids": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 4395625,
+          "name": "RJ Barrett",
+          "pro_team_id": 28,
+          "injury_status": "ACTIVE",
+          "lineup_slot_id": 1,
+          "eligible_slot_ids": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "player_id": 4431680,
+          "name": "Onyeka Okongwu",
+          "pro_team_id": 1,
+          "injury_status": "ACTIVE",
+          "lineup_slot_id": 11,
+          "eligible_slot_ids": [
+            4,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        }
+      ],
+      "roster_count": 14,
+      "league_name": "WarInThePaint",
+      "scoring_settings": {
+        "allowOutOfPositionScoring": false,
+        "homeTeamBonus": 0,
+        "matchupTieRule": "NONE",
+        "matchupTieRuleBy": 0,
+        "playerRankType": "STANDARD",
+        "playoffHomeTeamBonus": 0,
+        "playoffMatchupTieRule": "NONE",
+        "playoffMatchupTieRuleBy": 0,
+        "scoringItems": [
+          {
+            "isReverseItem": false,
+            "leagueRanking": 0.0,
+            "leagueTotal": 0.0,
+            "points": -2.0,
+            "pointsOverrides": {},
+            "statId": 11
+          },
+          {
+            "isReverseItem": false,
+            "leagueRanking": 0.0,
+            "leagueTotal": 0.0,
+            "points": -1.0,
+            "pointsOverrides": {},
+            "statId": 14
+          },
+          {
+            "isReverseItem": false,
+            "leagueRanking": 0.0,
+            "leagueTotal": 0.0,
+            "points": -1.0,
+            "pointsOverrides": {},
+            "statId": 16
+          },
+          {
+            "isReverseItem": false,
+            "leagueRanking": 0.0,
+            "leagueTotal": 0.0,
+            "points": 1.0,
+            "pointsOverrides": {},
+            "statId": 0
+          },
+          {
+            "isReverseItem": false,
+            "leagueRanking": 0.0,
+            "leagueTotal": 0.0,
+            "points": 1.0,
+            "pointsOverrides": {},
+            "statId": 6
+          },
+          {
+            "isReverseItem": false,
+            "leagueRanking": 0.0,
+            "leagueTotal": 0.0,
+            "points": 1.0,
+            "pointsOverrides": {},
+            "statId": 15
+          },
+          {
+            "isReverseItem": false,
+            "leagueRanking": 0.0,
+            "leagueTotal": 0.0,
+            "points": 1.0,
+            "pointsOverrides": {},
+            "statId": 17
+          },
+          {
+            "isReverseItem": false,
+            "leagueRanking": 0.0,
+            "leagueTotal": 0.0,
+            "points": 2.0,
+            "pointsOverrides": {},
+            "statId": 3
+          },
+          {
+            "isReverseItem": false,
+            "leagueRanking": 0.0,
+            "leagueTotal": 0.0,
+            "points": 2.0,
+            "pointsOverrides": {},
+            "statId": 13
+          },
+          {
+            "isReverseItem": false,
+            "leagueRanking": 0.0,
+            "leagueTotal": 0.0,
+            "points": 4.0,
+            "pointsOverrides": {},
+            "statId": 1
+          },
+          {
+            "isReverseItem": false,
+            "leagueRanking": 0.0,
+            "leagueTotal": 0.0,
+            "points": 4.0,
+            "pointsOverrides": {},
+            "statId": 2
+          }
+        ],
+        "scoringType": "H2H_POINTS"
+      },
+      "roster_settings": {
+        "autoPilotTypeSupported": "NONE",
+        "isBenchUnlimited": true,
+        "isUsingUndroppableList": true,
+        "lineupLocktimeType": "INDIVIDUAL_GAME",
+        "lineupSlotCounts": {
+          "0": 1,
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1,
+          "6": 1,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 3,
+          "12": 3,
+          "13": 1,
+          "14": 0
+        },
+        "lineupSlotStatLimits": {},
+        "moveLimit": -1,
+        "positionLimits": {
+          "0": 0,
+          "1": -1,
+          "2": -1,
+          "3": -1,
+          "4": -1,
+          "5": 4
+        },
+        "rosterLocktimeType": "FIRSTGAME_SCORINGPERIOD",
+        "universeIds": [
+          0
+        ]
+      },
+      "record": {
+        "away": {
+          "gamesBack": 0.0,
+          "losses": 1,
+          "percentage": 0.0,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 1,
+          "streakType": "LOSS",
+          "ties": 0,
+          "wins": 0
+        },
+        "division": {
+          "gamesBack": 1.0,
+          "losses": 1,
+          "percentage": 0.6666666666666666,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 1,
+          "streakType": "WIN",
+          "ties": 0,
+          "wins": 2
+        },
+        "home": {
+          "gamesBack": 0.0,
+          "losses": 0,
+          "percentage": 1.0,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 2,
+          "streakType": "WIN",
+          "ties": 0,
+          "wins": 2
+        },
+        "overall": {
+          "gamesBack": 1.0,
+          "losses": 1,
+          "percentage": 0.6666666666666666,
+          "pointsAgainst": 5147.0,
+          "pointsFor": 4526.0,
+          "streakLength": 1,
+          "streakType": "WIN",
+          "ties": 0,
+          "wins": 2
+        }
+      },
+      "scoring_period": 24,
+      "matchup_period": 4
+    }
+  ]
+}
