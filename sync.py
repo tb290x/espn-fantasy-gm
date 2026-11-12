@@ -197,7 +197,8 @@ def main():
     # ESPN fantasy pro team IDs must be mapped from ESPN season metadata,
     # never guessed from numeric identifiers.
     season_url = "https://lm-api-reads.fantasy.espn.com/apis/v3/games/fba/seasons/2027"
-    pro_data, pro_status = fetch_json(session, season_url, params={"view":"proTeamSchedules_wl"})
+    with requests.Session() as analytics_session:
+        pro_data, pro_status = fetch_json(analytics_session, season_url, params={"view":"proTeamSchedules_wl"})
     pro_map = pro_team_abbr_map(pro_data) if pro_status == "ok" else {}
     report["sources"] = {
         "pro_team_mapping": {"status":pro_status, "mapped_team_count":len(pro_map)},
@@ -215,7 +216,8 @@ def main():
         periods_by_league[item["league_id"]] = period
         date_union.update(period.get("dates") or [])
     if date_union:
-        schedule = fetch_nba_schedule(session, sorted(date_union))
+        with requests.Session() as schedule_session:
+            schedule = fetch_nba_schedule(schedule_session, sorted(date_union))
     else:
         schedule = {"status":"unavailable", "dates":{}, "errors":["no verified matchup dates"]}
     report["nba_schedule"] = {"status":schedule["status"], "days":schedule.get("dates"), "errors":schedule.get("errors")}
