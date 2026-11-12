@@ -1,0 +1,26 @@
+[
+  {
+    "label": "League 1",
+    "league_id": 1099686663,
+    "team_id": 1,
+    "season": 2027
+  },
+  {
+    "label": "League 2",
+    "league_id": 1758959806,
+    "team_id": 3,
+    "season": 2027
+  },
+  {
+    "label": "League 3",
+    "league_id": 2116525890,
+    "team_id": 10,
+    "season": 2027
+  },
+  {
+    "label": "League 4",
+    "league_id": 1574103914,
+    "team_id": 5,
+    "season": 2027
+  }
+]
