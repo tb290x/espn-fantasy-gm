@@ -24,3 +24,13 @@ py sync.py
 Treat ESPN session cookies as passwords. Avoid exposing them in PowerShell command history and screenshot captures.
 
 **Scope:** Data sync only. ChatGPT can read the latest snapshot on demand using its connected GitHub tools, but does not automatically load it in every conversation or send unsolicited alerts. This does not yet fetch waiver-wire rankings or NBA injury updates. Snapshots in this private repository may be visible to collaborators and remain in git history.
+
+## Expanded data (waivers + matchups)
+
+The snapshot now also contains, for each league:
+- `free_agents.players`: up to 100 sampled ESPN available players with injury and ownership metadata; may include free agents and waiver-status players, not necessarily immediately claimable.
+- `current_matchup`: current opponent, each side's ESPN score, live projection when populated, and opponent roster.
+
+Free agents are queried separately per league; never assume a player available in one league is available in another. A successful workflow requires all four leagues to return valid free-agent and matchup data, and on partial failure the previous published snapshot is retained. On a failed run, check the **Sync all four leagues** log for `free_agents` or `matchup` statuses. This code uses an unofficial ESPN interface and requires validation on a live workflow run.
+
+To verify: Actions → ESPN Fantasy GM - Roster Sync → Run workflow; then inspect `latest_snapshot.json` and the newest run logs. No new secrets are required.
