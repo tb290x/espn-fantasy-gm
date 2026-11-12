@@ -114,27 +114,30 @@ def pro_team_abbr_map(pro_data):
 
 
 def matchup_dates(schedule_settings, matchup_period, current_scoring_period, today=None):
-    """Get exact remaining date count from ESPN's period mapping.
+    """Build the actual calendar week(s), not the raw fantasy scoring-period map.
 
-    Scoring periods represent days in basketball. Align current period to
-    the local date, and enumerate until the last period in the matchup.
+    NBA ESPN matchupPeriods may map weekly periods (4 -> [4]) while
+    scoringPeriodId represents the 24th *day*. Treat matchupPeriodLength=1
+    as one Monday-Sunday matchup. This calendar inference is valid only for
+    weekly H2H NBA formats. A nonstandard multiweek matchup is marked
+    unverified rather than silently guessed.
     """
     today = today or datetime.now(LOCAL_TZ).date()
-    periods = (schedule_settings or {}).get("matchupPeriods") or {}
-    all_ids = periods.get(str(matchup_period), periods.get(matchup_period, []))
-    all_ids = [int(v) for v in all_ids] if isinstance(all_ids, list) else []
-    if not all_ids or current_scoring_period not in all_ids:
-        return {"status":"missing_matchup_period_map", "dates":[], "matchup_period":matchup_period}
-    remaining_ids = [v for v in all_ids if v >= current_scoring_period]
-    start_date = today - timedelta(days=all_ids.index(current_scoring_period))
-    full_dates = [(start_date + timedelta(days=i)).isoformat() for i in range(len(all_ids))]
-    if remaining_ids != list(range(current_scoring_period, current_scoring_period + len(remaining_ids))):
-        return {"status":"nonconsecutive_scoring_periods", "dates":[], "matchup_period":matchup_period}
-    return {"status":"ok", "dates":[(today + timedelta(days=i)).isoformat() for i in range(len(remaining_ids))],
-            "full_matchup_dates":full_dates, "elapsed_days":all_ids.index(current_scoring_period),
-            "matchup_period":matchup_period, "remaining_scoring_periods":remaining_ids,
-            "date_alignment":"current ESPN daily scoring period aligned to America/Chicago date"}
-
+    settings = schedule_settings or {}
+    length = settings.get("matchupPeriodLength")
+    periods = settings.get("matchupPeriods") or {}
+    indexed = periods.get(str(matchup_period), periods.get(matchup_period, []))
+    if length != 1 or not isinstance(indexed,list) or len(indexed) != 1:
+        return {"status":"nonstandard_matchup_calendar_requires_verification",
+                "dates":[],"matchup_period":matchup_period,
+                "matchup_period_length":length,"period_map":indexed}
+    # NBA regular-season weekly ESPN matchups use Monday-Sunday.
+    monday = today - timedelta(days=today.weekday())
+    full_dates = [(monday + timedelta(days=i)).isoformat() for i in range(7)]
+    remaining_dates = [d for d in full_dates if d >= today.isoformat()]
+    return {"status":"ok", "dates":remaining_dates, "full_matchup_dates":full_dates,
+            "matchup_period":matchup_period, "matchup_period_length":length,
+            "date_alignment":"NBA weekly H2H Monday-Sunday inferred from matchupPeriodLength=1; confirm league-specific exception"}
 
 def fetch_nba_schedule(session, dates):
     """ESPN public scoreboard, with no fantasy authentication cookies."""
