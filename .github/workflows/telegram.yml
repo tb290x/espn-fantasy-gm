@@ -1,0 +1,96 @@
+name: Fantasy GM - Telegram Delivery
+
+on:
+  # First commit tests the bot connection once. Later pushes to source code
+  # do not cause extra Telegram reports.
+  push:
+    paths:
+      - '.github/workflows/telegram.yml'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Send test or one Fantasy GM briefing'
+        required: true
+        default: 'test'
+        type: choice
+        options:
+          - test
+          - morning
+          - midday
+          - pregame
+  schedule:
+    # Schedule is in America/Chicago and adjusts automatically for CST/CDT.
+    # Separate data refresh runs at 6:35 AM, 11:35 AM, 4:35 PM.
+    - cron: '0 7 * * *'
+      timezone: 'America/Chicago'
+    - cron: '0 12 * * *'
+      timezone: 'America/Chicago'
+    - cron: '0 17 * * *'
+      timezone: 'America/Chicago'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: fantasy-gm-telegram-delivery
+  cancel-in-progress: false
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Checkout private Fantasy GM repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Determine briefing type
+        id: mode
+        shell: bash
+        env:
+          MANUAL_MODE: ${{ inputs.mode }}
+          SCHEDULE: ${{ github.event.schedule }}
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT_NAME" = "push" ]; then
+            mode=test
+          elif [ "$EVENT_NAME" = "workflow_dispatch" ]; then
+            mode="$MANUAL_MODE"
+          else
+            case "$SCHEDULE" in
+              "0 7 * * *") mode=morning ;;
+              "0 12 * * *") mode=midday ;;
+              "0 17 * * *") mode=pregame ;;
+              *) echo "Unrecognized scheduled cron expression"; exit 1 ;;
+            esac
+          fi
+          echo "mode=$mode" >> "$GITHUB_OUTPUT"
+          echo "Preparing Telegram mode: $mode"
+      - name: Validate delivery credentials
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          if [ -z "$TELEGRAM_BOT_TOKEN" ] || [ -z "$TELEGRAM_CHAT_ID" ]; then
+            echo "TELEGRAM_BOT_TOKEN or TELEGRAM_CHAT_ID GitHub Actions secret missing"
+            exit 1
+          fi
+          echo "Telegram secrets available (values hidden)"
+      - name: Create briefing
+        if: steps.mode.outputs.mode != 'test'
+        run: python telegram_report.py --mode ${{ steps.mode.outputs.mode }}
+      - name: Deliver private Telegram message
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          if [ "${{ steps.mode.outputs.mode }}" = "test" ]; then
+            python telegram_send.py --test
+          else
+            python telegram_send.py --file output/telegram_report.txt
+          fi
