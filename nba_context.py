@@ -117,6 +117,8 @@ def enrich_minutes(session, leagues, season, max_calls=190):
                 # Preserve non-metric descriptive fields but overwrite all
                 # questionable aggregates with verified current game values.
                 prod.update(outcome)
+                prod.pop("warning", None)
+                prod.pop("data_issue", None)
                 prod["games_played_inferred_from_average"]=None
                 worked=True
             else:
