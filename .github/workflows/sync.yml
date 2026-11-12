@@ -71,8 +71,16 @@ jobs:
           for attempt in 1 2 3; do
             git fetch origin main
             git reset --hard origin/main
+            # Keep the preceding successful snapshot for overnight/noon/pregame
+            # score and roster delta analysis; never include credentials.
+            if [ -s latest_snapshot.json ]; then
+              cp latest_snapshot.json previous_snapshot.json
+            fi
             cp output/fantasy_snapshot.json latest_snapshot.json
             git add latest_snapshot.json
+            if [ -f previous_snapshot.json ]; then
+              git add previous_snapshot.json
+            fi
             if git diff --cached --quiet; then
               echo "No snapshot changes"
               published=1
