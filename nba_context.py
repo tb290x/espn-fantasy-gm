@@ -122,6 +122,7 @@ def enrich_minutes(session, leagues, season, max_calls=190):
             else:
                 prod.update({
                     "fantasy_total":None, "fantasy_avg":None,
+                    "avg_minutes":None,
                     "last_five_fantasy_avg":None, "prior_five_fantasy_avg":None,
                     "recent_trend_delta":None, "last_five_game_points":[],
                     "coverage":"unverified_current_season",
