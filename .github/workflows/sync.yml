@@ -11,13 +11,13 @@ on:
       - '.github/workflows/sync.yml'
   workflow_dispatch:
   schedule:
-    - cron: '7 8 * * *'
+    # Refresh before 7 AM recap, noon strategy and 5 PM pregame reports.
+    # America/Chicago handles CST/CDT automatically.
+    - cron: '35 6 * * *'
       timezone: 'America/Chicago'
-    - cron: '7 12 * * *'
+    - cron: '35 11 * * *'
       timezone: 'America/Chicago'
-    - cron: '7 17 * * *'
-      timezone: 'America/Chicago'
-    - cron: '7 22 * * *'
+    - cron: '35 16 * * *'
       timezone: 'America/Chicago'
 
 permissions:
