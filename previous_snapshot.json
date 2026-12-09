@@ -1,5 +1,5 @@
 {
-  "synced_at_utc": "2026-12-08T23:42:46.689137+00:00",
+  "synced_at_utc": "2026-12-09T02:53:23.761603+00:00",
   "season": 2027,
   "leagues": [
     {
@@ -869,7 +869,7 @@
               12,
               13
             ],
-            "applied_stat_total": 0.0,
+            "applied_stat_total": 16.0,
             "production": {
               "fantasy_total": 3496.0,
               "games_played_verified": null,
@@ -1155,7 +1155,7 @@
               12,
               13
             ],
-            "applied_stat_total": 0.0,
+            "applied_stat_total": -1.0,
             "production": {
               "fantasy_total": 1955.0,
               "games_played_verified": null,
@@ -1356,7 +1356,7 @@
               12,
               13
             ],
-            "percent_owned": 57.66,
+            "percent_owned": 57.65,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -1396,7 +1396,7 @@
               12,
               13
             ],
-            "percent_owned": 55.07,
+            "percent_owned": 55.06,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -1436,7 +1436,7 @@
               12,
               13
             ],
-            "percent_owned": 54.67,
+            "percent_owned": 54.66,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -1474,7 +1474,7 @@
               12,
               13
             ],
-            "percent_owned": 51.6,
+            "percent_owned": 51.61,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -1556,7 +1556,7 @@
               12,
               13
             ],
-            "percent_owned": 47.09,
+            "percent_owned": 47.08,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -1597,7 +1597,7 @@
               12,
               13
             ],
-            "percent_owned": 39.71,
+            "percent_owned": 39.73,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -1638,7 +1638,7 @@
               12,
               13
             ],
-            "percent_owned": 39.14,
+            "percent_owned": 39.15,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -1671,7 +1671,7 @@
               12,
               13
             ],
-            "percent_owned": 38.73,
+            "percent_owned": 38.81,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -1710,7 +1710,7 @@
               12,
               13
             ],
-            "percent_owned": 37.12,
+            "percent_owned": 37.11,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -1747,7 +1747,7 @@
               12,
               13
             ],
-            "percent_owned": 35.94,
+            "percent_owned": 35.89,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -1788,7 +1788,7 @@
               12,
               13
             ],
-            "percent_owned": 35.7,
+            "percent_owned": 35.67,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -1823,7 +1823,7 @@
               12,
               13
             ],
-            "percent_owned": 34.3,
+            "percent_owned": 34.32,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -1862,7 +1862,7 @@
               12,
               13
             ],
-            "percent_owned": 33.22,
+            "percent_owned": 33.16,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -1900,7 +1900,7 @@
               12,
               13
             ],
-            "percent_owned": 31.85,
+            "percent_owned": 31.8,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -1941,7 +1941,7 @@
               12,
               13
             ],
-            "percent_owned": 31.08,
+            "percent_owned": 31.09,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -1982,7 +1982,7 @@
               12,
               13
             ],
-            "percent_owned": 30.68,
+            "percent_owned": 30.69,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -2100,7 +2100,7 @@
               12,
               13
             ],
-            "percent_owned": 27.48,
+            "percent_owned": 27.51,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -2134,7 +2134,7 @@
               12,
               13
             ],
-            "percent_owned": 25.87,
+            "percent_owned": 25.92,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -2173,7 +2173,7 @@
               12,
               13
             ],
-            "percent_owned": 25.25,
+            "percent_owned": 25.22,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -2213,7 +2213,7 @@
               12,
               13
             ],
-            "percent_owned": 21.25,
+            "percent_owned": 21.24,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -2254,7 +2254,7 @@
               12,
               13
             ],
-            "percent_owned": 19.93,
+            "percent_owned": 19.84,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -2293,7 +2293,7 @@
               12,
               13
             ],
-            "percent_owned": 18.64,
+            "percent_owned": 18.59,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -2332,7 +2332,7 @@
               12,
               13
             ],
-            "percent_owned": 17.97,
+            "percent_owned": 17.96,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -2371,7 +2371,7 @@
               12,
               13
             ],
-            "percent_owned": 17.86,
+            "percent_owned": 17.84,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -2410,7 +2410,7 @@
               12,
               13
             ],
-            "percent_owned": 17.63,
+            "percent_owned": 17.61,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -2449,7 +2449,7 @@
               12,
               13
             ],
-            "percent_owned": 17.47,
+            "percent_owned": 17.44,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -2488,7 +2488,7 @@
               12,
               13
             ],
-            "percent_owned": 15.58,
+            "percent_owned": 15.55,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -2526,7 +2526,7 @@
               12,
               13
             ],
-            "percent_owned": 14.63,
+            "percent_owned": 14.57,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -2567,7 +2567,7 @@
               12,
               13
             ],
-            "percent_owned": 14.37,
+            "percent_owned": 14.35,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -2604,7 +2604,7 @@
               12,
               13
             ],
-            "percent_owned": 14.16,
+            "percent_owned": 14.11,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -2643,7 +2643,7 @@
               12,
               13
             ],
-            "percent_owned": 13.45,
+            "percent_owned": 13.38,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -2684,7 +2684,7 @@
               12,
               13
             ],
-            "percent_owned": 13.38,
+            "percent_owned": 13.35,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -2718,7 +2718,7 @@
               12,
               13
             ],
-            "percent_owned": 13.33,
+            "percent_owned": 13.34,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -2750,7 +2750,7 @@
               12,
               13
             ],
-            "percent_owned": 13.02,
+            "percent_owned": 13.0,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -2782,7 +2782,7 @@
               12,
               13
             ],
-            "percent_owned": 12.49,
+            "percent_owned": 12.48,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -2816,7 +2816,7 @@
               12,
               13
             ],
-            "percent_owned": 12.24,
+            "percent_owned": 12.2,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -2850,7 +2850,7 @@
               12,
               13
             ],
-            "percent_owned": 11.45,
+            "percent_owned": 11.47,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -2884,13 +2884,13 @@
               12,
               13
             ],
-            "percent_owned": 11.22,
+            "percent_owned": 11.36,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
               "fantasy_total": null,
               "games_played_verified": null,
-              "games_played_inferred_from_average": 24,
+              "games_played_inferred_from_average": 25,
               "fantasy_avg": null,
               "avg_minutes": null,
               "last_five_fantasy_avg": null,
@@ -2916,7 +2916,7 @@
               12,
               13
             ],
-            "percent_owned": 11.08,
+            "percent_owned": 11.06,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -2946,41 +2946,7 @@
               12,
               13
             ],
-            "percent_owned": 10.57,
-            "on_team_id": 0,
-            "availability_status": "FREEAGENT",
-            "production": {
-              "fantasy_total": null,
-              "games_played_verified": null,
-              "games_played_inferred_from_average": 20,
-              "fantasy_avg": null,
-              "avg_minutes": null,
-              "last_five_fantasy_avg": null,
-              "prior_five_fantasy_avg": null,
-              "recent_trend_delta": null,
-              "last_five_game_points": [],
-              "source": "ESPN fantasy league-weighted actual stats",
-              "coverage": "missing_verified_current_season_game_log"
-            }
-          },
-          {
-            "player_id": 2990984,
-            "name": "Buddy Hield",
-            "pro_team_id": 4,
-            "injury_status": "ACTIVE",
-            "eligible_slot_ids": [
-              1,
-              2,
-              5,
-              6,
-              7,
-              8,
-              10,
-              11,
-              12,
-              13
-            ],
-            "percent_owned": 10.53,
+            "percent_owned": 10.63,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -3013,13 +2979,47 @@
               12,
               13
             ],
-            "percent_owned": 10.45,
+            "percent_owned": 10.44,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
               "fantasy_total": null,
               "games_played_verified": null,
               "games_played_inferred_from_average": 19,
+              "fantasy_avg": null,
+              "avg_minutes": null,
+              "last_five_fantasy_avg": null,
+              "prior_five_fantasy_avg": null,
+              "recent_trend_delta": null,
+              "last_five_game_points": [],
+              "source": "ESPN fantasy league-weighted actual stats",
+              "coverage": "missing_verified_current_season_game_log"
+            }
+          },
+          {
+            "player_id": 2990984,
+            "name": "Buddy Hield",
+            "pro_team_id": 4,
+            "injury_status": "ACTIVE",
+            "eligible_slot_ids": [
+              1,
+              2,
+              5,
+              6,
+              7,
+              8,
+              10,
+              11,
+              12,
+              13
+            ],
+            "percent_owned": 10.4,
+            "on_team_id": 0,
+            "availability_status": "FREEAGENT",
+            "production": {
+              "fantasy_total": null,
+              "games_played_verified": null,
+              "games_played_inferred_from_average": 20,
               "fantasy_avg": null,
               "avg_minutes": null,
               "last_five_fantasy_avg": null,
@@ -3046,7 +3046,7 @@
               12,
               13
             ],
-            "percent_owned": 9.87,
+            "percent_owned": 9.84,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -3080,7 +3080,7 @@
               12,
               13
             ],
-            "percent_owned": 9.71,
+            "percent_owned": 9.78,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -3110,13 +3110,13 @@
               12,
               13
             ],
-            "percent_owned": 9.52,
+            "percent_owned": 9.53,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
               "fantasy_total": null,
               "games_played_verified": null,
-              "games_played_inferred_from_average": 17,
+              "games_played_inferred_from_average": 18,
               "fantasy_avg": null,
               "avg_minutes": null,
               "last_five_fantasy_avg": null,
@@ -3144,7 +3144,7 @@
               12,
               13
             ],
-            "percent_owned": 9.48,
+            "percent_owned": 9.49,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -3176,7 +3176,7 @@
               12,
               13
             ],
-            "percent_owned": 9.37,
+            "percent_owned": 9.36,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -3208,7 +3208,7 @@
               12,
               13
             ],
-            "percent_owned": 9.14,
+            "percent_owned": 9.07,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -3238,7 +3238,7 @@
               12,
               13
             ],
-            "percent_owned": 9.03,
+            "percent_owned": 8.97,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -3268,7 +3268,7 @@
               12,
               13
             ],
-            "percent_owned": 8.93,
+            "percent_owned": 8.91,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -3330,7 +3330,7 @@
               12,
               13
             ],
-            "percent_owned": 8.49,
+            "percent_owned": 8.45,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -3364,7 +3364,7 @@
               12,
               13
             ],
-            "percent_owned": 7.67,
+            "percent_owned": 7.69,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -3394,7 +3394,7 @@
               12,
               13
             ],
-            "percent_owned": 7.67,
+            "percent_owned": 7.65,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -3456,7 +3456,7 @@
               12,
               13
             ],
-            "percent_owned": 7.18,
+            "percent_owned": 7.17,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -3477,7 +3477,7 @@
             "player_id": 4431785,
             "name": "Scotty Pippen Jr.",
             "pro_team_id": 29,
-            "injury_status": "OUT",
+            "injury_status": "ACTIVE",
             "eligible_slot_ids": [
               0,
               1,
@@ -3488,7 +3488,7 @@
               12,
               13
             ],
-            "percent_owned": 7.13,
+            "percent_owned": 7.14,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -3520,13 +3520,13 @@
               13,
               0
             ],
-            "percent_owned": 7.07,
+            "percent_owned": 7.0,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
               "fantasy_total": null,
               "games_played_verified": null,
-              "games_played_inferred_from_average": 18,
+              "games_played_inferred_from_average": 19,
               "fantasy_avg": null,
               "avg_minutes": null,
               "last_five_fantasy_avg": null,
@@ -3554,7 +3554,7 @@
               12,
               13
             ],
-            "percent_owned": 6.9,
+            "percent_owned": 6.88,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -3585,7 +3585,7 @@
               12,
               13
             ],
-            "percent_owned": 6.74,
+            "percent_owned": 6.72,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -3617,13 +3617,13 @@
               12,
               13
             ],
-            "percent_owned": 6.48,
+            "percent_owned": 6.65,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
               "fantasy_total": null,
               "games_played_verified": null,
-              "games_played_inferred_from_average": 20,
+              "games_played_inferred_from_average": 21,
               "fantasy_avg": null,
               "avg_minutes": null,
               "last_five_fantasy_avg": null,
@@ -3649,7 +3649,7 @@
               12,
               13
             ],
-            "percent_owned": 6.38,
+            "percent_owned": 6.37,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -3683,7 +3683,7 @@
               12,
               13
             ],
-            "percent_owned": 6.31,
+            "percent_owned": 6.29,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -3717,7 +3717,7 @@
               12,
               13
             ],
-            "percent_owned": 6.24,
+            "percent_owned": 6.23,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -3749,7 +3749,7 @@
               12,
               13
             ],
-            "percent_owned": 5.88,
+            "percent_owned": 5.86,
             "on_team_id": 0,
             "availability_status": "WAIVERS",
             "production": {
@@ -3779,7 +3779,7 @@
               12,
               13
             ],
-            "percent_owned": 5.78,
+            "percent_owned": 5.76,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -3809,13 +3809,46 @@
               12,
               13
             ],
-            "percent_owned": 5.75,
+            "percent_owned": 5.72,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
               "fantasy_total": null,
               "games_played_verified": null,
               "games_played_inferred_from_average": 22,
+              "fantasy_avg": null,
+              "avg_minutes": null,
+              "last_five_fantasy_avg": null,
+              "prior_five_fantasy_avg": null,
+              "recent_trend_delta": null,
+              "last_five_game_points": [],
+              "source": "ESPN fantasy league-weighted actual stats",
+              "coverage": "missing_verified_current_season_game_log"
+            }
+          },
+          {
+            "player_id": 4870562,
+            "name": "Dominick Barlow",
+            "pro_team_id": 20,
+            "injury_status": "ACTIVE",
+            "eligible_slot_ids": [
+              3,
+              4,
+              6,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "percent_owned": 5.71,
+            "on_team_id": 0,
+            "availability_status": "FREEAGENT",
+            "production": {
+              "fantasy_total": null,
+              "games_played_verified": null,
+              "games_played_inferred_from_average": 6,
               "fantasy_avg": null,
               "avg_minutes": null,
               "last_five_fantasy_avg": null,
@@ -3877,46 +3910,13 @@
               12,
               13
             ],
-            "percent_owned": 5.7,
+            "percent_owned": 5.68,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
               "fantasy_total": null,
               "games_played_verified": null,
               "games_played_inferred_from_average": 19,
-              "fantasy_avg": null,
-              "avg_minutes": null,
-              "last_five_fantasy_avg": null,
-              "prior_five_fantasy_avg": null,
-              "recent_trend_delta": null,
-              "last_five_game_points": [],
-              "source": "ESPN fantasy league-weighted actual stats",
-              "coverage": "missing_verified_current_season_game_log"
-            }
-          },
-          {
-            "player_id": 4870562,
-            "name": "Dominick Barlow",
-            "pro_team_id": 20,
-            "injury_status": "ACTIVE",
-            "eligible_slot_ids": [
-              3,
-              4,
-              6,
-              8,
-              9,
-              10,
-              11,
-              12,
-              13
-            ],
-            "percent_owned": 5.69,
-            "on_team_id": 0,
-            "availability_status": "FREEAGENT",
-            "production": {
-              "fantasy_total": null,
-              "games_played_verified": null,
-              "games_played_inferred_from_average": 6,
               "fantasy_avg": null,
               "avg_minutes": null,
               "last_five_fantasy_avg": null,
@@ -3942,7 +3942,7 @@
               12,
               13
             ],
-            "percent_owned": 5.6,
+            "percent_owned": 5.59,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -3974,7 +3974,7 @@
               12,
               13
             ],
-            "percent_owned": 5.54,
+            "percent_owned": 5.53,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -4008,7 +4008,7 @@
               12,
               13
             ],
-            "percent_owned": 5.4,
+            "percent_owned": 5.39,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -4038,7 +4038,7 @@
               12,
               13
             ],
-            "percent_owned": 5.2,
+            "percent_owned": 5.19,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -4101,13 +4101,13 @@
               12,
               13
             ],
-            "percent_owned": 5.05,
+            "percent_owned": 5.11,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
               "fantasy_total": null,
               "games_played_verified": null,
-              "games_played_inferred_from_average": 18,
+              "games_played_inferred_from_average": 19,
               "fantasy_avg": null,
               "avg_minutes": null,
               "last_five_fantasy_avg": null,
@@ -4131,7 +4131,7 @@
               12,
               13
             ],
-            "percent_owned": 4.97,
+            "percent_owned": 4.95,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -4195,7 +4195,7 @@
               12,
               13
             ],
-            "percent_owned": 4.83,
+            "percent_owned": 4.81,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -4229,7 +4229,7 @@
               12,
               13
             ],
-            "percent_owned": 4.49,
+            "percent_owned": 4.48,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -4263,7 +4263,7 @@
               12,
               13
             ],
-            "percent_owned": 4.31,
+            "percent_owned": 4.3,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -4326,7 +4326,7 @@
               12,
               13
             ],
-            "percent_owned": 4.06,
+            "percent_owned": 4.05,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -4388,7 +4388,7 @@
               12,
               13
             ],
-            "percent_owned": 3.93,
+            "percent_owned": 3.92,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -4406,27 +4406,28 @@
             }
           },
           {
-            "player_id": 5149115,
-            "name": "Allen Graves",
-            "pro_team_id": 28,
+            "player_id": 5107173,
+            "name": "Danny Wolf",
+            "pro_team_id": 17,
             "injury_status": "ACTIVE",
             "eligible_slot_ids": [
-              2,
+              3,
+              4,
               6,
-              7,
               8,
+              9,
               10,
               11,
               12,
               13
             ],
-            "percent_owned": 3.8,
+            "percent_owned": 3.74,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
               "fantasy_total": null,
               "games_played_verified": null,
-              "games_played_inferred_from_average": 22,
+              "games_played_inferred_from_average": 17,
               "fantasy_avg": null,
               "avg_minutes": null,
               "last_five_fantasy_avg": null,
@@ -4468,6 +4469,38 @@
             }
           },
           {
+            "player_id": 5149115,
+            "name": "Allen Graves",
+            "pro_team_id": 28,
+            "injury_status": "ACTIVE",
+            "eligible_slot_ids": [
+              2,
+              6,
+              7,
+              8,
+              10,
+              11,
+              12,
+              13
+            ],
+            "percent_owned": 3.69,
+            "on_team_id": 0,
+            "availability_status": "FREEAGENT",
+            "production": {
+              "fantasy_total": null,
+              "games_played_verified": null,
+              "games_played_inferred_from_average": 22,
+              "fantasy_avg": null,
+              "avg_minutes": null,
+              "last_five_fantasy_avg": null,
+              "prior_five_fantasy_avg": null,
+              "recent_trend_delta": null,
+              "last_five_game_points": [],
+              "source": "ESPN fantasy league-weighted actual stats",
+              "coverage": "missing_verified_current_season_game_log"
+            }
+          },
+          {
             "player_id": 4396909,
             "name": "Aaron Nesmith",
             "pro_team_id": 11,
@@ -4484,46 +4517,13 @@
               12,
               13
             ],
-            "percent_owned": 3.68,
-            "on_team_id": 0,
-            "availability_status": "FREEAGENT",
-            "production": {
-              "fantasy_total": null,
-              "games_played_verified": null,
-              "games_played_inferred_from_average": 20,
-              "fantasy_avg": null,
-              "avg_minutes": null,
-              "last_five_fantasy_avg": null,
-              "prior_five_fantasy_avg": null,
-              "recent_trend_delta": null,
-              "last_five_game_points": [],
-              "source": "ESPN fantasy league-weighted actual stats",
-              "coverage": "missing_verified_current_season_game_log"
-            }
-          },
-          {
-            "player_id": 5107173,
-            "name": "Danny Wolf",
-            "pro_team_id": 17,
-            "injury_status": "ACTIVE",
-            "eligible_slot_ids": [
-              3,
-              4,
-              6,
-              8,
-              9,
-              10,
-              11,
-              12,
-              13
-            ],
             "percent_owned": 3.67,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
               "fantasy_total": null,
               "games_played_verified": null,
-              "games_played_inferred_from_average": 17,
+              "games_played_inferred_from_average": 20,
               "fantasy_avg": null,
               "avg_minutes": null,
               "last_five_fantasy_avg": null,
@@ -4580,7 +4580,7 @@
               12,
               13
             ],
-            "percent_owned": 3.27,
+            "percent_owned": 3.26,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -4678,7 +4678,7 @@
               12,
               13
             ],
-            "percent_owned": 2.94,
+            "percent_owned": 2.93,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -4748,7 +4748,7 @@
             "production": {
               "fantasy_total": null,
               "games_played_verified": null,
-              "games_played_inferred_from_average": 23,
+              "games_played_inferred_from_average": 24,
               "fantasy_avg": null,
               "avg_minutes": null,
               "last_five_fantasy_avg": null,
@@ -5504,7 +5504,7 @@
             12,
             13
           ],
-          "applied_stat_total": 0.0,
+          "applied_stat_total": 5.0,
           "production": {
             "fantasy_total": 853.0,
             "games_played_verified": 23,
@@ -5582,22 +5582,22 @@
             12,
             13
           ],
-          "applied_stat_total": 0.0,
+          "applied_stat_total": 20.0,
           "production": {
-            "fantasy_total": 694.0,
-            "games_played_verified": 19,
+            "fantasy_total": 714.0,
+            "games_played_verified": 20,
             "games_played_inferred_from_average": null,
-            "fantasy_avg": 36.53,
-            "avg_minutes": 30.37,
-            "last_five_fantasy_avg": 28.2,
-            "prior_five_fantasy_avg": 37.6,
-            "recent_trend_delta": -9.4,
+            "fantasy_avg": 35.7,
+            "avg_minutes": 30.55,
+            "last_five_fantasy_avg": 20.2,
+            "prior_five_fantasy_avg": 39.0,
+            "recent_trend_delta": -18.8,
             "last_five_game_points": [
-              60.0,
               9.0,
               16.0,
               33.0,
-              23.0
+              23.0,
+              20.0
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
@@ -6254,7 +6254,7 @@
               12,
               13
             ],
-            "applied_stat_total": 0.0,
+            "applied_stat_total": 33.0,
             "production": {
               "fantasy_total": 2865.0,
               "games_played_verified": null,
@@ -6440,7 +6440,7 @@
               12,
               13
             ],
-            "applied_stat_total": 0.0,
+            "applied_stat_total": 4.0,
             "production": {
               "fantasy_total": 376.0,
               "games_played_verified": null,
@@ -6578,7 +6578,7 @@
               12,
               13
             ],
-            "percent_owned": 70.01,
+            "percent_owned": 69.96,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -6655,7 +6655,7 @@
               12,
               13
             ],
-            "percent_owned": 65.94,
+            "percent_owned": 65.89,
             "on_team_id": 0,
             "availability_status": "WAIVERS",
             "production": {
@@ -6694,7 +6694,7 @@
               12,
               13
             ],
-            "percent_owned": 57.66,
+            "percent_owned": 57.65,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -6734,7 +6734,7 @@
               12,
               13
             ],
-            "percent_owned": 54.67,
+            "percent_owned": 54.66,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -6772,7 +6772,7 @@
               12,
               13
             ],
-            "percent_owned": 52.54,
+            "percent_owned": 52.47,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -6811,7 +6811,7 @@
               12,
               13
             ],
-            "percent_owned": 51.6,
+            "percent_owned": 51.61,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -6893,7 +6893,7 @@
               12,
               13
             ],
-            "percent_owned": 46.04,
+            "percent_owned": 46.15,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -6930,7 +6930,7 @@
               12,
               13
             ],
-            "percent_owned": 44.08,
+            "percent_owned": 44.09,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -6971,7 +6971,7 @@
               12,
               13
             ],
-            "percent_owned": 43.67,
+            "percent_owned": 43.54,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -7012,7 +7012,7 @@
               12,
               13
             ],
-            "percent_owned": 37.66,
+            "percent_owned": 37.51,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -7049,7 +7049,7 @@
               12,
               13
             ],
-            "percent_owned": 37.15,
+            "percent_owned": 37.19,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -7088,7 +7088,7 @@
               12,
               13
             ],
-            "percent_owned": 37.12,
+            "percent_owned": 37.11,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -7125,7 +7125,7 @@
               12,
               13
             ],
-            "percent_owned": 34.3,
+            "percent_owned": 34.32,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -7166,24 +7166,24 @@
               12,
               13
             ],
-            "percent_owned": 33.78,
+            "percent_owned": 33.81,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
-              "fantasy_total": 553.0,
-              "games_played_verified": 22,
+              "fantasy_total": 575.0,
+              "games_played_verified": 23,
               "games_played_inferred_from_average": null,
-              "fantasy_avg": 25.14,
-              "avg_minutes": 25.55,
-              "last_five_fantasy_avg": 24.8,
-              "prior_five_fantasy_avg": 19.8,
-              "recent_trend_delta": 5.0,
+              "fantasy_avg": 25.0,
+              "avg_minutes": 25.91,
+              "last_five_fantasy_avg": 23.2,
+              "prior_five_fantasy_avg": 22.6,
+              "recent_trend_delta": 0.6,
               "last_five_game_points": [
-                30.0,
                 26.0,
                 13.0,
                 22.0,
-                33.0
+                33.0,
+                22.0
               ],
               "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
               "coverage": "dated_current_season_game_logs",
@@ -7203,7 +7203,7 @@
               12,
               13
             ],
-            "percent_owned": 33.36,
+            "percent_owned": 33.34,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -7242,7 +7242,7 @@
               12,
               13
             ],
-            "percent_owned": 33.22,
+            "percent_owned": 33.16,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -7279,7 +7279,7 @@
               12,
               13
             ],
-            "percent_owned": 32.16,
+            "percent_owned": 32.08,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -7304,47 +7304,6 @@
             }
           },
           {
-            "player_id": 3157465,
-            "name": "Duncan Robinson",
-            "pro_team_id": 8,
-            "injury_status": "ACTIVE",
-            "eligible_slot_ids": [
-              1,
-              2,
-              5,
-              6,
-              7,
-              8,
-              10,
-              11,
-              12,
-              13
-            ],
-            "percent_owned": 31.85,
-            "on_team_id": 0,
-            "availability_status": "FREEAGENT",
-            "production": {
-              "fantasy_total": 407.0,
-              "games_played_verified": 15,
-              "games_played_inferred_from_average": null,
-              "fantasy_avg": 27.13,
-              "avg_minutes": 29.67,
-              "last_five_fantasy_avg": 16.4,
-              "prior_five_fantasy_avg": 36.6,
-              "recent_trend_delta": -20.2,
-              "last_five_game_points": [
-                19.0,
-                13.0,
-                16.0,
-                11.0,
-                23.0
-              ],
-              "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
-              "coverage": "dated_current_season_game_logs",
-              "status": "ok"
-            }
-          },
-          {
             "player_id": 4431736,
             "name": "Toumani Camara",
             "pro_team_id": 22,
@@ -7361,7 +7320,7 @@
               12,
               13
             ],
-            "percent_owned": 31.84,
+            "percent_owned": 31.85,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -7386,6 +7345,47 @@
             }
           },
           {
+            "player_id": 3157465,
+            "name": "Duncan Robinson",
+            "pro_team_id": 8,
+            "injury_status": "ACTIVE",
+            "eligible_slot_ids": [
+              1,
+              2,
+              5,
+              6,
+              7,
+              8,
+              10,
+              11,
+              12,
+              13
+            ],
+            "percent_owned": 31.8,
+            "on_team_id": 0,
+            "availability_status": "FREEAGENT",
+            "production": {
+              "fantasy_total": 407.0,
+              "games_played_verified": 15,
+              "games_played_inferred_from_average": null,
+              "fantasy_avg": 27.13,
+              "avg_minutes": 29.67,
+              "last_five_fantasy_avg": 16.4,
+              "prior_five_fantasy_avg": 36.6,
+              "recent_trend_delta": -20.2,
+              "last_five_game_points": [
+                19.0,
+                13.0,
+                16.0,
+                11.0,
+                23.0
+              ],
+              "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
+              "coverage": "dated_current_season_game_logs",
+              "status": "ok"
+            }
+          },
+          {
             "player_id": 4594327,
             "name": "Keegan Murray",
             "pro_team_id": 23,
@@ -7402,7 +7402,7 @@
               12,
               13
             ],
-            "percent_owned": 31.08,
+            "percent_owned": 31.09,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -7443,7 +7443,7 @@
               12,
               13
             ],
-            "percent_owned": 30.68,
+            "percent_owned": 30.69,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -7483,7 +7483,7 @@
               12,
               13
             ],
-            "percent_owned": 30.11,
+            "percent_owned": 30.12,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -7520,7 +7520,7 @@
               12,
               13
             ],
-            "percent_owned": 29.63,
+            "percent_owned": 29.64,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -7561,7 +7561,7 @@
               12,
               13
             ],
-            "percent_owned": 28.02,
+            "percent_owned": 27.96,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -7598,24 +7598,24 @@
               12,
               13
             ],
-            "percent_owned": 27.59,
+            "percent_owned": 27.62,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
-              "fantasy_total": 529.0,
-              "games_played_verified": 22,
+              "fantasy_total": 552.0,
+              "games_played_verified": 23,
               "games_played_inferred_from_average": null,
-              "fantasy_avg": 24.05,
-              "avg_minutes": 23.41,
-              "last_five_fantasy_avg": 20.4,
-              "prior_five_fantasy_avg": 30.6,
-              "recent_trend_delta": -10.2,
+              "fantasy_avg": 24.0,
+              "avg_minutes": 23.57,
+              "last_five_fantasy_avg": 18.2,
+              "prior_five_fantasy_avg": 32.4,
+              "recent_trend_delta": -14.2,
               "last_five_game_points": [
-                34.0,
                 19.0,
                 13.0,
                 16.0,
-                20.0
+                20.0,
+                23.0
               ],
               "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
               "coverage": "dated_current_season_game_logs",
@@ -7639,7 +7639,7 @@
               12,
               13
             ],
-            "percent_owned": 27.48,
+            "percent_owned": 27.51,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -7674,7 +7674,7 @@
               12,
               13
             ],
-            "percent_owned": 25.25,
+            "percent_owned": 25.22,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -7714,7 +7714,7 @@
               12,
               13
             ],
-            "percent_owned": 21.25,
+            "percent_owned": 21.24,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -7755,7 +7755,7 @@
               12,
               13
             ],
-            "percent_owned": 19.93,
+            "percent_owned": 19.84,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -7780,45 +7780,6 @@
             }
           },
           {
-            "player_id": 2991139,
-            "name": "Kris Dunn",
-            "pro_team_id": 12,
-            "injury_status": "ACTIVE",
-            "eligible_slot_ids": [
-              0,
-              1,
-              5,
-              7,
-              8,
-              11,
-              12,
-              13
-            ],
-            "percent_owned": 18.64,
-            "on_team_id": 0,
-            "availability_status": "FREEAGENT",
-            "production": {
-              "fantasy_total": 534.0,
-              "games_played_verified": 22,
-              "games_played_inferred_from_average": null,
-              "fantasy_avg": 24.27,
-              "avg_minutes": 25.05,
-              "last_five_fantasy_avg": 19.4,
-              "prior_five_fantasy_avg": 22.0,
-              "recent_trend_delta": -2.6,
-              "last_five_game_points": [
-                31.0,
-                26.0,
-                15.0,
-                16.0,
-                9.0
-              ],
-              "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
-              "coverage": "dated_current_season_game_logs",
-              "status": "ok"
-            }
-          },
-          {
             "player_id": 4592492,
             "name": "Bones Hyland",
             "pro_team_id": 16,
@@ -7831,7 +7792,7 @@
               12,
               13
             ],
-            "percent_owned": 18.63,
+            "percent_owned": 18.69,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -7856,6 +7817,45 @@
             }
           },
           {
+            "player_id": 2991139,
+            "name": "Kris Dunn",
+            "pro_team_id": 12,
+            "injury_status": "ACTIVE",
+            "eligible_slot_ids": [
+              0,
+              1,
+              5,
+              7,
+              8,
+              11,
+              12,
+              13
+            ],
+            "percent_owned": 18.59,
+            "on_team_id": 0,
+            "availability_status": "FREEAGENT",
+            "production": {
+              "fantasy_total": 534.0,
+              "games_played_verified": 22,
+              "games_played_inferred_from_average": null,
+              "fantasy_avg": 24.27,
+              "avg_minutes": 25.05,
+              "last_five_fantasy_avg": 19.4,
+              "prior_five_fantasy_avg": 22.0,
+              "recent_trend_delta": -2.6,
+              "last_five_game_points": [
+                31.0,
+                26.0,
+                15.0,
+                16.0,
+                9.0
+              ],
+              "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
+              "coverage": "dated_current_season_game_logs",
+              "status": "ok"
+            }
+          },
+          {
             "player_id": 3135045,
             "name": "Grayson Allen",
             "pro_team_id": 30,
@@ -7870,7 +7870,7 @@
               12,
               13
             ],
-            "percent_owned": 17.86,
+            "percent_owned": 17.84,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -7909,7 +7909,7 @@
               12,
               13
             ],
-            "percent_owned": 17.63,
+            "percent_owned": 17.61,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -7941,7 +7941,7 @@
               12,
               13
             ],
-            "percent_owned": 15.58,
+            "percent_owned": 15.55,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -7972,7 +7972,7 @@
               12,
               13
             ],
-            "percent_owned": 14.63,
+            "percent_owned": 14.57,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -8006,7 +8006,7 @@
               12,
               13
             ],
-            "percent_owned": 14.37,
+            "percent_owned": 14.35,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -8036,7 +8036,7 @@
               12,
               13
             ],
-            "percent_owned": 14.16,
+            "percent_owned": 14.11,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -8068,7 +8068,7 @@
               12,
               13
             ],
-            "percent_owned": 13.45,
+            "percent_owned": 13.38,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -8102,7 +8102,7 @@
               12,
               13
             ],
-            "percent_owned": 13.38,
+            "percent_owned": 13.35,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -8136,7 +8136,7 @@
               12,
               13
             ],
-            "percent_owned": 13.33,
+            "percent_owned": 13.34,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -8168,7 +8168,7 @@
               12,
               13
             ],
-            "percent_owned": 13.02,
+            "percent_owned": 13.0,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -8200,7 +8200,7 @@
               12,
               13
             ],
-            "percent_owned": 12.49,
+            "percent_owned": 12.48,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -8234,7 +8234,7 @@
               12,
               13
             ],
-            "percent_owned": 12.24,
+            "percent_owned": 12.2,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -8268,7 +8268,7 @@
               12,
               13
             ],
-            "percent_owned": 11.45,
+            "percent_owned": 11.47,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -8302,13 +8302,13 @@
               12,
               13
             ],
-            "percent_owned": 11.22,
+            "percent_owned": 11.36,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
               "fantasy_total": null,
               "games_played_verified": null,
-              "games_played_inferred_from_average": 24,
+              "games_played_inferred_from_average": 25,
               "fantasy_avg": null,
               "avg_minutes": null,
               "last_five_fantasy_avg": null,
@@ -8334,7 +8334,7 @@
               12,
               13
             ],
-            "percent_owned": 11.08,
+            "percent_owned": 11.06,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -8364,41 +8364,7 @@
               12,
               13
             ],
-            "percent_owned": 10.57,
-            "on_team_id": 0,
-            "availability_status": "FREEAGENT",
-            "production": {
-              "fantasy_total": null,
-              "games_played_verified": null,
-              "games_played_inferred_from_average": 20,
-              "fantasy_avg": null,
-              "avg_minutes": null,
-              "last_five_fantasy_avg": null,
-              "prior_five_fantasy_avg": null,
-              "recent_trend_delta": null,
-              "last_five_game_points": [],
-              "source": "ESPN fantasy league-weighted actual stats",
-              "coverage": "missing_verified_current_season_game_log"
-            }
-          },
-          {
-            "player_id": 2990984,
-            "name": "Buddy Hield",
-            "pro_team_id": 4,
-            "injury_status": "ACTIVE",
-            "eligible_slot_ids": [
-              1,
-              2,
-              5,
-              6,
-              7,
-              8,
-              10,
-              11,
-              12,
-              13
-            ],
-            "percent_owned": 10.53,
+            "percent_owned": 10.63,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -8431,13 +8397,47 @@
               12,
               13
             ],
-            "percent_owned": 10.45,
+            "percent_owned": 10.44,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
               "fantasy_total": null,
               "games_played_verified": null,
               "games_played_inferred_from_average": 19,
+              "fantasy_avg": null,
+              "avg_minutes": null,
+              "last_five_fantasy_avg": null,
+              "prior_five_fantasy_avg": null,
+              "recent_trend_delta": null,
+              "last_five_game_points": [],
+              "source": "ESPN fantasy league-weighted actual stats",
+              "coverage": "missing_verified_current_season_game_log"
+            }
+          },
+          {
+            "player_id": 2990984,
+            "name": "Buddy Hield",
+            "pro_team_id": 4,
+            "injury_status": "ACTIVE",
+            "eligible_slot_ids": [
+              1,
+              2,
+              5,
+              6,
+              7,
+              8,
+              10,
+              11,
+              12,
+              13
+            ],
+            "percent_owned": 10.4,
+            "on_team_id": 0,
+            "availability_status": "FREEAGENT",
+            "production": {
+              "fantasy_total": null,
+              "games_played_verified": null,
+              "games_played_inferred_from_average": 20,
               "fantasy_avg": null,
               "avg_minutes": null,
               "last_five_fantasy_avg": null,
@@ -8464,7 +8464,7 @@
               12,
               13
             ],
-            "percent_owned": 9.87,
+            "percent_owned": 9.84,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -8498,7 +8498,7 @@
               12,
               13
             ],
-            "percent_owned": 9.71,
+            "percent_owned": 9.78,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -8528,13 +8528,13 @@
               12,
               13
             ],
-            "percent_owned": 9.52,
+            "percent_owned": 9.53,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
               "fantasy_total": null,
               "games_played_verified": null,
-              "games_played_inferred_from_average": 17,
+              "games_played_inferred_from_average": 18,
               "fantasy_avg": null,
               "avg_minutes": null,
               "last_five_fantasy_avg": null,
@@ -8562,7 +8562,7 @@
               12,
               13
             ],
-            "percent_owned": 9.48,
+            "percent_owned": 9.49,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -8594,7 +8594,7 @@
               12,
               13
             ],
-            "percent_owned": 9.37,
+            "percent_owned": 9.36,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -8626,7 +8626,7 @@
               12,
               13
             ],
-            "percent_owned": 9.14,
+            "percent_owned": 9.07,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -8656,7 +8656,7 @@
               12,
               13
             ],
-            "percent_owned": 9.03,
+            "percent_owned": 8.97,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -8686,7 +8686,7 @@
               12,
               13
             ],
-            "percent_owned": 8.93,
+            "percent_owned": 8.91,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -8748,7 +8748,7 @@
               12,
               13
             ],
-            "percent_owned": 8.49,
+            "percent_owned": 8.45,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -8782,7 +8782,7 @@
               12,
               13
             ],
-            "percent_owned": 7.67,
+            "percent_owned": 7.69,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -8812,7 +8812,7 @@
               12,
               13
             ],
-            "percent_owned": 7.67,
+            "percent_owned": 7.65,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -8874,7 +8874,7 @@
               12,
               13
             ],
-            "percent_owned": 7.18,
+            "percent_owned": 7.17,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -8895,7 +8895,7 @@
             "player_id": 4431785,
             "name": "Scotty Pippen Jr.",
             "pro_team_id": 29,
-            "injury_status": "OUT",
+            "injury_status": "ACTIVE",
             "eligible_slot_ids": [
               0,
               1,
@@ -8906,7 +8906,7 @@
               12,
               13
             ],
-            "percent_owned": 7.13,
+            "percent_owned": 7.14,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -8938,13 +8938,13 @@
               13,
               0
             ],
-            "percent_owned": 7.07,
+            "percent_owned": 7.0,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
               "fantasy_total": null,
               "games_played_verified": null,
-              "games_played_inferred_from_average": 18,
+              "games_played_inferred_from_average": 19,
               "fantasy_avg": null,
               "avg_minutes": null,
               "last_five_fantasy_avg": null,
@@ -8972,7 +8972,7 @@
               12,
               13
             ],
-            "percent_owned": 6.9,
+            "percent_owned": 6.88,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -9003,7 +9003,7 @@
               12,
               13
             ],
-            "percent_owned": 6.74,
+            "percent_owned": 6.72,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -9035,13 +9035,13 @@
               12,
               13
             ],
-            "percent_owned": 6.48,
+            "percent_owned": 6.65,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
               "fantasy_total": null,
               "games_played_verified": null,
-              "games_played_inferred_from_average": 20,
+              "games_played_inferred_from_average": 21,
               "fantasy_avg": null,
               "avg_minutes": null,
               "last_five_fantasy_avg": null,
@@ -9067,7 +9067,7 @@
               12,
               13
             ],
-            "percent_owned": 6.38,
+            "percent_owned": 6.37,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -9101,7 +9101,7 @@
               12,
               13
             ],
-            "percent_owned": 6.31,
+            "percent_owned": 6.29,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -9135,7 +9135,7 @@
               12,
               13
             ],
-            "percent_owned": 6.24,
+            "percent_owned": 6.23,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -9167,7 +9167,7 @@
               12,
               13
             ],
-            "percent_owned": 5.88,
+            "percent_owned": 5.86,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -9197,7 +9197,7 @@
               12,
               13
             ],
-            "percent_owned": 5.78,
+            "percent_owned": 5.76,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -9227,13 +9227,46 @@
               12,
               13
             ],
-            "percent_owned": 5.75,
+            "percent_owned": 5.72,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
               "fantasy_total": null,
               "games_played_verified": null,
               "games_played_inferred_from_average": 22,
+              "fantasy_avg": null,
+              "avg_minutes": null,
+              "last_five_fantasy_avg": null,
+              "prior_five_fantasy_avg": null,
+              "recent_trend_delta": null,
+              "last_five_game_points": [],
+              "source": "ESPN fantasy league-weighted actual stats",
+              "coverage": "missing_verified_current_season_game_log"
+            }
+          },
+          {
+            "player_id": 4870562,
+            "name": "Dominick Barlow",
+            "pro_team_id": 20,
+            "injury_status": "ACTIVE",
+            "eligible_slot_ids": [
+              3,
+              4,
+              6,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "percent_owned": 5.71,
+            "on_team_id": 0,
+            "availability_status": "FREEAGENT",
+            "production": {
+              "fantasy_total": null,
+              "games_played_verified": null,
+              "games_played_inferred_from_average": 6,
               "fantasy_avg": null,
               "avg_minutes": null,
               "last_five_fantasy_avg": null,
@@ -9295,46 +9328,13 @@
               12,
               13
             ],
-            "percent_owned": 5.7,
+            "percent_owned": 5.68,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
               "fantasy_total": null,
               "games_played_verified": null,
               "games_played_inferred_from_average": 19,
-              "fantasy_avg": null,
-              "avg_minutes": null,
-              "last_five_fantasy_avg": null,
-              "prior_five_fantasy_avg": null,
-              "recent_trend_delta": null,
-              "last_five_game_points": [],
-              "source": "ESPN fantasy league-weighted actual stats",
-              "coverage": "missing_verified_current_season_game_log"
-            }
-          },
-          {
-            "player_id": 4870562,
-            "name": "Dominick Barlow",
-            "pro_team_id": 20,
-            "injury_status": "ACTIVE",
-            "eligible_slot_ids": [
-              3,
-              4,
-              6,
-              8,
-              9,
-              10,
-              11,
-              12,
-              13
-            ],
-            "percent_owned": 5.69,
-            "on_team_id": 0,
-            "availability_status": "FREEAGENT",
-            "production": {
-              "fantasy_total": null,
-              "games_played_verified": null,
-              "games_played_inferred_from_average": 6,
               "fantasy_avg": null,
               "avg_minutes": null,
               "last_five_fantasy_avg": null,
@@ -9360,7 +9360,7 @@
               12,
               13
             ],
-            "percent_owned": 5.54,
+            "percent_owned": 5.53,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -9394,7 +9394,7 @@
               12,
               13
             ],
-            "percent_owned": 5.4,
+            "percent_owned": 5.39,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -9424,7 +9424,7 @@
               12,
               13
             ],
-            "percent_owned": 5.2,
+            "percent_owned": 5.19,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -9487,13 +9487,13 @@
               12,
               13
             ],
-            "percent_owned": 5.05,
+            "percent_owned": 5.11,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
               "fantasy_total": null,
               "games_played_verified": null,
-              "games_played_inferred_from_average": 18,
+              "games_played_inferred_from_average": 19,
               "fantasy_avg": null,
               "avg_minutes": null,
               "last_five_fantasy_avg": null,
@@ -9517,7 +9517,7 @@
               12,
               13
             ],
-            "percent_owned": 4.97,
+            "percent_owned": 4.95,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -9581,7 +9581,7 @@
               12,
               13
             ],
-            "percent_owned": 4.83,
+            "percent_owned": 4.81,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -9615,7 +9615,7 @@
               12,
               13
             ],
-            "percent_owned": 4.49,
+            "percent_owned": 4.48,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -9649,7 +9649,7 @@
               12,
               13
             ],
-            "percent_owned": 4.31,
+            "percent_owned": 4.3,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -9712,7 +9712,7 @@
               12,
               13
             ],
-            "percent_owned": 4.06,
+            "percent_owned": 4.05,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -9774,7 +9774,7 @@
               12,
               13
             ],
-            "percent_owned": 3.93,
+            "percent_owned": 3.92,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -9792,27 +9792,28 @@
             }
           },
           {
-            "player_id": 5149115,
-            "name": "Allen Graves",
-            "pro_team_id": 28,
+            "player_id": 5107173,
+            "name": "Danny Wolf",
+            "pro_team_id": 17,
             "injury_status": "ACTIVE",
             "eligible_slot_ids": [
-              2,
+              3,
+              4,
               6,
-              7,
               8,
+              9,
               10,
               11,
               12,
               13
             ],
-            "percent_owned": 3.8,
+            "percent_owned": 3.74,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
               "fantasy_total": null,
               "games_played_verified": null,
-              "games_played_inferred_from_average": 22,
+              "games_played_inferred_from_average": 17,
               "fantasy_avg": null,
               "avg_minutes": null,
               "last_five_fantasy_avg": null,
@@ -9854,6 +9855,38 @@
             }
           },
           {
+            "player_id": 5149115,
+            "name": "Allen Graves",
+            "pro_team_id": 28,
+            "injury_status": "ACTIVE",
+            "eligible_slot_ids": [
+              2,
+              6,
+              7,
+              8,
+              10,
+              11,
+              12,
+              13
+            ],
+            "percent_owned": 3.69,
+            "on_team_id": 0,
+            "availability_status": "FREEAGENT",
+            "production": {
+              "fantasy_total": null,
+              "games_played_verified": null,
+              "games_played_inferred_from_average": 22,
+              "fantasy_avg": null,
+              "avg_minutes": null,
+              "last_five_fantasy_avg": null,
+              "prior_five_fantasy_avg": null,
+              "recent_trend_delta": null,
+              "last_five_game_points": [],
+              "source": "ESPN fantasy league-weighted actual stats",
+              "coverage": "missing_verified_current_season_game_log"
+            }
+          },
+          {
             "player_id": 4396909,
             "name": "Aaron Nesmith",
             "pro_team_id": 11,
@@ -9870,46 +9903,13 @@
               12,
               13
             ],
-            "percent_owned": 3.68,
-            "on_team_id": 0,
-            "availability_status": "FREEAGENT",
-            "production": {
-              "fantasy_total": null,
-              "games_played_verified": null,
-              "games_played_inferred_from_average": 20,
-              "fantasy_avg": null,
-              "avg_minutes": null,
-              "last_five_fantasy_avg": null,
-              "prior_five_fantasy_avg": null,
-              "recent_trend_delta": null,
-              "last_five_game_points": [],
-              "source": "ESPN fantasy league-weighted actual stats",
-              "coverage": "missing_verified_current_season_game_log"
-            }
-          },
-          {
-            "player_id": 5107173,
-            "name": "Danny Wolf",
-            "pro_team_id": 17,
-            "injury_status": "ACTIVE",
-            "eligible_slot_ids": [
-              3,
-              4,
-              6,
-              8,
-              9,
-              10,
-              11,
-              12,
-              13
-            ],
             "percent_owned": 3.67,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
               "fantasy_total": null,
               "games_played_verified": null,
-              "games_played_inferred_from_average": 17,
+              "games_played_inferred_from_average": 20,
               "fantasy_avg": null,
               "avg_minutes": null,
               "last_five_fantasy_avg": null,
@@ -9966,7 +9966,7 @@
               12,
               13
             ],
-            "percent_owned": 3.27,
+            "percent_owned": 3.26,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -10246,7 +10246,7 @@
               ],
               "week_max_eligible_delta": 2,
               "first_day_delta": 1,
-              "add_fantasy_avg": 25.14,
+              "add_fantasy_avg": 25.0,
               "drop_fantasy_avg": 47.87,
               "note": "Illustrative schedule/slot effect; transaction, lineup locks, health and actual production must be checked."
             },
@@ -10281,7 +10281,7 @@
               ],
               "week_max_eligible_delta": 2,
               "first_day_delta": 1,
-              "add_fantasy_avg": 25.14,
+              "add_fantasy_avg": 25.0,
               "drop_fantasy_avg": 45.0,
               "note": "Illustrative schedule/slot effect; transaction, lineup locks, health and actual production must be checked."
             },
@@ -10316,7 +10316,7 @@
               ],
               "week_max_eligible_delta": 2,
               "first_day_delta": 1,
-              "add_fantasy_avg": 25.14,
+              "add_fantasy_avg": 25.0,
               "drop_fantasy_avg": 36.83,
               "note": "Illustrative schedule/slot effect; transaction, lineup locks, health and actual production must be checked."
             },
@@ -10351,7 +10351,7 @@
               ],
               "week_max_eligible_delta": 2,
               "first_day_delta": 1,
-              "add_fantasy_avg": 25.14,
+              "add_fantasy_avg": 25.0,
               "drop_fantasy_avg": 35.37,
               "note": "Illustrative schedule/slot effect; transaction, lineup locks, health and actual production must be checked."
             },
@@ -10386,7 +10386,7 @@
               ],
               "week_max_eligible_delta": 2,
               "first_day_delta": 1,
-              "add_fantasy_avg": 24.05,
+              "add_fantasy_avg": 24.0,
               "drop_fantasy_avg": 47.87,
               "note": "Illustrative schedule/slot effect; transaction, lineup locks, health and actual production must be checked."
             },
@@ -10421,7 +10421,7 @@
               ],
               "week_max_eligible_delta": 2,
               "first_day_delta": 1,
-              "add_fantasy_avg": 24.05,
+              "add_fantasy_avg": 24.0,
               "drop_fantasy_avg": 45.0,
               "note": "Illustrative schedule/slot effect; transaction, lineup locks, health and actual production must be checked."
             },
@@ -10456,7 +10456,7 @@
               ],
               "week_max_eligible_delta": 2,
               "first_day_delta": 1,
-              "add_fantasy_avg": 24.05,
+              "add_fantasy_avg": 24.0,
               "drop_fantasy_avg": 36.83,
               "note": "Illustrative schedule/slot effect; transaction, lineup locks, health and actual production must be checked."
             },
@@ -10491,7 +10491,7 @@
               ],
               "week_max_eligible_delta": 2,
               "first_day_delta": 1,
-              "add_fantasy_avg": 24.05,
+              "add_fantasy_avg": 24.0,
               "drop_fantasy_avg": 35.37,
               "note": "Illustrative schedule/slot effect; transaction, lineup locks, health and actual production must be checked."
             }
@@ -11386,7 +11386,7 @@
               12,
               13
             ],
-            "applied_stat_total": 0.0,
+            "applied_stat_total": 18.0,
             "production": {
               "fantasy_total": 3647.0,
               "games_played_verified": null,
@@ -11541,7 +11541,7 @@
               12,
               13
             ],
-            "applied_stat_total": 0.0,
+            "applied_stat_total": 3.0,
             "production": {
               "fantasy_total": 2816.0,
               "games_played_verified": null,
@@ -11832,7 +11832,7 @@
               12,
               13
             ],
-            "applied_stat_total": 0.0,
+            "applied_stat_total": 2.0,
             "production": {
               "fantasy_total": 1632.0,
               "games_played_verified": null,
@@ -11867,7 +11867,7 @@
               12,
               13
             ],
-            "percent_owned": 69.51,
+            "percent_owned": 69.48,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -11906,7 +11906,7 @@
               12,
               13
             ],
-            "percent_owned": 68.51,
+            "percent_owned": 68.5,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -11947,7 +11947,7 @@
               12,
               13
             ],
-            "percent_owned": 60.27,
+            "percent_owned": 60.3,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -11984,7 +11984,7 @@
               12,
               13
             ],
-            "percent_owned": 59.69,
+            "percent_owned": 59.63,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -12023,7 +12023,7 @@
               12,
               13
             ],
-            "percent_owned": 57.66,
+            "percent_owned": 57.65,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -12063,7 +12063,7 @@
               12,
               13
             ],
-            "percent_owned": 55.07,
+            "percent_owned": 55.06,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -12103,7 +12103,7 @@
               12,
               13
             ],
-            "percent_owned": 54.67,
+            "percent_owned": 54.66,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -12141,7 +12141,7 @@
               12,
               13
             ],
-            "percent_owned": 51.6,
+            "percent_owned": 51.61,
             "on_team_id": 0,
             "availability_status": "WAIVERS",
             "production": {
@@ -12221,7 +12221,7 @@
               12,
               13
             ],
-            "percent_owned": 48.02,
+            "percent_owned": 48.04,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -12262,7 +12262,7 @@
               12,
               13
             ],
-            "percent_owned": 47.09,
+            "percent_owned": 47.08,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -12299,7 +12299,7 @@
               12,
               13
             ],
-            "percent_owned": 44.08,
+            "percent_owned": 44.09,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -12340,7 +12340,7 @@
               12,
               13
             ],
-            "percent_owned": 39.71,
+            "percent_owned": 39.73,
             "on_team_id": 0,
             "availability_status": "WAIVERS",
             "production": {
@@ -12381,7 +12381,7 @@
               12,
               13
             ],
-            "percent_owned": 39.14,
+            "percent_owned": 39.15,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -12414,7 +12414,7 @@
               12,
               13
             ],
-            "percent_owned": 37.15,
+            "percent_owned": 37.19,
             "on_team_id": 0,
             "availability_status": "WAIVERS",
             "production": {
@@ -12455,7 +12455,7 @@
               12,
               13
             ],
-            "percent_owned": 35.7,
+            "percent_owned": 35.67,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -12490,7 +12490,7 @@
               12,
               13
             ],
-            "percent_owned": 34.3,
+            "percent_owned": 34.32,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -12527,7 +12527,7 @@
               12,
               13
             ],
-            "percent_owned": 33.44,
+            "percent_owned": 33.41,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -12566,7 +12566,7 @@
               12,
               13
             ],
-            "percent_owned": 33.22,
+            "percent_owned": 33.16,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -12604,7 +12604,7 @@
               12,
               13
             ],
-            "percent_owned": 32.7,
+            "percent_owned": 32.69,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -12645,7 +12645,7 @@
               12,
               13
             ],
-            "percent_owned": 31.84,
+            "percent_owned": 31.85,
             "on_team_id": 0,
             "availability_status": "WAIVERS",
             "production": {
@@ -12686,7 +12686,7 @@
               12,
               13
             ],
-            "percent_owned": 31.08,
+            "percent_owned": 31.09,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -12726,7 +12726,7 @@
               12,
               13
             ],
-            "percent_owned": 30.11,
+            "percent_owned": 30.12,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -12759,7 +12759,7 @@
               12,
               13
             ],
-            "percent_owned": 29.8,
+            "percent_owned": 29.77,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -12800,7 +12800,7 @@
               12,
               13
             ],
-            "percent_owned": 29.63,
+            "percent_owned": 29.64,
             "on_team_id": 0,
             "availability_status": "WAIVERS",
             "production": {
@@ -12876,7 +12876,7 @@
               12,
               13
             ],
-            "percent_owned": 28.98,
+            "percent_owned": 29.0,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -12939,43 +12939,6 @@
             }
           },
           {
-            "player_id": 4397424,
-            "name": "Neemias Queta",
-            "pro_team_id": 2,
-            "injury_status": "ACTIVE",
-            "eligible_slot_ids": [
-              4,
-              9,
-              10,
-              11,
-              12,
-              13
-            ],
-            "percent_owned": 27.59,
-            "on_team_id": 0,
-            "availability_status": "FREEAGENT",
-            "production": {
-              "fantasy_total": 533.0,
-              "games_played_verified": 22,
-              "games_played_inferred_from_average": null,
-              "fantasy_avg": 24.23,
-              "avg_minutes": 23.41,
-              "last_five_fantasy_avg": 20.4,
-              "prior_five_fantasy_avg": 30.8,
-              "recent_trend_delta": -10.4,
-              "last_five_game_points": [
-                33.0,
-                19.0,
-                13.0,
-                16.0,
-                21.0
-              ],
-              "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
-              "coverage": "dated_current_season_game_logs",
-              "status": "ok"
-            }
-          },
-          {
             "player_id": 4395702,
             "name": "Isaiah Joe",
             "pro_team_id": 8,
@@ -12989,7 +12952,7 @@
               12,
               13
             ],
-            "percent_owned": 25.87,
+            "percent_owned": 25.92,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -13028,7 +12991,7 @@
               12,
               13
             ],
-            "percent_owned": 25.25,
+            "percent_owned": 25.22,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -13065,7 +13028,7 @@
               12,
               13
             ],
-            "percent_owned": 18.63,
+            "percent_owned": 18.69,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -13104,7 +13067,7 @@
               12,
               13
             ],
-            "percent_owned": 17.97,
+            "percent_owned": 17.96,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -13143,7 +13106,7 @@
               12,
               13
             ],
-            "percent_owned": 17.86,
+            "percent_owned": 17.84,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -13182,7 +13145,7 @@
               12,
               13
             ],
-            "percent_owned": 17.47,
+            "percent_owned": 17.44,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -13221,21 +13184,28 @@
               12,
               13
             ],
-            "percent_owned": 15.58,
+            "percent_owned": 15.55,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
-              "fantasy_total": null,
-              "games_played_verified": null,
-              "games_played_inferred_from_average": 18,
-              "fantasy_avg": null,
-              "avg_minutes": null,
-              "last_five_fantasy_avg": null,
-              "prior_five_fantasy_avg": null,
-              "recent_trend_delta": null,
-              "last_five_game_points": [],
-              "source": "ESPN fantasy league-weighted actual stats",
-              "coverage": "missing_verified_current_season_game_log"
+              "fantasy_total": 453.0,
+              "games_played_verified": 18,
+              "games_played_inferred_from_average": null,
+              "fantasy_avg": 25.17,
+              "avg_minutes": 22.33,
+              "last_five_fantasy_avg": 24.2,
+              "prior_five_fantasy_avg": 35.8,
+              "recent_trend_delta": -11.6,
+              "last_five_game_points": [
+                33.0,
+                30.0,
+                17.0,
+                9.0,
+                32.0
+              ],
+              "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
+              "coverage": "dated_current_season_game_logs",
+              "status": "ok"
             }
           },
           {
@@ -13252,7 +13222,7 @@
               12,
               13
             ],
-            "percent_owned": 14.63,
+            "percent_owned": 14.57,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -13286,13 +13256,43 @@
               12,
               13
             ],
-            "percent_owned": 14.37,
+            "percent_owned": 14.35,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
               "fantasy_total": null,
               "games_played_verified": null,
               "games_played_inferred_from_average": 23,
+              "fantasy_avg": null,
+              "avg_minutes": null,
+              "last_five_fantasy_avg": null,
+              "prior_five_fantasy_avg": null,
+              "recent_trend_delta": null,
+              "last_five_game_points": [],
+              "source": "ESPN fantasy league-weighted actual stats",
+              "coverage": "missing_verified_current_season_game_log"
+            }
+          },
+          {
+            "player_id": 4395626,
+            "name": "Tre Jones",
+            "pro_team_id": 4,
+            "injury_status": "ACTIVE",
+            "eligible_slot_ids": [
+              0,
+              5,
+              8,
+              11,
+              12,
+              13
+            ],
+            "percent_owned": 14.11,
+            "on_team_id": 0,
+            "availability_status": "WAIVERS",
+            "production": {
+              "fantasy_total": null,
+              "games_played_verified": null,
+              "games_played_inferred_from_average": 22,
               "fantasy_avg": null,
               "avg_minutes": null,
               "last_five_fantasy_avg": null,
@@ -13318,7 +13318,7 @@
               12,
               13
             ],
-            "percent_owned": 13.45,
+            "percent_owned": 13.38,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -13352,7 +13352,7 @@
               12,
               13
             ],
-            "percent_owned": 13.38,
+            "percent_owned": 13.35,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -13384,7 +13384,7 @@
               12,
               13
             ],
-            "percent_owned": 13.02,
+            "percent_owned": 13.0,
             "on_team_id": 0,
             "availability_status": "WAIVERS",
             "production": {
@@ -13416,7 +13416,7 @@
               12,
               13
             ],
-            "percent_owned": 12.49,
+            "percent_owned": 12.48,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -13450,7 +13450,7 @@
               12,
               13
             ],
-            "percent_owned": 12.24,
+            "percent_owned": 12.2,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -13484,7 +13484,7 @@
               12,
               13
             ],
-            "percent_owned": 11.45,
+            "percent_owned": 11.47,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -13516,7 +13516,7 @@
               12,
               13
             ],
-            "percent_owned": 11.08,
+            "percent_owned": 11.06,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -13546,43 +13546,9 @@
               12,
               13
             ],
-            "percent_owned": 10.57,
+            "percent_owned": 10.63,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
-            "production": {
-              "fantasy_total": null,
-              "games_played_verified": null,
-              "games_played_inferred_from_average": 20,
-              "fantasy_avg": null,
-              "avg_minutes": null,
-              "last_five_fantasy_avg": null,
-              "prior_five_fantasy_avg": null,
-              "recent_trend_delta": null,
-              "last_five_game_points": [],
-              "source": "ESPN fantasy league-weighted actual stats",
-              "coverage": "missing_verified_current_season_game_log"
-            }
-          },
-          {
-            "player_id": 2990984,
-            "name": "Buddy Hield",
-            "pro_team_id": 4,
-            "injury_status": "ACTIVE",
-            "eligible_slot_ids": [
-              1,
-              2,
-              5,
-              6,
-              7,
-              8,
-              10,
-              11,
-              12,
-              13
-            ],
-            "percent_owned": 10.53,
-            "on_team_id": 0,
-            "availability_status": "WAIVERS",
             "production": {
               "fantasy_total": null,
               "games_played_verified": null,
@@ -13613,13 +13579,47 @@
               12,
               13
             ],
-            "percent_owned": 10.45,
+            "percent_owned": 10.44,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
               "fantasy_total": null,
               "games_played_verified": null,
               "games_played_inferred_from_average": 19,
+              "fantasy_avg": null,
+              "avg_minutes": null,
+              "last_five_fantasy_avg": null,
+              "prior_five_fantasy_avg": null,
+              "recent_trend_delta": null,
+              "last_five_game_points": [],
+              "source": "ESPN fantasy league-weighted actual stats",
+              "coverage": "missing_verified_current_season_game_log"
+            }
+          },
+          {
+            "player_id": 2990984,
+            "name": "Buddy Hield",
+            "pro_team_id": 4,
+            "injury_status": "ACTIVE",
+            "eligible_slot_ids": [
+              1,
+              2,
+              5,
+              6,
+              7,
+              8,
+              10,
+              11,
+              12,
+              13
+            ],
+            "percent_owned": 10.4,
+            "on_team_id": 0,
+            "availability_status": "WAIVERS",
+            "production": {
+              "fantasy_total": null,
+              "games_played_verified": null,
+              "games_played_inferred_from_average": 20,
               "fantasy_avg": null,
               "avg_minutes": null,
               "last_five_fantasy_avg": null,
@@ -13646,7 +13646,7 @@
               12,
               13
             ],
-            "percent_owned": 9.87,
+            "percent_owned": 9.84,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -13680,7 +13680,7 @@
               12,
               13
             ],
-            "percent_owned": 9.71,
+            "percent_owned": 9.78,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -13710,13 +13710,13 @@
               12,
               13
             ],
-            "percent_owned": 9.52,
+            "percent_owned": 9.53,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
               "fantasy_total": null,
               "games_played_verified": null,
-              "games_played_inferred_from_average": 17,
+              "games_played_inferred_from_average": 18,
               "fantasy_avg": null,
               "avg_minutes": null,
               "last_five_fantasy_avg": null,
@@ -13744,7 +13744,7 @@
               12,
               13
             ],
-            "percent_owned": 9.48,
+            "percent_owned": 9.49,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -13776,7 +13776,7 @@
               12,
               13
             ],
-            "percent_owned": 9.37,
+            "percent_owned": 9.36,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -13806,7 +13806,7 @@
               12,
               13
             ],
-            "percent_owned": 9.03,
+            "percent_owned": 8.97,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -13836,7 +13836,7 @@
               12,
               13
             ],
-            "percent_owned": 8.93,
+            "percent_owned": 8.91,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -13898,7 +13898,7 @@
               12,
               13
             ],
-            "percent_owned": 8.49,
+            "percent_owned": 8.45,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -13932,7 +13932,7 @@
               12,
               13
             ],
-            "percent_owned": 7.67,
+            "percent_owned": 7.69,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -13962,7 +13962,7 @@
               12,
               13
             ],
-            "percent_owned": 7.67,
+            "percent_owned": 7.65,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -14024,7 +14024,7 @@
               12,
               13
             ],
-            "percent_owned": 7.18,
+            "percent_owned": 7.17,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -14045,7 +14045,7 @@
             "player_id": 4431785,
             "name": "Scotty Pippen Jr.",
             "pro_team_id": 29,
-            "injury_status": "OUT",
+            "injury_status": "ACTIVE",
             "eligible_slot_ids": [
               0,
               1,
@@ -14056,7 +14056,7 @@
               12,
               13
             ],
-            "percent_owned": 7.13,
+            "percent_owned": 7.14,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -14090,7 +14090,7 @@
               12,
               13
             ],
-            "percent_owned": 6.9,
+            "percent_owned": 6.88,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -14121,7 +14121,7 @@
               12,
               13
             ],
-            "percent_owned": 6.74,
+            "percent_owned": 6.72,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -14153,13 +14153,13 @@
               12,
               13
             ],
-            "percent_owned": 6.48,
+            "percent_owned": 6.65,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
               "fantasy_total": null,
               "games_played_verified": null,
-              "games_played_inferred_from_average": 20,
+              "games_played_inferred_from_average": 21,
               "fantasy_avg": null,
               "avg_minutes": null,
               "last_five_fantasy_avg": null,
@@ -14187,7 +14187,7 @@
               12,
               13
             ],
-            "percent_owned": 6.31,
+            "percent_owned": 6.29,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -14221,7 +14221,7 @@
               12,
               13
             ],
-            "percent_owned": 6.24,
+            "percent_owned": 6.23,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -14253,7 +14253,7 @@
               12,
               13
             ],
-            "percent_owned": 5.88,
+            "percent_owned": 5.86,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -14283,7 +14283,7 @@
               12,
               13
             ],
-            "percent_owned": 5.78,
+            "percent_owned": 5.76,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -14313,13 +14313,46 @@
               12,
               13
             ],
-            "percent_owned": 5.75,
+            "percent_owned": 5.72,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
               "fantasy_total": null,
               "games_played_verified": null,
               "games_played_inferred_from_average": 22,
+              "fantasy_avg": null,
+              "avg_minutes": null,
+              "last_five_fantasy_avg": null,
+              "prior_five_fantasy_avg": null,
+              "recent_trend_delta": null,
+              "last_five_game_points": [],
+              "source": "ESPN fantasy league-weighted actual stats",
+              "coverage": "missing_verified_current_season_game_log"
+            }
+          },
+          {
+            "player_id": 4870562,
+            "name": "Dominick Barlow",
+            "pro_team_id": 20,
+            "injury_status": "ACTIVE",
+            "eligible_slot_ids": [
+              3,
+              4,
+              6,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "percent_owned": 5.71,
+            "on_team_id": 0,
+            "availability_status": "FREEAGENT",
+            "production": {
+              "fantasy_total": null,
+              "games_played_verified": null,
+              "games_played_inferred_from_average": 6,
               "fantasy_avg": null,
               "avg_minutes": null,
               "last_five_fantasy_avg": null,
@@ -14365,39 +14398,6 @@
             }
           },
           {
-            "player_id": 4870562,
-            "name": "Dominick Barlow",
-            "pro_team_id": 20,
-            "injury_status": "ACTIVE",
-            "eligible_slot_ids": [
-              3,
-              4,
-              6,
-              8,
-              9,
-              10,
-              11,
-              12,
-              13
-            ],
-            "percent_owned": 5.69,
-            "on_team_id": 0,
-            "availability_status": "FREEAGENT",
-            "production": {
-              "fantasy_total": null,
-              "games_played_verified": null,
-              "games_played_inferred_from_average": 6,
-              "fantasy_avg": null,
-              "avg_minutes": null,
-              "last_five_fantasy_avg": null,
-              "prior_five_fantasy_avg": null,
-              "recent_trend_delta": null,
-              "last_five_game_points": [],
-              "source": "ESPN fantasy league-weighted actual stats",
-              "coverage": "missing_verified_current_season_game_log"
-            }
-          },
-          {
             "player_id": 4683692,
             "name": "Cason Wallace",
             "pro_team_id": 25,
@@ -14412,7 +14412,7 @@
               12,
               13
             ],
-            "percent_owned": 5.6,
+            "percent_owned": 5.59,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -14444,7 +14444,7 @@
               12,
               13
             ],
-            "percent_owned": 5.54,
+            "percent_owned": 5.53,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -14478,7 +14478,7 @@
               12,
               13
             ],
-            "percent_owned": 5.4,
+            "percent_owned": 5.39,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -14508,7 +14508,7 @@
               12,
               13
             ],
-            "percent_owned": 5.2,
+            "percent_owned": 5.19,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -14571,13 +14571,13 @@
               12,
               13
             ],
-            "percent_owned": 5.05,
+            "percent_owned": 5.11,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
               "fantasy_total": null,
               "games_played_verified": null,
-              "games_played_inferred_from_average": 18,
+              "games_played_inferred_from_average": 19,
               "fantasy_avg": null,
               "avg_minutes": null,
               "last_five_fantasy_avg": null,
@@ -14601,7 +14601,7 @@
               12,
               13
             ],
-            "percent_owned": 4.97,
+            "percent_owned": 4.95,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -14665,7 +14665,7 @@
               12,
               13
             ],
-            "percent_owned": 4.83,
+            "percent_owned": 4.81,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -14699,7 +14699,7 @@
               12,
               13
             ],
-            "percent_owned": 4.49,
+            "percent_owned": 4.48,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -14733,7 +14733,7 @@
               12,
               13
             ],
-            "percent_owned": 4.31,
+            "percent_owned": 4.3,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -14796,7 +14796,7 @@
               12,
               13
             ],
-            "percent_owned": 4.06,
+            "percent_owned": 4.05,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -14858,7 +14858,7 @@
               12,
               13
             ],
-            "percent_owned": 3.93,
+            "percent_owned": 3.92,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -14876,27 +14876,28 @@
             }
           },
           {
-            "player_id": 5149115,
-            "name": "Allen Graves",
-            "pro_team_id": 28,
+            "player_id": 5107173,
+            "name": "Danny Wolf",
+            "pro_team_id": 17,
             "injury_status": "ACTIVE",
             "eligible_slot_ids": [
-              2,
+              3,
+              4,
               6,
-              7,
               8,
+              9,
               10,
               11,
               12,
               13
             ],
-            "percent_owned": 3.8,
+            "percent_owned": 3.74,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
               "fantasy_total": null,
               "games_played_verified": null,
-              "games_played_inferred_from_average": 22,
+              "games_played_inferred_from_average": 17,
               "fantasy_avg": null,
               "avg_minutes": null,
               "last_five_fantasy_avg": null,
@@ -14938,6 +14939,38 @@
             }
           },
           {
+            "player_id": 5149115,
+            "name": "Allen Graves",
+            "pro_team_id": 28,
+            "injury_status": "ACTIVE",
+            "eligible_slot_ids": [
+              2,
+              6,
+              7,
+              8,
+              10,
+              11,
+              12,
+              13
+            ],
+            "percent_owned": 3.69,
+            "on_team_id": 0,
+            "availability_status": "FREEAGENT",
+            "production": {
+              "fantasy_total": null,
+              "games_played_verified": null,
+              "games_played_inferred_from_average": 22,
+              "fantasy_avg": null,
+              "avg_minutes": null,
+              "last_five_fantasy_avg": null,
+              "prior_five_fantasy_avg": null,
+              "recent_trend_delta": null,
+              "last_five_game_points": [],
+              "source": "ESPN fantasy league-weighted actual stats",
+              "coverage": "missing_verified_current_season_game_log"
+            }
+          },
+          {
             "player_id": 4396909,
             "name": "Aaron Nesmith",
             "pro_team_id": 11,
@@ -14954,46 +14987,13 @@
               12,
               13
             ],
-            "percent_owned": 3.68,
-            "on_team_id": 0,
-            "availability_status": "FREEAGENT",
-            "production": {
-              "fantasy_total": null,
-              "games_played_verified": null,
-              "games_played_inferred_from_average": 20,
-              "fantasy_avg": null,
-              "avg_minutes": null,
-              "last_five_fantasy_avg": null,
-              "prior_five_fantasy_avg": null,
-              "recent_trend_delta": null,
-              "last_five_game_points": [],
-              "source": "ESPN fantasy league-weighted actual stats",
-              "coverage": "missing_verified_current_season_game_log"
-            }
-          },
-          {
-            "player_id": 5107173,
-            "name": "Danny Wolf",
-            "pro_team_id": 17,
-            "injury_status": "ACTIVE",
-            "eligible_slot_ids": [
-              3,
-              4,
-              6,
-              8,
-              9,
-              10,
-              11,
-              12,
-              13
-            ],
             "percent_owned": 3.67,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
               "fantasy_total": null,
               "games_played_verified": null,
-              "games_played_inferred_from_average": 17,
+              "games_played_inferred_from_average": 20,
               "fantasy_avg": null,
               "avg_minutes": null,
               "last_five_fantasy_avg": null,
@@ -15050,7 +15050,7 @@
               12,
               13
             ],
-            "percent_owned": 3.27,
+            "percent_owned": 3.26,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -15148,7 +15148,7 @@
               12,
               13
             ],
-            "percent_owned": 2.94,
+            "percent_owned": 2.93,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -15212,45 +15212,13 @@
               12,
               13
             ],
-            "percent_owned": 2.72,
+            "percent_owned": 2.71,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
               "fantasy_total": null,
               "games_played_verified": null,
               "games_played_inferred_from_average": 22,
-              "fantasy_avg": null,
-              "avg_minutes": null,
-              "last_five_fantasy_avg": null,
-              "prior_five_fantasy_avg": null,
-              "recent_trend_delta": null,
-              "last_five_game_points": [],
-              "source": "ESPN fantasy league-weighted actual stats",
-              "coverage": "missing_verified_current_season_game_log"
-            }
-          },
-          {
-            "player_id": 3133626,
-            "name": "Kenrich Williams",
-            "pro_team_id": 25,
-            "injury_status": "ACTIVE",
-            "eligible_slot_ids": [
-              2,
-              6,
-              7,
-              8,
-              10,
-              11,
-              12,
-              13
-            ],
-            "percent_owned": 2.67,
-            "on_team_id": 0,
-            "availability_status": "FREEAGENT",
-            "production": {
-              "fantasy_total": null,
-              "games_played_verified": null,
-              "games_played_inferred_from_average": 23,
               "fantasy_avg": null,
               "avg_minutes": null,
               "last_five_fantasy_avg": null,
@@ -15281,6 +15249,38 @@
               "fantasy_total": null,
               "games_played_verified": null,
               "games_played_inferred_from_average": 14,
+              "fantasy_avg": null,
+              "avg_minutes": null,
+              "last_five_fantasy_avg": null,
+              "prior_five_fantasy_avg": null,
+              "recent_trend_delta": null,
+              "last_five_game_points": [],
+              "source": "ESPN fantasy league-weighted actual stats",
+              "coverage": "missing_verified_current_season_game_log"
+            }
+          },
+          {
+            "player_id": 3133626,
+            "name": "Kenrich Williams",
+            "pro_team_id": 25,
+            "injury_status": "ACTIVE",
+            "eligible_slot_ids": [
+              2,
+              6,
+              7,
+              8,
+              10,
+              11,
+              12,
+              13
+            ],
+            "percent_owned": 2.66,
+            "on_team_id": 0,
+            "availability_status": "FREEAGENT",
+            "production": {
+              "fantasy_total": null,
+              "games_played_verified": null,
+              "games_played_inferred_from_average": 23,
               "fantasy_avg": null,
               "avg_minutes": null,
               "last_five_fantasy_avg": null,
@@ -15384,12 +15384,12 @@
           "status": "ok",
           "top_schedule_options": [
             {
-              "add": "Neemias Queta",
+              "add": "Rudy Gobert",
               "drop": "Cooper Flagg",
               "day_deltas": [
                 {
                   "date": "2026-12-08",
-                  "change": 1
+                  "change": 0
                 },
                 {
                   "date": "2026-12-09",
@@ -15405,26 +15405,26 @@
                 },
                 {
                   "date": "2026-12-12",
-                  "change": 0
+                  "change": 1
                 },
                 {
                   "date": "2026-12-13",
-                  "change": 1
+                  "change": 0
                 }
               ],
-              "week_max_eligible_delta": 2,
-              "first_day_delta": 1,
-              "add_fantasy_avg": 24.23,
+              "week_max_eligible_delta": 1,
+              "first_day_delta": 0,
+              "add_fantasy_avg": 22.95,
               "drop_fantasy_avg": 52.19,
               "note": "Illustrative schedule/slot effect; transaction, lineup locks, health and actual production must be checked."
             },
             {
-              "add": "Neemias Queta",
+              "add": "Rudy Gobert",
               "drop": "Austin Reaves",
               "day_deltas": [
                 {
                   "date": "2026-12-08",
-                  "change": 1
+                  "change": 0
                 },
                 {
                   "date": "2026-12-09",
@@ -15440,26 +15440,26 @@
                 },
                 {
                   "date": "2026-12-12",
-                  "change": 0
+                  "change": 1
                 },
                 {
                   "date": "2026-12-13",
-                  "change": 1
+                  "change": 0
                 }
               ],
-              "week_max_eligible_delta": 2,
-              "first_day_delta": 1,
-              "add_fantasy_avg": 24.23,
+              "week_max_eligible_delta": 1,
+              "first_day_delta": 0,
+              "add_fantasy_avg": 22.95,
               "drop_fantasy_avg": 40.71,
               "note": "Illustrative schedule/slot effect; transaction, lineup locks, health and actual production must be checked."
             },
             {
-              "add": "Neemias Queta",
+              "add": "Rudy Gobert",
               "drop": "Kawhi Leonard",
               "day_deltas": [
                 {
                   "date": "2026-12-08",
-                  "change": 1
+                  "change": 0
                 },
                 {
                   "date": "2026-12-09",
@@ -15475,26 +15475,26 @@
                 },
                 {
                   "date": "2026-12-12",
-                  "change": 0
+                  "change": 1
                 },
                 {
                   "date": "2026-12-13",
-                  "change": 1
+                  "change": 0
                 }
               ],
-              "week_max_eligible_delta": 2,
-              "first_day_delta": 1,
-              "add_fantasy_avg": 24.23,
+              "week_max_eligible_delta": 1,
+              "first_day_delta": 0,
+              "add_fantasy_avg": 22.95,
               "drop_fantasy_avg": 38.0,
               "note": "Illustrative schedule/slot effect; transaction, lineup locks, health and actual production must be checked."
             },
             {
-              "add": "Neemias Queta",
+              "add": "Rudy Gobert",
               "drop": "Ty Jerome",
               "day_deltas": [
                 {
                   "date": "2026-12-08",
-                  "change": 1
+                  "change": 0
                 },
                 {
                   "date": "2026-12-09",
@@ -15510,26 +15510,26 @@
                 },
                 {
                   "date": "2026-12-12",
-                  "change": 0
+                  "change": 1
                 },
                 {
                   "date": "2026-12-13",
-                  "change": 1
+                  "change": 0
                 }
               ],
-              "week_max_eligible_delta": 2,
-              "first_day_delta": 1,
-              "add_fantasy_avg": 24.23,
+              "week_max_eligible_delta": 1,
+              "first_day_delta": 0,
+              "add_fantasy_avg": 22.95,
               "drop_fantasy_avg": 38.95,
               "note": "Illustrative schedule/slot effect; transaction, lineup locks, health and actual production must be checked."
             },
             {
-              "add": "Neemias Queta",
-              "drop": "Donovan Mitchell",
+              "add": "Coby White",
+              "drop": "Cooper Flagg",
               "day_deltas": [
                 {
                   "date": "2026-12-08",
-                  "change": 1
+                  "change": 0
                 },
                 {
                   "date": "2026-12-09",
@@ -15545,26 +15545,26 @@
                 },
                 {
                   "date": "2026-12-12",
-                  "change": -1
+                  "change": 1
                 },
                 {
                   "date": "2026-12-13",
-                  "change": 1
+                  "change": 0
                 }
               ],
               "week_max_eligible_delta": 1,
-              "first_day_delta": 1,
-              "add_fantasy_avg": 24.23,
-              "drop_fantasy_avg": 46.77,
+              "first_day_delta": 0,
+              "add_fantasy_avg": 30.0,
+              "drop_fantasy_avg": 52.19,
               "note": "Illustrative schedule/slot effect; transaction, lineup locks, health and actual production must be checked."
             },
             {
-              "add": "Neemias Queta",
-              "drop": "Michael Porter Jr.",
+              "add": "Coby White",
+              "drop": "Austin Reaves",
               "day_deltas": [
                 {
                   "date": "2026-12-08",
-                  "change": 1
+                  "change": 0
                 },
                 {
                   "date": "2026-12-09",
@@ -15580,7 +15580,7 @@
                 },
                 {
                   "date": "2026-12-12",
-                  "change": 0
+                  "change": 1
                 },
                 {
                   "date": "2026-12-13",
@@ -15588,18 +15588,18 @@
                 }
               ],
               "week_max_eligible_delta": 1,
-              "first_day_delta": 1,
-              "add_fantasy_avg": 24.23,
-              "drop_fantasy_avg": 39.14,
+              "first_day_delta": 0,
+              "add_fantasy_avg": 30.0,
+              "drop_fantasy_avg": 40.71,
               "note": "Illustrative schedule/slot effect; transaction, lineup locks, health and actual production must be checked."
             },
             {
-              "add": "Neemias Queta",
-              "drop": "Tyler Herro",
+              "add": "Coby White",
+              "drop": "Kawhi Leonard",
               "day_deltas": [
                 {
                   "date": "2026-12-08",
-                  "change": 1
+                  "change": 0
                 },
                 {
                   "date": "2026-12-09",
@@ -15615,26 +15615,26 @@
                 },
                 {
                   "date": "2026-12-12",
-                  "change": -1
+                  "change": 1
                 },
                 {
                   "date": "2026-12-13",
-                  "change": 1
+                  "change": 0
                 }
               ],
               "week_max_eligible_delta": 1,
-              "first_day_delta": 1,
-              "add_fantasy_avg": 24.23,
-              "drop_fantasy_avg": 40.68,
+              "first_day_delta": 0,
+              "add_fantasy_avg": 30.0,
+              "drop_fantasy_avg": 38.0,
               "note": "Illustrative schedule/slot effect; transaction, lineup locks, health and actual production must be checked."
             },
             {
-              "add": "Neemias Queta",
-              "drop": "Ayo Dosunmu",
+              "add": "Coby White",
+              "drop": "Ty Jerome",
               "day_deltas": [
                 {
                   "date": "2026-12-08",
-                  "change": 1
+                  "change": 0
                 },
                 {
                   "date": "2026-12-09",
@@ -15650,26 +15650,26 @@
                 },
                 {
                   "date": "2026-12-12",
-                  "change": -1
+                  "change": 1
                 },
                 {
                   "date": "2026-12-13",
-                  "change": 1
+                  "change": 0
                 }
               ],
               "week_max_eligible_delta": 1,
-              "first_day_delta": 1,
-              "add_fantasy_avg": 24.23,
-              "drop_fantasy_avg": 36.29,
+              "first_day_delta": 0,
+              "add_fantasy_avg": 30.0,
+              "drop_fantasy_avg": 38.95,
               "note": "Illustrative schedule/slot effect; transaction, lineup locks, health and actual production must be checked."
             },
             {
-              "add": "Neemias Queta",
-              "drop": "Anthony Black",
+              "add": "Jalen Green",
+              "drop": "Cooper Flagg",
               "day_deltas": [
                 {
                   "date": "2026-12-08",
-                  "change": 1
+                  "change": 0
                 },
                 {
                   "date": "2026-12-09",
@@ -15685,7 +15685,7 @@
                 },
                 {
                   "date": "2026-12-12",
-                  "change": -1
+                  "change": 0
                 },
                 {
                   "date": "2026-12-13",
@@ -15693,18 +15693,18 @@
                 }
               ],
               "week_max_eligible_delta": 1,
-              "first_day_delta": 1,
-              "add_fantasy_avg": 24.23,
-              "drop_fantasy_avg": 33.41,
+              "first_day_delta": 0,
+              "add_fantasy_avg": 23.71,
+              "drop_fantasy_avg": 52.19,
               "note": "Illustrative schedule/slot effect; transaction, lineup locks, health and actual production must be checked."
             },
             {
-              "add": "Neemias Queta",
-              "drop": "Ajay Mitchell",
+              "add": "Jalen Green",
+              "drop": "Austin Reaves",
               "day_deltas": [
                 {
                   "date": "2026-12-08",
-                  "change": 1
+                  "change": 0
                 },
                 {
                   "date": "2026-12-09",
@@ -15724,22 +15724,22 @@
                 },
                 {
                   "date": "2026-12-13",
-                  "change": 0
+                  "change": 1
                 }
               ],
               "week_max_eligible_delta": 1,
-              "first_day_delta": 1,
-              "add_fantasy_avg": 24.23,
-              "drop_fantasy_avg": 32.29,
+              "first_day_delta": 0,
+              "add_fantasy_avg": 23.71,
+              "drop_fantasy_avg": 40.71,
               "note": "Illustrative schedule/slot effect; transaction, lineup locks, health and actual production must be checked."
             },
             {
-              "add": "Neemias Queta",
-              "drop": "Brook Lopez",
+              "add": "Jalen Green",
+              "drop": "Kawhi Leonard",
               "day_deltas": [
                 {
                   "date": "2026-12-08",
-                  "change": 1
+                  "change": 0
                 },
                 {
                   "date": "2026-12-09",
@@ -15759,22 +15759,22 @@
                 },
                 {
                   "date": "2026-12-13",
-                  "change": 0
+                  "change": 1
                 }
               ],
               "week_max_eligible_delta": 1,
-              "first_day_delta": 1,
-              "add_fantasy_avg": 24.23,
-              "drop_fantasy_avg": 30.45,
+              "first_day_delta": 0,
+              "add_fantasy_avg": 23.71,
+              "drop_fantasy_avg": 38.0,
               "note": "Illustrative schedule/slot effect; transaction, lineup locks, health and actual production must be checked."
             },
             {
-              "add": "Neemias Queta",
-              "drop": "Moussa Diabate",
+              "add": "Jalen Green",
+              "drop": "Ty Jerome",
               "day_deltas": [
                 {
                   "date": "2026-12-08",
-                  "change": 1
+                  "change": 0
                 },
                 {
                   "date": "2026-12-09",
@@ -15790,7 +15790,7 @@
                 },
                 {
                   "date": "2026-12-12",
-                  "change": -1
+                  "change": 0
                 },
                 {
                   "date": "2026-12-13",
@@ -15798,9 +15798,9 @@
                 }
               ],
               "week_max_eligible_delta": 1,
-              "first_day_delta": 1,
-              "add_fantasy_avg": 24.23,
-              "drop_fantasy_avg": 30.17,
+              "first_day_delta": 0,
+              "add_fantasy_avg": 23.71,
+              "drop_fantasy_avg": 38.95,
               "note": "Illustrative schedule/slot effect; transaction, lineup locks, health and actual production must be checked."
             }
           ],
@@ -15884,22 +15884,22 @@
             12,
             13
           ],
-          "applied_stat_total": 0.0,
+          "applied_stat_total": 58.0,
           "production": {
-            "fantasy_total": 945.0,
-            "games_played_verified": 21,
+            "fantasy_total": 1003.0,
+            "games_played_verified": 22,
             "games_played_inferred_from_average": null,
-            "fantasy_avg": 45.0,
-            "avg_minutes": 34.71,
-            "last_five_fantasy_avg": 40.8,
-            "prior_five_fantasy_avg": 48.2,
-            "recent_trend_delta": -7.4,
+            "fantasy_avg": 45.59,
+            "avg_minutes": 34.82,
+            "last_five_fantasy_avg": 44.2,
+            "prior_five_fantasy_avg": 45.6,
+            "recent_trend_delta": -1.4,
             "last_five_game_points": [
-              41.0,
               33.0,
               46.0,
               30.0,
-              54.0
+              54.0,
+              58.0
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
@@ -16179,22 +16179,22 @@
             12,
             13
           ],
-          "applied_stat_total": 0.0,
+          "applied_stat_total": 45.0,
           "production": {
-            "fantasy_total": 685.0,
-            "games_played_verified": 22,
+            "fantasy_total": 730.0,
+            "games_played_verified": 23,
             "games_played_inferred_from_average": null,
-            "fantasy_avg": 31.14,
-            "avg_minutes": 30.82,
-            "last_five_fantasy_avg": 26.4,
-            "prior_five_fantasy_avg": 32.0,
-            "recent_trend_delta": -5.6,
+            "fantasy_avg": 31.74,
+            "avg_minutes": 31.09,
+            "last_five_fantasy_avg": 33.6,
+            "prior_five_fantasy_avg": 26.0,
+            "recent_trend_delta": 7.6,
             "last_five_game_points": [
-              9.0,
               34.0,
               44.0,
               25.0,
-              20.0
+              20.0,
+              45.0
             ],
             "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
             "coverage": "dated_current_season_game_logs",
@@ -16776,7 +16776,7 @@
               12,
               13
             ],
-            "applied_stat_total": 0.0,
+            "applied_stat_total": 28.0,
             "production": {
               "fantasy_total": 2838.0,
               "games_played_verified": null,
@@ -16960,7 +16960,7 @@
               12,
               13
             ],
-            "applied_stat_total": 0.0,
+            "applied_stat_total": 20.0,
             "production": {
               "fantasy_total": 1305.0,
               "games_played_verified": null,
@@ -16991,7 +16991,7 @@
               12,
               13
             ],
-            "applied_stat_total": 0.0,
+            "applied_stat_total": 33.0,
             "production": {
               "fantasy_total": 2865.0,
               "games_played_verified": null,
@@ -17040,7 +17040,7 @@
             "player_id": 4903027,
             "name": "Cedric Coward",
             "pro_team_id": 29,
-            "injury_status": "DAY_TO_DAY",
+            "injury_status": "ACTIVE",
             "lineup_slot_id": 6,
             "eligible_slot_ids": [
               1,
@@ -17129,7 +17129,7 @@
               12,
               13
             ],
-            "percent_owned": 92.96,
+            "percent_owned": 92.93,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -17170,7 +17170,7 @@
               12,
               13
             ],
-            "percent_owned": 92.0,
+            "percent_owned": 91.99,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -17247,7 +17247,7 @@
               12,
               13
             ],
-            "percent_owned": 89.82,
+            "percent_owned": 89.81,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -17323,7 +17323,7 @@
               12,
               13
             ],
-            "percent_owned": 86.1,
+            "percent_owned": 86.09,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -17364,7 +17364,7 @@
               12,
               13
             ],
-            "percent_owned": 84.72,
+            "percent_owned": 84.69,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -17405,7 +17405,7 @@
               12,
               13
             ],
-            "percent_owned": 83.88,
+            "percent_owned": 83.86,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -17485,7 +17485,7 @@
               12,
               13
             ],
-            "percent_owned": 78.37,
+            "percent_owned": 78.34,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -17565,7 +17565,7 @@
               12,
               13
             ],
-            "percent_owned": 76.73,
+            "percent_owned": 76.75,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -17682,7 +17682,7 @@
               12,
               13
             ],
-            "percent_owned": 74.55,
+            "percent_owned": 74.57,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -17761,7 +17761,7 @@
               12,
               13
             ],
-            "percent_owned": 71.48,
+            "percent_owned": 71.46,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -17802,7 +17802,7 @@
               12,
               13
             ],
-            "percent_owned": 71.32,
+            "percent_owned": 71.33,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -17842,7 +17842,7 @@
               12,
               13
             ],
-            "percent_owned": 70.71,
+            "percent_owned": 70.67,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -17883,7 +17883,7 @@
               12,
               13
             ],
-            "percent_owned": 70.68,
+            "percent_owned": 70.63,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -17924,7 +17924,7 @@
               12,
               13
             ],
-            "percent_owned": 70.01,
+            "percent_owned": 69.96,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -17949,45 +17949,6 @@
             }
           },
           {
-            "player_id": 4066354,
-            "name": "Payton Pritchard",
-            "pro_team_id": 2,
-            "injury_status": "ACTIVE",
-            "eligible_slot_ids": [
-              0,
-              1,
-              5,
-              7,
-              8,
-              11,
-              12,
-              13
-            ],
-            "percent_owned": 69.77,
-            "on_team_id": 0,
-            "availability_status": "FREEAGENT",
-            "production": {
-              "fantasy_total": 573.0,
-              "games_played_verified": 23,
-              "games_played_inferred_from_average": null,
-              "fantasy_avg": 24.91,
-              "avg_minutes": 28.09,
-              "last_five_fantasy_avg": 27.2,
-              "prior_five_fantasy_avg": 23.4,
-              "recent_trend_delta": 3.8,
-              "last_five_game_points": [
-                17.0,
-                27.0,
-                23.0,
-                30.0,
-                39.0
-              ],
-              "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
-              "coverage": "dated_current_season_game_logs",
-              "status": "ok"
-            }
-          },
-          {
             "player_id": 4873138,
             "name": "Ace Bailey",
             "pro_team_id": 26,
@@ -18004,7 +17965,7 @@
               12,
               13
             ],
-            "percent_owned": 69.74,
+            "percent_owned": 69.79,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -18029,6 +17990,45 @@
             }
           },
           {
+            "player_id": 4066354,
+            "name": "Payton Pritchard",
+            "pro_team_id": 2,
+            "injury_status": "ACTIVE",
+            "eligible_slot_ids": [
+              0,
+              1,
+              5,
+              7,
+              8,
+              11,
+              12,
+              13
+            ],
+            "percent_owned": 69.79,
+            "on_team_id": 0,
+            "availability_status": "FREEAGENT",
+            "production": {
+              "fantasy_total": 606.0,
+              "games_played_verified": 24,
+              "games_played_inferred_from_average": null,
+              "fantasy_avg": 25.25,
+              "avg_minutes": 28.29,
+              "last_five_fantasy_avg": 30.4,
+              "prior_five_fantasy_avg": 19.4,
+              "recent_trend_delta": 11.0,
+              "last_five_game_points": [
+                27.0,
+                23.0,
+                30.0,
+                39.0,
+                33.0
+              ],
+              "source": "ESPN NBA dated regular-season game logs, scored using ESPN fantasy league settings",
+              "coverage": "dated_current_season_game_logs",
+              "status": "ok"
+            }
+          },
+          {
             "player_id": 4395651,
             "name": "Coby White",
             "pro_team_id": 30,
@@ -18043,7 +18043,7 @@
               12,
               13
             ],
-            "percent_owned": 68.51,
+            "percent_owned": 68.5,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -18080,7 +18080,7 @@
               12,
               13
             ],
-            "percent_owned": 68.33,
+            "percent_owned": 68.34,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -18120,7 +18120,7 @@
               12,
               13
             ],
-            "percent_owned": 65.94,
+            "percent_owned": 65.89,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -18159,7 +18159,7 @@
               12,
               13
             ],
-            "percent_owned": 65.73,
+            "percent_owned": 65.67,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -18200,7 +18200,7 @@
               12,
               13
             ],
-            "percent_owned": 62.95,
+            "percent_owned": 62.98,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -18241,7 +18241,7 @@
               12,
               13
             ],
-            "percent_owned": 60.27,
+            "percent_owned": 60.3,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -18278,7 +18278,7 @@
               12,
               13
             ],
-            "percent_owned": 59.69,
+            "percent_owned": 59.63,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -18319,7 +18319,7 @@
               12,
               13
             ],
-            "percent_owned": 58.35,
+            "percent_owned": 58.28,
             "on_team_id": 0,
             "availability_status": "WAIVERS",
             "production": {
@@ -18358,7 +18358,7 @@
               12,
               13
             ],
-            "percent_owned": 57.66,
+            "percent_owned": 57.65,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -18398,7 +18398,7 @@
               12,
               13
             ],
-            "percent_owned": 56.87,
+            "percent_owned": 56.88,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -18438,7 +18438,7 @@
               12,
               13
             ],
-            "percent_owned": 56.82,
+            "percent_owned": 56.69,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -18475,7 +18475,7 @@
               12,
               13
             ],
-            "percent_owned": 55.12,
+            "percent_owned": 55.09,
             "on_team_id": 0,
             "availability_status": "WAIVERS",
             "production": {
@@ -18508,7 +18508,7 @@
               12,
               13
             ],
-            "percent_owned": 55.07,
+            "percent_owned": 55.06,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -18541,7 +18541,7 @@
               12,
               13
             ],
-            "percent_owned": 54.67,
+            "percent_owned": 54.66,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -18573,7 +18573,7 @@
               12,
               13
             ],
-            "percent_owned": 52.54,
+            "percent_owned": 52.47,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -18607,13 +18607,13 @@
               12,
               13
             ],
-            "percent_owned": 51.81,
+            "percent_owned": 51.96,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
               "fantasy_total": null,
               "games_played_verified": null,
-              "games_played_inferred_from_average": 22,
+              "games_played_inferred_from_average": 23,
               "fantasy_avg": null,
               "avg_minutes": null,
               "last_five_fantasy_avg": null,
@@ -18639,7 +18639,7 @@
               12,
               13
             ],
-            "percent_owned": 51.6,
+            "percent_owned": 51.61,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -18705,7 +18705,7 @@
               12,
               13
             ],
-            "percent_owned": 48.02,
+            "percent_owned": 48.04,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -18739,7 +18739,7 @@
               12,
               13
             ],
-            "percent_owned": 47.09,
+            "percent_owned": 47.08,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -18773,7 +18773,7 @@
               12,
               13
             ],
-            "percent_owned": 46.04,
+            "percent_owned": 46.15,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -18803,7 +18803,7 @@
               12,
               13
             ],
-            "percent_owned": 44.08,
+            "percent_owned": 44.09,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -18837,7 +18837,7 @@
               12,
               13
             ],
-            "percent_owned": 43.67,
+            "percent_owned": 43.54,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -18871,7 +18871,7 @@
               12,
               13
             ],
-            "percent_owned": 40.92,
+            "percent_owned": 40.86,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -18905,7 +18905,7 @@
               12,
               13
             ],
-            "percent_owned": 39.71,
+            "percent_owned": 39.73,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -18939,7 +18939,7 @@
               12,
               13
             ],
-            "percent_owned": 39.14,
+            "percent_owned": 39.15,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -18969,13 +18969,13 @@
               12,
               13
             ],
-            "percent_owned": 38.73,
+            "percent_owned": 38.81,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
               "fantasy_total": null,
               "games_played_verified": null,
-              "games_played_inferred_from_average": 18,
+              "games_played_inferred_from_average": 19,
               "fantasy_avg": null,
               "avg_minutes": null,
               "last_five_fantasy_avg": null,
@@ -19003,7 +19003,7 @@
               12,
               13
             ],
-            "percent_owned": 37.66,
+            "percent_owned": 37.51,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -19033,7 +19033,7 @@
               12,
               13
             ],
-            "percent_owned": 37.15,
+            "percent_owned": 37.19,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -19065,7 +19065,7 @@
               12,
               13
             ],
-            "percent_owned": 37.12,
+            "percent_owned": 37.11,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -19095,7 +19095,7 @@
               12,
               13
             ],
-            "percent_owned": 35.94,
+            "percent_owned": 35.89,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -19129,7 +19129,7 @@
               12,
               13
             ],
-            "percent_owned": 35.7,
+            "percent_owned": 35.67,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -19159,7 +19159,7 @@
               12,
               13
             ],
-            "percent_owned": 34.3,
+            "percent_owned": 34.32,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -19193,13 +19193,13 @@
               12,
               13
             ],
-            "percent_owned": 33.78,
+            "percent_owned": 33.81,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
               "fantasy_total": null,
               "games_played_verified": null,
-              "games_played_inferred_from_average": 22,
+              "games_played_inferred_from_average": 23,
               "fantasy_avg": null,
               "avg_minutes": null,
               "last_five_fantasy_avg": null,
@@ -19223,7 +19223,7 @@
               12,
               13
             ],
-            "percent_owned": 33.44,
+            "percent_owned": 33.41,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -19253,7 +19253,7 @@
               12,
               13
             ],
-            "percent_owned": 33.36,
+            "percent_owned": 33.34,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -19285,7 +19285,7 @@
               12,
               13
             ],
-            "percent_owned": 33.22,
+            "percent_owned": 33.16,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -19319,7 +19319,7 @@
               12,
               13
             ],
-            "percent_owned": 32.7,
+            "percent_owned": 32.69,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -19352,47 +19352,13 @@
               12,
               13
             ],
-            "percent_owned": 32.16,
+            "percent_owned": 32.08,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
               "fantasy_total": null,
               "games_played_verified": null,
               "games_played_inferred_from_average": 21,
-              "fantasy_avg": null,
-              "avg_minutes": null,
-              "last_five_fantasy_avg": null,
-              "prior_five_fantasy_avg": null,
-              "recent_trend_delta": null,
-              "last_five_game_points": [],
-              "source": "ESPN fantasy league-weighted actual stats",
-              "coverage": "missing_verified_current_season_game_log"
-            }
-          },
-          {
-            "player_id": 3157465,
-            "name": "Duncan Robinson",
-            "pro_team_id": 8,
-            "injury_status": "ACTIVE",
-            "eligible_slot_ids": [
-              1,
-              2,
-              5,
-              6,
-              7,
-              8,
-              10,
-              11,
-              12,
-              13
-            ],
-            "percent_owned": 31.85,
-            "on_team_id": 0,
-            "availability_status": "FREEAGENT",
-            "production": {
-              "fantasy_total": null,
-              "games_played_verified": null,
-              "games_played_inferred_from_average": 15,
               "fantasy_avg": null,
               "avg_minutes": null,
               "last_five_fantasy_avg": null,
@@ -19420,13 +19386,47 @@
               12,
               13
             ],
-            "percent_owned": 31.84,
+            "percent_owned": 31.85,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
               "fantasy_total": null,
               "games_played_verified": null,
               "games_played_inferred_from_average": 23,
+              "fantasy_avg": null,
+              "avg_minutes": null,
+              "last_five_fantasy_avg": null,
+              "prior_five_fantasy_avg": null,
+              "recent_trend_delta": null,
+              "last_five_game_points": [],
+              "source": "ESPN fantasy league-weighted actual stats",
+              "coverage": "missing_verified_current_season_game_log"
+            }
+          },
+          {
+            "player_id": 3157465,
+            "name": "Duncan Robinson",
+            "pro_team_id": 8,
+            "injury_status": "ACTIVE",
+            "eligible_slot_ids": [
+              1,
+              2,
+              5,
+              6,
+              7,
+              8,
+              10,
+              11,
+              12,
+              13
+            ],
+            "percent_owned": 31.8,
+            "on_team_id": 0,
+            "availability_status": "FREEAGENT",
+            "production": {
+              "fantasy_total": null,
+              "games_played_verified": null,
+              "games_played_inferred_from_average": 15,
               "fantasy_avg": null,
               "avg_minutes": null,
               "last_five_fantasy_avg": null,
@@ -19454,7 +19454,7 @@
               12,
               13
             ],
-            "percent_owned": 31.08,
+            "percent_owned": 31.09,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -19488,7 +19488,7 @@
               12,
               13
             ],
-            "percent_owned": 30.68,
+            "percent_owned": 30.69,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -19521,7 +19521,7 @@
               12,
               13
             ],
-            "percent_owned": 30.11,
+            "percent_owned": 30.12,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -19551,7 +19551,7 @@
               12,
               13
             ],
-            "percent_owned": 29.8,
+            "percent_owned": 29.77,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -19585,7 +19585,7 @@
               12,
               13
             ],
-            "percent_owned": 29.63,
+            "percent_owned": 29.64,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -19647,7 +19647,7 @@
               12,
               13
             ],
-            "percent_owned": 28.98,
+            "percent_owned": 29.0,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -19681,7 +19681,7 @@
               12,
               13
             ],
-            "percent_owned": 28.02,
+            "percent_owned": 27.96,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -19711,13 +19711,13 @@
               12,
               13
             ],
-            "percent_owned": 27.59,
+            "percent_owned": 27.62,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
               "fantasy_total": null,
               "games_played_verified": null,
-              "games_played_inferred_from_average": 22,
+              "games_played_inferred_from_average": 23,
               "fantasy_avg": null,
               "avg_minutes": null,
               "last_five_fantasy_avg": null,
@@ -19745,7 +19745,7 @@
               12,
               13
             ],
-            "percent_owned": 27.48,
+            "percent_owned": 27.51,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -19776,7 +19776,7 @@
               12,
               13
             ],
-            "percent_owned": 25.87,
+            "percent_owned": 25.92,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -19808,7 +19808,7 @@
               12,
               13
             ],
-            "percent_owned": 25.25,
+            "percent_owned": 25.22,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -19841,7 +19841,7 @@
               12,
               13
             ],
-            "percent_owned": 21.25,
+            "percent_owned": 21.24,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -19875,13 +19875,43 @@
               12,
               13
             ],
-            "percent_owned": 19.93,
+            "percent_owned": 19.84,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
               "fantasy_total": null,
               "games_played_verified": null,
               "games_played_inferred_from_average": 21,
+              "fantasy_avg": null,
+              "avg_minutes": null,
+              "last_five_fantasy_avg": null,
+              "prior_five_fantasy_avg": null,
+              "recent_trend_delta": null,
+              "last_five_game_points": [],
+              "source": "ESPN fantasy league-weighted actual stats",
+              "coverage": "missing_verified_current_season_game_log"
+            }
+          },
+          {
+            "player_id": 4592492,
+            "name": "Bones Hyland",
+            "pro_team_id": 16,
+            "injury_status": "ACTIVE",
+            "eligible_slot_ids": [
+              0,
+              5,
+              8,
+              11,
+              12,
+              13
+            ],
+            "percent_owned": 18.69,
+            "on_team_id": 0,
+            "availability_status": "FREEAGENT",
+            "production": {
+              "fantasy_total": null,
+              "games_played_verified": null,
+              "games_played_inferred_from_average": 24,
               "fantasy_avg": null,
               "avg_minutes": null,
               "last_five_fantasy_avg": null,
@@ -19907,43 +19937,13 @@
               12,
               13
             ],
-            "percent_owned": 18.64,
+            "percent_owned": 18.59,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
               "fantasy_total": null,
               "games_played_verified": null,
               "games_played_inferred_from_average": 22,
-              "fantasy_avg": null,
-              "avg_minutes": null,
-              "last_five_fantasy_avg": null,
-              "prior_five_fantasy_avg": null,
-              "recent_trend_delta": null,
-              "last_five_game_points": [],
-              "source": "ESPN fantasy league-weighted actual stats",
-              "coverage": "missing_verified_current_season_game_log"
-            }
-          },
-          {
-            "player_id": 4592492,
-            "name": "Bones Hyland",
-            "pro_team_id": 16,
-            "injury_status": "ACTIVE",
-            "eligible_slot_ids": [
-              0,
-              5,
-              8,
-              11,
-              12,
-              13
-            ],
-            "percent_owned": 18.63,
-            "on_team_id": 0,
-            "availability_status": "FREEAGENT",
-            "production": {
-              "fantasy_total": null,
-              "games_played_verified": null,
-              "games_played_inferred_from_average": 24,
               "fantasy_avg": null,
               "avg_minutes": null,
               "last_five_fantasy_avg": null,
@@ -19969,7 +19969,7 @@
               12,
               13
             ],
-            "percent_owned": 17.97,
+            "percent_owned": 17.96,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -20001,7 +20001,7 @@
               12,
               13
             ],
-            "percent_owned": 17.86,
+            "percent_owned": 17.84,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -20033,7 +20033,7 @@
               12,
               13
             ],
-            "percent_owned": 17.63,
+            "percent_owned": 17.61,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -20065,7 +20065,7 @@
               12,
               13
             ],
-            "percent_owned": 17.47,
+            "percent_owned": 17.44,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -20097,7 +20097,7 @@
               12,
               13
             ],
-            "percent_owned": 15.58,
+            "percent_owned": 15.55,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -20128,7 +20128,7 @@
               12,
               13
             ],
-            "percent_owned": 14.63,
+            "percent_owned": 14.57,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -20162,7 +20162,7 @@
               12,
               13
             ],
-            "percent_owned": 14.37,
+            "percent_owned": 14.35,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -20192,7 +20192,7 @@
               12,
               13
             ],
-            "percent_owned": 14.16,
+            "percent_owned": 14.11,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -20224,7 +20224,7 @@
               12,
               13
             ],
-            "percent_owned": 13.45,
+            "percent_owned": 13.38,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -20258,7 +20258,7 @@
               12,
               13
             ],
-            "percent_owned": 13.38,
+            "percent_owned": 13.35,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -20292,7 +20292,7 @@
               12,
               13
             ],
-            "percent_owned": 13.33,
+            "percent_owned": 13.34,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -20324,7 +20324,7 @@
               12,
               13
             ],
-            "percent_owned": 13.02,
+            "percent_owned": 13.0,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -20356,7 +20356,7 @@
               12,
               13
             ],
-            "percent_owned": 12.49,
+            "percent_owned": 12.48,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -20390,7 +20390,7 @@
               12,
               13
             ],
-            "percent_owned": 12.24,
+            "percent_owned": 12.2,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -20424,7 +20424,7 @@
               12,
               13
             ],
-            "percent_owned": 11.45,
+            "percent_owned": 11.47,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -20458,13 +20458,13 @@
               12,
               13
             ],
-            "percent_owned": 11.22,
+            "percent_owned": 11.36,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
               "fantasy_total": null,
               "games_played_verified": null,
-              "games_played_inferred_from_average": 24,
+              "games_played_inferred_from_average": 25,
               "fantasy_avg": null,
               "avg_minutes": null,
               "last_five_fantasy_avg": null,
@@ -20490,7 +20490,7 @@
               12,
               13
             ],
-            "percent_owned": 11.08,
+            "percent_owned": 11.06,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -20520,7 +20520,7 @@
               12,
               13
             ],
-            "percent_owned": 10.57,
+            "percent_owned": 10.63,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
@@ -20538,29 +20538,28 @@
             }
           },
           {
-            "player_id": 2990984,
-            "name": "Buddy Hield",
-            "pro_team_id": 4,
+            "player_id": 4431679,
+            "name": "Precious Achiuwa",
+            "pro_team_id": 23,
             "injury_status": "ACTIVE",
             "eligible_slot_ids": [
-              1,
-              2,
-              5,
+              3,
+              4,
               6,
-              7,
               8,
+              9,
               10,
               11,
               12,
               13
             ],
-            "percent_owned": 10.53,
+            "percent_owned": 10.44,
             "on_team_id": 0,
             "availability_status": "FREEAGENT",
             "production": {
               "fantasy_total": null,
               "games_played_verified": null,
-              "games_played_inferred_from_average": 20,
+              "games_played_inferred_from_average": 19,
               "fantasy_avg": null,
               "avg_minutes": null,
               "last_five_fantasy_avg": null,
@@ -20694,7 +20693,7 @@
               ],
               "week_max_eligible_delta": 2,
               "first_day_delta": 1,
-              "add_fantasy_avg": 24.91,
+              "add_fantasy_avg": 25.25,
               "drop_fantasy_avg": 33.68,
               "note": "Illustrative schedule/slot effect; transaction, lineup locks, health and actual production must be checked."
             },
@@ -20729,7 +20728,7 @@
               ],
               "week_max_eligible_delta": 2,
               "first_day_delta": 1,
-              "add_fantasy_avg": 24.91,
+              "add_fantasy_avg": 25.25,
               "drop_fantasy_avg": 36.76,
               "note": "Illustrative schedule/slot effect; transaction, lineup locks, health and actual production must be checked."
             },
@@ -20764,7 +20763,7 @@
               ],
               "week_max_eligible_delta": 2,
               "first_day_delta": 1,
-              "add_fantasy_avg": 24.91,
+              "add_fantasy_avg": 25.25,
               "drop_fantasy_avg": 45.0,
               "note": "Illustrative schedule/slot effect; transaction, lineup locks, health and actual production must be checked."
             },
